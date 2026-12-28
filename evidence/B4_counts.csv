@@ -1,0 +1,11 @@
+model,split,seed,rows,changed_on_any_compared_field,correct_full,correct_neutralized,changed_question_anchor_argmax,changed_relation_argmax,changed_native_answer_argmax,changed_pointer_training_argmax,source
+ERGT,dev_short,21101,192,0,191,191,192,9,4,0,revision/results/probe_neutralization/ergt_seed_21101.json
+ERGT,dev_short,22307,192,0,192,192,192,61,2,0,revision/results/probe_neutralization/ergt_seed_22307.json
+ERGT,dev_short,23509,192,0,192,192,145,28,2,0,revision/results/probe_neutralization/ergt_seed_23509.json
+ERGT,dev_short,24733,192,0,192,192,192,51,4,2,revision/results/probe_neutralization/ergt_seed_24733.json
+ERGT,dev_short,pooled,768,0,767,767,721,149,12,2,
+ERGT + neighbour transport,dev_short,21101,192,0,192,192,192,48,1,3,revision/results/probe_neutralization/ergt_neighbour_transport_seed_21101.json
+ERGT + neighbour transport,dev_short,22307,192,0,192,192,192,35,2,0,revision/results/probe_neutralization/ergt_neighbour_transport_seed_22307.json
+ERGT + neighbour transport,dev_short,23509,192,0,190,190,192,49,0,0,revision/results/probe_neutralization/ergt_neighbour_transport_seed_23509.json
+ERGT + neighbour transport,dev_short,24733,192,0,192,192,192,53,5,0,revision/results/probe_neutralization/ergt_neighbour_transport_seed_24733.json
+ERGT + neighbour transport,dev_short,pooled,768,0,766,766,768,185,8,3,

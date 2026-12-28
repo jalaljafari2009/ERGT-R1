@@ -1,0 +1,145 @@
+{
+  "checkpoint_sha256": "129d64c32aca5d016e0ff0a07bf7c11f26765a8f7e40d57dfb35508297ebf4c7",
+  "data_sha256": {
+    "train": "a526b464e4130c3e148b8cd1d3812821bbe20bd74fb3b4ceaa99c8056713376a",
+    "validation": "def9b8c777242ada5e8beb358732acee685f69b2f6704fc9fabd5767008cd1a1"
+  },
+  "device": "cuda",
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "evaluation_sizes": {
+    "dev_t1": 500,
+    "dev_t4": 200,
+    "validation": 2944
+  },
+  "finished_utc": "2026-12-18T05:45:00Z",
+  "gender_symbols": true,
+  "gradient_accumulation": 1,
+  "locked_runtime_sha256": {
+    "matched_data.py": "9c67a1216d7731efa6d3642eaec0023543dfa2a15f370102559ac902b7e8f8b1",
+    "physics_core.py": "ef9e901ca084203511015fe5d668b1fbd733fccb4a3a278048dd7fb1a3409892",
+    "world_contract.py": "5eea76382eb635c3315ad0ef5360c65a7ff914218ff53b25b4fa1a25747d430e"
+  },
+  "max_position_offset": 384,
+  "model": "arm_a_s3",
+  "options": {
+    "dropout": 0.3,
+    "heads": 4,
+    "hidden_dim": 96,
+    "layers": 4,
+    "reader": "anchor_stencil",
+    "word_vectors": "glove100_50k"
+  },
+  "parameters": 5465872,
+  "python": "3.13.18",
+  "recipe": {
+    "batch": 32,
+    "lr": 0.0005,
+    "steps": 16000
+  },
+  "results": {
+    "dev_t1": {
+      "all": {
+        "abstain": 0,
+        "accuracy": 0.394,
+        "n": 500,
+        "wrong": 303
+      },
+      "hop_2": {
+        "abstain": 0,
+        "accuracy": 0.57,
+        "n": 100,
+        "wrong": 43
+      },
+      "hop_3": {
+        "abstain": 0,
+        "accuracy": 0.46,
+        "n": 100,
+        "wrong": 54
+      },
+      "hop_4": {
+        "abstain": 0,
+        "accuracy": 0.37,
+        "n": 100,
+        "wrong": 63
+      },
+      "hop_5": {
+        "abstain": 0,
+        "accuracy": 0.31,
+        "n": 100,
+        "wrong": 69
+      },
+      "hop_6": {
+        "abstain": 0,
+        "accuracy": 0.26,
+        "n": 100,
+        "wrong": 74
+      }
+    },
+    "dev_t4": {
+      "all": {
+        "abstain": 0,
+        "accuracy": 0.0,
+        "n": 200,
+        "wrong": 200
+      },
+      "hop_4": {
+        "abstain": 0,
+        "accuracy": 0.0,
+        "n": 100,
+        "wrong": 100
+      },
+      "hop_6": {
+        "abstain": 0,
+        "accuracy": 0.0,
+        "n": 100,
+        "wrong": 100
+      }
+    },
+    "validation": {
+      "all": {
+        "abstain": 0,
+        "accuracy": 0.733,
+        "n": 2944,
+        "wrong": 786
+      },
+      "hop_2": {
+        "abstain": 0,
+        "accuracy": 0.8713,
+        "n": 1002,
+        "wrong": 129
+      },
+      "hop_3": {
+        "abstain": 0,
+        "accuracy": 0.6948,
+        "n": 973,
+        "wrong": 297
+      },
+      "hop_4": {
+        "abstain": 0,
+        "accuracy": 0.6285,
+        "n": 969,
+        "wrong": 360
+      }
+    }
+  },
+  "seed": 22307,
+  "smoke": false,
+  "splits_read": [
+    "train",
+    "validation"
+  ],
+  "started_utc": "2026-12-18T05:31:57Z",
+  "status": "complete",
+  "template_split": "none",
+  "torch": "2.14.1+cu130",
+  "train_hops": [
+    2,
+    3,
+    4
+  ],
+  "training_stories": 11806,
+  "vocabulary_sha256": "538e3824f7b5b86bdcdc1deecb0932e60964123c1ede78632a760d9248095eeb",
+  "vocabulary_size": 50106,
+  "warmup": 500
+}

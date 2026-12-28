@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "66fc361c4f5139e29365bb0a6c23618ae63437d64bb006726f327658e6aa2ec3",
+  "device": "cuda",
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "experiment": "tuning",
+  "finished_utc": "2026-12-20T06:10:11Z",
+  "kind": "graph_train",
+  "layers": 3,
+  "lr": 0.0003,
+  "parameters": 149907,
+  "python": "3.13.18",
+  "recipe": "graph",
+  "run_dir": "revision/results/comparators/tuning/graph/t3",
+  "seed": 21101,
+  "splits_read": [
+    "train"
+  ],
+  "started_utc": "2026-12-20T06:06:33Z",
+  "status": "complete",
+  "steps": 1800,
+  "torch": "2.14.1+cu130",
+  "training_seconds": 217.16495550899572,
+  "variant": "graph_bellman_ford",
+  "width": 96
+}

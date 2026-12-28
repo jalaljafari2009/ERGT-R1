@@ -1,0 +1,351 @@
+{
+  "run_dir": "revision/results/p6_world_design/world_local1/seed_21101",
+  "seed": 21101,
+  "variant": "world_local1",
+  "split": "dev_long",
+  "intervention": "direct_world_gate",
+  "n_rows": 384,
+  "batch_size": 1,
+  "checkpoint_sha256": "5aedfe1021320ae50bb719dcb56065bd603c62958baf5b9f9c8da6b62c02f0a8",
+  "smoke": false,
+  "evaluated_utc": "2026-12-08T16:27:21Z",
+  "code_commit": null,
+  "single_path": {
+    "supported": {
+      "all": {
+        "n": 256,
+        "correct": 0,
+        "accuracy": 0.0,
+        "abstain": 256,
+        "abstain_rate": 1.0,
+        "wrong": 0,
+        "wrong_rate": 0.0,
+        "n_groups": 64,
+        "group_accuracy": 0.0
+      },
+      "by_hops": {
+        "16": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 32,
+          "group_accuracy": 0.0
+        },
+        "32": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 32,
+          "group_accuracy": 0.0
+        }
+      },
+      "by_bypass": {
+        "0": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 64,
+          "group_accuracy": 0.0
+        },
+        "1": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 64,
+          "group_accuracy": 0.0
+        }
+      },
+      "by_scenario": {
+        "action": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        },
+        "deficit": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        },
+        "payload": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        },
+        "typed": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        }
+      }
+    },
+    "unsupported": {
+      "all": {
+        "n": 128,
+        "false_accept": 0,
+        "false_accept_rate": 0.0
+      },
+      "by_hops": {
+        "16": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "32": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        }
+      },
+      "by_mechanism": {
+        "unsupported_cost_tie": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_deficit_overflow": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_disconnected": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_register_mismatch": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        }
+      }
+    }
+  },
+  "original": {
+    "supported": {
+      "all": {
+        "n": 256,
+        "correct": 0,
+        "accuracy": 0.0,
+        "abstain": 256,
+        "abstain_rate": 1.0,
+        "wrong": 0,
+        "wrong_rate": 0.0,
+        "n_groups": 64,
+        "group_accuracy": 0.0
+      },
+      "by_hops": {
+        "16": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 32,
+          "group_accuracy": 0.0
+        },
+        "32": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 32,
+          "group_accuracy": 0.0
+        }
+      },
+      "by_bypass": {
+        "0": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 64,
+          "group_accuracy": 0.0
+        },
+        "1": {
+          "n": 128,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 128,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 64,
+          "group_accuracy": 0.0
+        }
+      },
+      "by_scenario": {
+        "action": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        },
+        "deficit": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        },
+        "payload": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        },
+        "typed": {
+          "n": 64,
+          "correct": 0,
+          "accuracy": 0.0,
+          "abstain": 64,
+          "abstain_rate": 1.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.0
+        }
+      }
+    },
+    "unsupported": {
+      "all": {
+        "n": 128,
+        "false_accept": 0,
+        "false_accept_rate": 0.0
+      },
+      "by_hops": {
+        "16": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "32": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        }
+      },
+      "by_mechanism": {
+        "unsupported_cost_tie": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_deficit_overflow": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_disconnected": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_register_mismatch": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        }
+      }
+    }
+  },
+  "fields_by_hops": {
+    "all": {
+      "n_rows": 384,
+      "n_scored_edges": 19904,
+      "action_exact_rate": 1.0,
+      "action_mae": 0.0,
+      "relation_exact_rate": 1.0,
+      "endpoint_exact_rate": 1.0,
+      "all_edges_correct_share": 1.0,
+      "missing_gold_events": 0,
+      "extra_active_events": 0,
+      "endpoint_errors": 0
+    },
+    "16": {
+      "n_rows": 192,
+      "n_scored_edges": 6880,
+      "action_exact_rate": 1.0,
+      "action_mae": 0.0,
+      "relation_exact_rate": 1.0,
+      "endpoint_exact_rate": 1.0,
+      "all_edges_correct_share": 1.0,
+      "missing_gold_events": 0,
+      "extra_active_events": 0,
+      "endpoint_errors": 0
+    },
+    "32": {
+      "n_rows": 192,
+      "n_scored_edges": 13024,
+      "action_exact_rate": 1.0,
+      "action_mae": 0.0,
+      "relation_exact_rate": 1.0,
+      "endpoint_exact_rate": 1.0,
+      "all_edges_correct_share": 1.0,
+      "missing_gold_events": 0,
+      "extra_active_events": 0,
+      "endpoint_errors": 0
+    }
+  }
+}

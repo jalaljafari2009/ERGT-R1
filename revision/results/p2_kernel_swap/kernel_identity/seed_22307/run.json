@@ -1,0 +1,40 @@
+{
+  "checkpoint_sha256": "b05c845076905d6086c7c4b444dd12589db80d07e64ff51fc0fe43caac8cc69a",
+  "code_commit": null,
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "eligible": true,
+  "experiment": "kernel_swap",
+  "final_train_probe": {
+    "supported_bypass_0": {
+      "abstain_rate": 0.0,
+      "accuracy": 1.0
+    },
+    "supported_bypass_1": {
+      "abstain_rate": 0.0,
+      "accuracy": 0.453125
+    },
+    "unsupported_mixed": {
+      "abstain_rate": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "finished_utc": "2026-11-27T19:55:22Z",
+  "kind": "ergt_train",
+  "lr_schedule": "cosine_tail",
+  "parameters": 171760,
+  "phase": "P2",
+  "python": "3.13.16",
+  "recipe": "r1_cosine_tail",
+  "run_dir": "revision/results/p2_kernel_swap/kernel_identity/seed_22307",
+  "seed": 22307,
+  "smoke": false,
+  "splits_read": [
+    "train"
+  ],
+  "started_utc": "2026-11-27T19:03:36Z",
+  "status": "complete",
+  "steps": 1800,
+  "torch": "2.14.1+cu130",
+  "variant": "kernel_identity"
+}

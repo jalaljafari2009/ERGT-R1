@@ -1,0 +1,8 @@
+{
+  "checkpoint_sha256": "19d9f9e379be9392d1b5fcac8dc001624869939556b1849d271bcb9ff1a21113",
+  "split": "dev_short",
+  "intervention": "full",
+  "rows": 192,
+  "seconds": 444.1,
+  "hops": null
+}

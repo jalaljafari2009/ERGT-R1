@@ -1,0 +1,126 @@
+model,split,condition,seed,rows,supported,correct,abstain,wrong,failures,unsupported,false_accept,h32_supported,h32_correct,predictions_changed_all_vs_full,supported_losses_vs_full,supported_gains_vs_full,failures_boundary_error,failures_edge_error,failures_role_error,failures_repaired_by_gold_boundaries,failures_exact_read,exact_read_failures_previously_correct,exact_read_abstain,exact_read_wrong,exact_read_failures_with_gold_edge_rejected,exact_read_failures_with_cone_error,exact_read_failures_with_terminal_error,source
+ERGT,dev_long,full,21101,384,256,253,0,3,3,128,4,128,125,0,0,0,3,0,0,3,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/full/rows.csv
+ERGT,dev_long,full,22307,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/full/rows.csv
+ERGT,dev_long,full,23509,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/full/rows.csv
+ERGT,dev_long,full,24733,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/full/rows.csv
+ERGT,dev_long,full,pooled,1536,1024,1021,0,3,3,512,4,512,509,0,0,0,3,0,0,3,0,0,0,0,0,0,0,
+ERGT,dev_long,random_geometry,21101,384,256,253,0,3,3,128,4,128,125,0,0,0,3,0,0,3,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/random_geometry/rows.csv
+ERGT,dev_long,random_geometry,22307,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/random_geometry/rows.csv
+ERGT,dev_long,random_geometry,23509,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/random_geometry/rows.csv
+ERGT,dev_long,random_geometry,24733,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/random_geometry/rows.csv
+ERGT,dev_long,random_geometry,pooled,1536,1024,1021,0,3,3,512,4,512,509,0,0,0,3,0,0,3,0,0,0,0,0,0,0,
+ERGT,dev_long,direct_world_gate,21101,384,256,53,185,18,203,128,10,128,0,217,200,0,6,2,0,0,195,195,177,18,195,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/direct_world_gate/rows.csv
+ERGT,dev_long,direct_world_gate,22307,384,256,1,255,0,255,128,2,128,0,257,255,0,0,20,0,0,235,235,235,0,235,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/direct_world_gate/rows.csv
+ERGT,dev_long,direct_world_gate,23509,384,256,1,255,0,255,128,0,128,0,255,255,0,0,0,0,0,255,255,255,0,255,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/direct_world_gate/rows.csv
+ERGT,dev_long,direct_world_gate,24733,384,256,45,198,13,211,128,5,128,0,216,211,0,0,42,0,0,169,169,157,12,169,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/direct_world_gate/rows.csv
+ERGT,dev_long,direct_world_gate,pooled,1536,1024,100,893,31,924,512,17,512,0,945,921,0,6,64,0,0,854,854,824,30,854,0,0,
+ERGT,dev_long,no_multiscale_backbone,21101,384,256,126,118,12,130,128,1,128,5,135,127,0,6,1,0,0,123,123,112,11,123,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_multiscale_backbone/rows.csv
+ERGT,dev_long,no_multiscale_backbone,22307,384,256,80,154,22,176,128,5,128,2,181,176,0,0,15,0,0,161,161,140,21,161,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_multiscale_backbone/rows.csv
+ERGT,dev_long,no_multiscale_backbone,23509,384,256,52,179,25,204,128,13,128,1,217,204,0,0,0,0,0,204,204,179,25,204,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_multiscale_backbone/rows.csv
+ERGT,dev_long,no_multiscale_backbone,24733,384,256,190,43,23,66,128,16,128,70,82,66,0,0,20,0,0,46,46,29,17,46,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_multiscale_backbone/rows.csv
+ERGT,dev_long,no_multiscale_backbone,pooled,1536,1024,448,494,82,576,512,35,512,78,615,573,0,6,36,0,0,534,534,460,74,534,0,0,
+ERGT,dev_long,drop_world_6,21101,384,256,135,100,21,121,128,14,128,50,135,118,0,121,0,0,121,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_6/rows.csv
+ERGT,dev_long,drop_world_6,22307,384,256,196,51,9,60,128,11,128,74,71,60,0,60,7,0,60,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_6/rows.csv
+ERGT,dev_long,drop_world_6,23509,384,256,167,80,9,89,128,9,128,77,98,89,0,89,0,0,89,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_6/rows.csv
+ERGT,dev_long,drop_world_6,24733,384,256,76,172,8,180,128,8,128,36,188,180,0,180,32,0,180,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_6/rows.csv
+ERGT,dev_long,drop_world_6,pooled,1536,1024,574,403,47,450,512,42,512,237,492,447,0,450,39,0,450,0,0,0,0,0,0,0,
+ERGT,dev_long,shuffled_geometry,21101,384,256,253,0,3,3,128,4,128,125,0,0,0,3,0,0,3,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/shuffled_geometry/rows.csv
+ERGT,dev_long,shuffled_geometry,22307,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/shuffled_geometry/rows.csv
+ERGT,dev_long,shuffled_geometry,23509,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/shuffled_geometry/rows.csv
+ERGT,dev_long,shuffled_geometry,24733,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/shuffled_geometry/rows.csv
+ERGT,dev_long,shuffled_geometry,pooled,1536,1024,1021,0,3,3,512,4,512,509,0,0,0,3,0,0,3,0,0,0,0,0,0,0,
+ERGT,dev_long,no_phi,21101,384,256,253,0,3,3,128,4,128,125,0,0,0,3,0,0,3,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_phi/rows.csv
+ERGT,dev_long,no_phi,22307,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_phi/rows.csv
+ERGT,dev_long,no_phi,23509,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_phi/rows.csv
+ERGT,dev_long,no_phi,24733,384,256,256,0,0,0,128,0,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_phi/rows.csv
+ERGT,dev_long,no_phi,pooled,1536,1024,1021,0,3,3,512,4,512,509,0,0,0,3,0,0,3,0,0,0,0,0,0,0,
+ERGT + neighbour transport,dev_long,full,21101,384,256,252,4,0,4,128,4,128,124,0,0,0,4,0,0,4,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/full/rows.csv
+ERGT + neighbour transport,dev_long,full,22307,384,256,240,7,9,16,128,5,128,118,0,0,0,16,0,0,16,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/full/rows.csv
+ERGT + neighbour transport,dev_long,full,23509,384,256,256,0,0,0,128,6,128,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/full/rows.csv
+ERGT + neighbour transport,dev_long,full,24733,384,256,216,33,7,40,128,12,128,90,0,0,0,40,9,0,40,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/full/rows.csv
+ERGT + neighbour transport,dev_long,full,pooled,1536,1024,964,44,16,60,512,27,512,460,0,0,0,60,9,0,60,0,0,0,0,0,0,0,
+ERGT + neighbour transport,dev_long,random_geometry,21101,384,256,89,157,10,167,128,18,128,60,182,163,0,167,109,0,167,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/random_geometry/rows.csv
+ERGT + neighbour transport,dev_long,random_geometry,22307,384,256,96,140,20,160,128,16,128,54,178,146,2,160,21,0,160,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/random_geometry/rows.csv
+ERGT + neighbour transport,dev_long,random_geometry,23509,384,256,99,148,9,157,128,8,128,55,165,157,0,156,157,0,154,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/random_geometry/rows.csv
+ERGT + neighbour transport,dev_long,random_geometry,24733,384,256,76,172,8,180,128,8,128,36,162,145,5,180,36,0,180,0,0,0,0,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/random_geometry/rows.csv
+ERGT + neighbour transport,dev_long,random_geometry,pooled,1536,1024,360,617,47,664,512,50,512,205,687,611,7,663,323,0,661,0,0,0,0,0,0,0,
+ERGT,test_ood,full,21101,768,512,391,9,112,121,256,8,128,112,,,,0,121,0,0,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/test_ood/full/rows.csv
+ERGT,test_ood,full,22307,768,512,511,0,1,1,256,0,128,128,,,,0,1,0,0,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/test_ood/full/rows.csv
+ERGT,test_ood,full,23509,768,512,463,7,42,49,256,0,128,116,,,,0,49,0,0,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/test_ood/full/rows.csv
+ERGT,test_ood,full,24733,768,512,510,0,2,2,256,0,128,127,,,,1,1,0,1,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/test_ood/full/rows.csv
+ERGT,test_ood,full,pooled,3072,2048,1875,16,157,173,1024,8,512,483,,,,1,172,0,1,0,,0,0,0,0,0,
+ERGT,test_ood_fresh,full,21101,768,512,399,7,106,113,256,7,128,119,,,,1,113,0,0,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/test_ood_fresh/full/rows.csv
+ERGT,test_ood_fresh,full,22307,768,512,510,0,2,2,256,0,128,128,,,,2,2,0,2,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/test_ood_fresh/full/rows.csv
+ERGT,test_ood_fresh,full,23509,768,512,462,5,45,50,256,0,128,117,,,,0,50,0,0,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/test_ood_fresh/full/rows.csv
+ERGT,test_ood_fresh,full,24733,768,512,512,0,0,0,256,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/test_ood_fresh/full/rows.csv
+ERGT,test_ood_fresh,full,pooled,3072,2048,1883,12,153,165,1024,7,512,492,,,,3,165,0,2,0,,0,0,0,0,0,
+ERGT + neighbour transport,test_ood,full,21101,768,512,428,16,68,84,256,9,128,107,,,,4,84,0,4,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood/full/rows.csv
+ERGT + neighbour transport,test_ood,full,22307,768,512,445,14,53,67,256,3,128,119,,,,5,67,0,5,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood/full/rows.csv
+ERGT + neighbour transport,test_ood,full,23509,768,512,450,13,49,62,256,16,128,109,,,,0,62,0,0,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood/full/rows.csv
+ERGT + neighbour transport,test_ood,full,24733,768,512,477,21,14,35,256,22,128,96,,,,35,0,0,35,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood/full/rows.csv
+ERGT + neighbour transport,test_ood,full,pooled,3072,2048,1800,64,184,248,1024,50,512,431,,,,44,213,0,44,0,,0,0,0,0,0,
+ERGT + neighbour transport,test_ood_fresh,full,21101,768,512,430,10,72,82,256,13,128,110,,,,8,82,0,8,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood_fresh/full/rows.csv
+ERGT + neighbour transport,test_ood_fresh,full,22307,768,512,443,6,63,69,256,4,128,121,,,,6,69,0,6,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood_fresh/full/rows.csv
+ERGT + neighbour transport,test_ood_fresh,full,23509,768,512,443,15,54,69,256,17,128,108,,,,0,69,0,0,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood_fresh/full/rows.csv
+ERGT + neighbour transport,test_ood_fresh,full,24733,768,512,456,49,7,56,256,20,128,75,,,,56,5,0,56,0,,0,0,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood_fresh/full/rows.csv
+ERGT + neighbour transport,test_ood_fresh,full,pooled,3072,2048,1772,80,196,276,1024,54,512,414,,,,70,225,0,70,0,,0,0,0,0,0,
+ERGT alpha 0.25,dev_long,full,21101,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_21101/eval/dev_long/full/rows.csv
+ERGT alpha 0.25,dev_long,full,22307,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_22307/eval/dev_long/full/rows.csv
+ERGT alpha 0.25,dev_long,full,23509,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_23509/eval/dev_long/full/rows.csv
+ERGT alpha 0.25,dev_long,full,24733,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_24733/eval/dev_long/full/rows.csv
+ERGT alpha 0.25,dev_long,full,pooled,1536,1024,1024,0,0,0,512,0,512,512,,,,0,0,0,0,0,,0,0,0,0,0,
+ERGT alpha 0.25,test_ood,full,21101,768,512,452,14,46,60,256,0,128,116,,,,0,60,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_21101/eval/test_ood/full/rows.csv
+ERGT alpha 0.25,test_ood,full,22307,768,512,504,2,6,8,256,0,128,128,,,,3,8,0,3,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_22307/eval/test_ood/full/rows.csv
+ERGT alpha 0.25,test_ood,full,23509,768,512,472,8,32,40,256,0,128,118,,,,0,40,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_23509/eval/test_ood/full/rows.csv
+ERGT alpha 0.25,test_ood,full,24733,768,512,485,4,23,27,256,0,128,120,,,,0,27,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_24733/eval/test_ood/full/rows.csv
+ERGT alpha 0.25,test_ood,full,pooled,3072,2048,1913,28,107,135,1024,0,512,482,,,,3,135,0,3,0,,0,0,0,0,0,
+ERGT alpha 0.50,dev_long,full,21101,384,256,252,4,0,4,128,0,128,125,,,,4,0,0,4,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_21101/eval/dev_long/full/rows.csv
+ERGT alpha 0.50,dev_long,full,22307,384,256,256,0,0,0,128,2,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_22307/eval/dev_long/full/rows.csv
+ERGT alpha 0.50,dev_long,full,23509,384,256,255,1,0,1,128,1,128,127,,,,1,0,0,1,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_23509/eval/dev_long/full/rows.csv
+ERGT alpha 0.50,dev_long,full,24733,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_24733/eval/dev_long/full/rows.csv
+ERGT alpha 0.50,dev_long,full,pooled,1536,1024,1019,5,0,5,512,3,512,508,,,,5,0,0,5,0,,0,0,0,0,0,
+ERGT alpha 0.50,test_ood,full,21101,768,512,486,4,22,26,256,0,128,122,,,,5,25,0,5,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_21101/eval/test_ood/full/rows.csv
+ERGT alpha 0.50,test_ood,full,22307,768,512,402,11,99,110,256,0,128,127,,,,0,110,0,0,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_22307/eval/test_ood/full/rows.csv
+ERGT alpha 0.50,test_ood,full,23509,768,512,367,11,134,145,256,1,128,107,,,,3,145,0,2,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_23509/eval/test_ood/full/rows.csv
+ERGT alpha 0.50,test_ood,full,24733,768,512,510,2,0,2,256,0,128,128,,,,2,0,0,2,0,,0,0,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_24733/eval/test_ood/full/rows.csv
+ERGT alpha 0.50,test_ood,full,pooled,3072,2048,1765,28,255,283,1024,1,512,484,,,,10,280,0,9,0,,0,0,0,0,0,
+ERGT one learned world,dev_long,full,21101,384,256,205,42,9,51,128,2,128,86,,,,51,4,0,51,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/full/rows.csv
+ERGT one learned world,dev_long,full,22307,384,256,253,0,3,3,128,0,128,125,,,,3,0,0,3,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/full/rows.csv
+ERGT one learned world,dev_long,full,23509,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/full/rows.csv
+ERGT one learned world,dev_long,full,24733,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/full/rows.csv
+ERGT one learned world,dev_long,full,pooled,1536,1024,970,42,12,54,512,2,512,467,,,,54,4,0,54,0,,0,0,0,0,0,
+ERGT one learned world,test_ood_fresh,full,21101,768,512,458,29,25,54,256,0,128,96,,,,39,31,0,39,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/test_ood_fresh/full/rows.csv
+ERGT one learned world,test_ood_fresh,full,22307,768,512,490,3,19,22,256,0,128,120,,,,2,20,0,2,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/test_ood_fresh/full/rows.csv
+ERGT one learned world,test_ood_fresh,full,23509,768,512,512,0,0,0,256,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/test_ood_fresh/full/rows.csv
+ERGT one learned world,test_ood_fresh,full,24733,768,512,477,7,28,35,256,1,128,114,,,,8,32,0,6,0,,0,0,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/test_ood_fresh/full/rows.csv
+ERGT one learned world,test_ood_fresh,full,pooled,3072,2048,1937,39,72,111,1024,1,512,458,,,,49,83,0,47,0,,0,0,0,0,0,
+ERGT distance-based potential,dev_long,full,21101,384,256,256,0,0,0,128,4,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/full/rows.csv
+ERGT distance-based potential,dev_long,full,22307,384,256,216,36,4,40,128,4,128,89,,,,39,32,0,39,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/full/rows.csv
+ERGT distance-based potential,dev_long,full,23509,384,256,228,23,5,28,128,1,128,100,,,,28,1,0,28,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/full/rows.csv
+ERGT distance-based potential,dev_long,full,24733,384,256,222,29,5,34,128,11,128,98,,,,34,0,0,34,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/full/rows.csv
+ERGT distance-based potential,dev_long,full,pooled,1536,1024,922,88,14,102,512,20,512,415,,,,101,33,0,101,0,,0,0,0,0,0,
+ERGT distance-based potential,test_ood_fresh,full,21101,768,512,490,5,17,22,256,1,128,123,,,,4,20,0,4,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/test_ood_fresh/full/rows.csv
+ERGT distance-based potential,test_ood_fresh,full,22307,768,512,428,51,33,84,256,4,128,67,,,,62,82,0,56,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/test_ood_fresh/full/rows.csv
+ERGT distance-based potential,test_ood_fresh,full,23509,768,512,467,25,20,45,256,1,128,94,,,,31,29,0,30,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/test_ood_fresh/full/rows.csv
+ERGT distance-based potential,test_ood_fresh,full,24733,768,512,432,45,35,80,256,8,128,80,,,,56,48,0,55,0,,0,0,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/test_ood_fresh/full/rows.csv
+ERGT distance-based potential,test_ood_fresh,full,pooled,3072,2048,1817,126,105,231,1024,14,512,364,,,,153,179,0,145,0,,0,0,0,0,0,
+ERGT one combined world,dev_long,full,21101,384,256,252,1,3,4,128,1,128,126,,,,4,0,0,4,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/full/rows.csv
+ERGT one combined world,dev_long,full,22307,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/full/rows.csv
+ERGT one combined world,dev_long,full,23509,384,256,256,0,0,0,128,0,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/full/rows.csv
+ERGT one combined world,dev_long,full,24733,384,256,249,7,0,7,128,0,128,121,,,,7,0,0,7,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/full/rows.csv
+ERGT one combined world,dev_long,full,pooled,1536,1024,1013,8,3,11,512,1,512,503,,,,11,0,0,11,0,,0,0,0,0,0,
+ERGT one combined world,test_ood_fresh,full,21101,768,512,492,2,18,20,256,2,128,126,,,,2,19,0,2,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/test_ood_fresh/full/rows.csv
+ERGT one combined world,test_ood_fresh,full,22307,768,512,492,1,19,20,256,0,128,122,,,,0,20,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/test_ood_fresh/full/rows.csv
+ERGT one combined world,test_ood_fresh,full,23509,768,512,361,9,142,151,256,0,128,108,,,,0,151,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/test_ood_fresh/full/rows.csv
+ERGT one combined world,test_ood_fresh,full,24733,768,512,479,8,25,33,256,0,128,116,,,,10,32,0,9,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/test_ood_fresh/full/rows.csv
+ERGT one combined world,test_ood_fresh,full,pooled,3072,2048,1824,20,204,224,1024,2,512,472,,,,12,222,0,11,0,,0,0,0,0,0,
+ERGT two combined worlds,dev_long,full,21101,384,256,256,0,0,0,128,1,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/full/rows.csv
+ERGT two combined worlds,dev_long,full,22307,384,256,181,56,19,75,128,0,128,65,,,,75,0,0,75,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/full/rows.csv
+ERGT two combined worlds,dev_long,full,23509,384,256,256,0,0,0,128,2,128,128,,,,0,0,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/full/rows.csv
+ERGT two combined worlds,dev_long,full,24733,384,256,255,0,1,1,128,0,128,128,,,,1,0,0,1,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/full/rows.csv
+ERGT two combined worlds,dev_long,full,pooled,1536,1024,948,56,20,76,512,3,512,449,,,,76,0,0,76,0,,0,0,0,0,0,
+ERGT two combined worlds,test_ood_fresh,full,21101,768,512,403,2,107,109,256,0,128,120,,,,0,109,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/test_ood_fresh/full/rows.csv
+ERGT two combined worlds,test_ood_fresh,full,22307,768,512,420,67,25,92,256,1,128,81,,,,76,75,0,75,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/test_ood_fresh/full/rows.csv
+ERGT two combined worlds,test_ood_fresh,full,23509,768,512,378,7,127,134,256,2,128,113,,,,0,134,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/test_ood_fresh/full/rows.csv
+ERGT two combined worlds,test_ood_fresh,full,24733,768,512,459,3,50,53,256,0,128,120,,,,0,53,0,0,0,,0,0,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/test_ood_fresh/full/rows.csv
+ERGT two combined worlds,test_ood_fresh,full,pooled,3072,2048,1660,79,309,388,1024,3,512,434,,,,76,371,0,75,0,,0,0,0,0,0,

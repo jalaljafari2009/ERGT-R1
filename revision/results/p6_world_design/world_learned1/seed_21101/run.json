@@ -1,0 +1,40 @@
+{
+  "checkpoint_sha256": "fbb6934cce9b3c415391944fd9fbae439ba895b56f7fb359a4412c12ea06e89a",
+  "code_commit": null,
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "eligible": true,
+  "experiment": "world_design",
+  "final_train_probe": {
+    "supported_bypass_0": {
+      "abstain_rate": 0.0,
+      "accuracy": 1.0
+    },
+    "supported_bypass_1": {
+      "abstain_rate": 0.0,
+      "accuracy": 0.484375
+    },
+    "unsupported_mixed": {
+      "abstain_rate": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "finished_utc": "2026-12-06T15:29:44Z",
+  "kind": "ergt_train",
+  "lr_schedule": "cosine_tail",
+  "parameters": 120013,
+  "phase": "P6",
+  "python": "3.13.16",
+  "recipe": "r1_cosine_tail",
+  "run_dir": "revision/results/p6_world_design/world_learned1/seed_21101",
+  "seed": 21101,
+  "smoke": false,
+  "splits_read": [
+    "train"
+  ],
+  "started_utc": "2026-12-06T12:58:46Z",
+  "status": "complete",
+  "steps": 1800,
+  "torch": "2.14.1+cu130",
+  "variant": "world_learned1"
+}

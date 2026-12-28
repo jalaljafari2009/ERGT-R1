@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "9790d3bb6033ccb52e1dc113bf9bc2237f37bb9eef6a7b055d6fd6c8d7a04111",
+  "code_commit": null,
+  "device_name": "Tesla T4",
+  "eligible": true,
+  "experiment": "baselines",
+  "finished_utc": "2026-11-29T12:29:42Z",
+  "kind": "baseline_train",
+  "layers": 2,
+  "lr": 0.0003,
+  "parameters": 134851,
+  "phase": "P3",
+  "recipe": "lru_S1_t1",
+  "run_dir": "revision/results/p3_baselines/final/lru_S1_t1/seed_23509",
+  "seed": 23509,
+  "status": "complete",
+  "steps": 1800,
+  "supervision": "S1",
+  "variant": "lru",
+  "width": 64
+}

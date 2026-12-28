@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "data_seeds_fresh": true,
+    "four_data_seeds": true,
+    "four_optimization_seeds": true,
+    "optimization_and_data_seeds_disjoint": true,
+    "optimization_seeds_fresh": true,
+    "qualification_data_seed_excluded": true,
+    "qualification_optimization_seed_excluded": true
+  },
+  "data_seeds": [
+    21101,
+    22307,
+    23509,
+    24733
+  ],
+  "development_repair_pilot": false,
+  "development_seed_reuse_is_not_confirmatory": false,
+  "optimization_seeds": [
+    17117,
+    18313,
+    19501,
+    20707
+  ],
+  "pass": true
+}

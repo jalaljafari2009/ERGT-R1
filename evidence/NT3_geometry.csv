@@ -1,0 +1,131 @@
+model,panel,band,condition,seed,rows,correct,abstain,wrong,graph_correct,source
+ERGT,t1,all,full,21101,2280,2166,73,41,1956,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1/rows.csv
+ERGT,t1,all,full,22307,2280,2134,120,26,1916,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1/rows.csv
+ERGT,t1,all,full,23509,2280,2008,225,47,1855,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1/rows.csv
+ERGT,t1,all,full,24733,2280,2077,170,33,1884,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1/rows.csv
+ERGT,t1,all,full,pooled,9120,8385,588,147,7611,
+ERGT,t1,5-10 and 12,full,21101,1560,1470,56,34,1290,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1/rows.csv
+ERGT,t1,5-10 and 12,full,22307,1560,1439,99,22,1246,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1/rows.csv
+ERGT,t1,5-10 and 12,full,23509,1560,1330,193,37,1193,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1/rows.csv
+ERGT,t1,5-10 and 12,full,24733,1560,1397,141,22,1237,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1/rows.csv
+ERGT,t1,5-10 and 12,full,pooled,6240,5636,489,115,4966,
+ERGT,t1,all,random_geometry,21101,2280,210,1463,607,26,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1__random_geometry/rows.csv
+ERGT,t1,all,random_geometry,22307,2280,178,1500,602,44,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1__random_geometry/rows.csv
+ERGT,t1,all,random_geometry,23509,2280,152,1519,609,24,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1__random_geometry/rows.csv
+ERGT,t1,all,random_geometry,24733,2280,254,1431,595,36,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1__random_geometry/rows.csv
+ERGT,t1,all,random_geometry,pooled,9120,794,5913,2413,130,
+ERGT,t1,5-10 and 12,random_geometry,21101,1560,86,1057,417,0,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1__random_geometry/rows.csv
+ERGT,t1,5-10 and 12,random_geometry,22307,1560,74,1062,424,0,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1__random_geometry/rows.csv
+ERGT,t1,5-10 and 12,random_geometry,23509,1560,73,1051,436,0,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1__random_geometry/rows.csv
+ERGT,t1,5-10 and 12,random_geometry,24733,1560,118,1008,434,0,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1__random_geometry/rows.csv
+ERGT,t1,5-10 and 12,random_geometry,pooled,6240,351,4178,1711,0,
+ERGT,t1,all,shuffled_geometry,21101,2280,441,1268,571,139,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,all,shuffled_geometry,22307,2280,427,1066,787,152,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,all,shuffled_geometry,23509,2280,286,1148,846,84,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,all,shuffled_geometry,24733,2280,508,1032,740,139,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,all,shuffled_geometry,pooled,9120,1662,4514,2944,514,
+ERGT,t1,5-10 and 12,shuffled_geometry,21101,1560,153,1003,404,1,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,5-10 and 12,shuffled_geometry,22307,1560,164,856,540,1,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,5-10 and 12,shuffled_geometry,23509,1560,100,860,600,0,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,5-10 and 12,shuffled_geometry,24733,1560,225,783,552,2,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1__shuffled_geometry/rows.csv
+ERGT,t1,5-10 and 12,shuffled_geometry,pooled,6240,642,3502,2096,4,
+ERGT,t1,all,no_phi,21101,2280,1784,477,19,1574,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1__no_phi/rows.csv
+ERGT,t1,all,no_phi,22307,2280,1545,730,5,1428,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1__no_phi/rows.csv
+ERGT,t1,all,no_phi,23509,2280,1300,968,12,1223,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1__no_phi/rows.csv
+ERGT,t1,all,no_phi,24733,2280,1602,632,46,1113,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1__no_phi/rows.csv
+ERGT,t1,all,no_phi,pooled,9120,6231,2807,82,5338,
+ERGT,t1,5-10 and 12,no_phi,21101,1560,1145,401,14,977,natural_text_nt3/results/final/ergt_identity/seed_21101/eval/t1__no_phi/rows.csv
+ERGT,t1,5-10 and 12,no_phi,22307,1560,954,603,3,855,natural_text_nt3/results/final/ergt_identity/seed_22307/eval/t1__no_phi/rows.csv
+ERGT,t1,5-10 and 12,no_phi,23509,1560,764,787,9,706,natural_text_nt3/results/final/ergt_identity/seed_23509/eval/t1__no_phi/rows.csv
+ERGT,t1,5-10 and 12,no_phi,24733,1560,992,533,35,592,natural_text_nt3/results/final/ergt_identity/seed_24733/eval/t1__no_phi/rows.csv
+ERGT,t1,5-10 and 12,no_phi,pooled,6240,3855,2324,61,3130,
+ERGT + neighbour transport,t1,all,full,21101,2280,2168,98,14,2085,natural_text_nt3/results/final/ergt/seed_21101/eval/t1/rows.csv
+ERGT + neighbour transport,t1,all,full,22307,2280,2227,36,17,2082,natural_text_nt3/results/final/ergt/seed_22307/eval/t1/rows.csv
+ERGT + neighbour transport,t1,all,full,23509,2280,2196,65,19,2105,natural_text_nt3/results/final/ergt/seed_23509/eval/t1/rows.csv
+ERGT + neighbour transport,t1,all,full,24733,2280,2154,110,16,2010,natural_text_nt3/results/final/ergt/seed_24733/eval/t1/rows.csv
+ERGT + neighbour transport,t1,all,full,pooled,9120,8745,309,66,8282,
+ERGT + neighbour transport,t1,5-10 and 12,full,21101,1560,1465,85,10,1393,natural_text_nt3/results/final/ergt/seed_21101/eval/t1/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,full,22307,1560,1517,30,13,1391,natural_text_nt3/results/final/ergt/seed_22307/eval/t1/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,full,23509,1560,1487,57,16,1407,natural_text_nt3/results/final/ergt/seed_23509/eval/t1/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,full,24733,1560,1452,94,14,1332,natural_text_nt3/results/final/ergt/seed_24733/eval/t1/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,full,pooled,6240,5921,266,53,5523,
+ERGT + neighbour transport,t1,all,random_geometry,21101,2280,292,1320,668,98,natural_text_nt3/results/final/ergt/seed_21101/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,all,random_geometry,22307,2280,260,1252,768,46,natural_text_nt3/results/final/ergt/seed_22307/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,all,random_geometry,23509,2280,207,1479,594,17,natural_text_nt3/results/final/ergt/seed_23509/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,all,random_geometry,24733,2280,320,1368,592,27,natural_text_nt3/results/final/ergt/seed_24733/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,all,random_geometry,pooled,9120,1079,5419,2622,188,
+ERGT + neighbour transport,t1,5-10 and 12,random_geometry,21101,1560,130,954,476,0,natural_text_nt3/results/final/ergt/seed_21101/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,random_geometry,22307,1560,126,878,556,0,natural_text_nt3/results/final/ergt/seed_22307/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,random_geometry,23509,1560,90,1054,416,0,natural_text_nt3/results/final/ergt/seed_23509/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,random_geometry,24733,1560,155,977,428,0,natural_text_nt3/results/final/ergt/seed_24733/eval/t1__random_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,random_geometry,pooled,6240,501,3863,1876,0,
+ERGT + neighbour transport,t1,all,shuffled_geometry,21101,2280,882,638,760,395,natural_text_nt3/results/final/ergt/seed_21101/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,all,shuffled_geometry,22307,2280,791,578,911,247,natural_text_nt3/results/final/ergt/seed_22307/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,all,shuffled_geometry,23509,2280,849,788,643,260,natural_text_nt3/results/final/ergt/seed_23509/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,all,shuffled_geometry,24733,2280,674,878,728,182,natural_text_nt3/results/final/ergt/seed_24733/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,all,shuffled_geometry,pooled,9120,3196,2882,3042,1084,
+ERGT + neighbour transport,t1,5-10 and 12,shuffled_geometry,21101,1560,414,545,601,45,natural_text_nt3/results/final/ergt/seed_21101/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,shuffled_geometry,22307,1560,372,475,713,12,natural_text_nt3/results/final/ergt/seed_22307/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,shuffled_geometry,23509,1560,401,659,500,15,natural_text_nt3/results/final/ergt/seed_23509/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,shuffled_geometry,24733,1560,307,716,537,0,natural_text_nt3/results/final/ergt/seed_24733/eval/t1__shuffled_geometry/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,shuffled_geometry,pooled,6240,1494,2395,2351,72,
+ERGT + neighbour transport,t1,all,no_phi,21101,2280,2181,86,13,2100,natural_text_nt3/results/final/ergt/seed_21101/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,all,no_phi,22307,2280,1550,722,8,1380,natural_text_nt3/results/final/ergt/seed_22307/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,all,no_phi,23509,2280,2000,272,8,1916,natural_text_nt3/results/final/ergt/seed_23509/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,all,no_phi,24733,2280,1827,423,30,1543,natural_text_nt3/results/final/ergt/seed_24733/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,all,no_phi,pooled,9120,7558,1503,59,6939,
+ERGT + neighbour transport,t1,5-10 and 12,no_phi,21101,1560,1480,70,10,1409,natural_text_nt3/results/final/ergt/seed_21101/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,no_phi,22307,1560,936,619,5,797,natural_text_nt3/results/final/ergt/seed_22307/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,no_phi,23509,1560,1318,234,8,1247,natural_text_nt3/results/final/ergt/seed_23509/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,no_phi,24733,1560,1150,383,27,902,natural_text_nt3/results/final/ergt/seed_24733/eval/t1__no_phi/rows.csv
+ERGT + neighbour transport,t1,5-10 and 12,no_phi,pooled,6240,4884,1306,50,4355,
+ERGT without edge features,t1,all,full,21101,2280,1923,211,146,1492,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1/rows.csv
+ERGT without edge features,t1,all,full,22307,2280,1979,227,74,1732,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1/rows.csv
+ERGT without edge features,t1,all,full,23509,2280,1902,302,76,1636,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1/rows.csv
+ERGT without edge features,t1,all,full,24733,2280,1779,308,193,1172,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1/rows.csv
+ERGT without edge features,t1,all,full,pooled,9120,7583,1048,489,6032,
+ERGT without edge features,t1,5-10 and 12,full,21101,1560,1248,188,124,875,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1/rows.csv
+ERGT without edge features,t1,5-10 and 12,full,22307,1560,1307,195,58,1089,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1/rows.csv
+ERGT without edge features,t1,5-10 and 12,full,23509,1560,1235,257,68,1007,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1/rows.csv
+ERGT without edge features,t1,5-10 and 12,full,24733,1560,1123,273,164,601,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1/rows.csv
+ERGT without edge features,t1,5-10 and 12,full,pooled,6240,4913,913,414,3572,
+ERGT without edge features,t1,all,random_geometry,21101,2280,1923,211,146,1492,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,all,random_geometry,22307,2280,1979,227,74,1732,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,all,random_geometry,23509,2280,1902,302,76,1636,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,all,random_geometry,24733,2280,1779,308,193,1172,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,all,random_geometry,pooled,9120,7583,1048,489,6032,
+ERGT without edge features,t1,5-10 and 12,random_geometry,21101,1560,1248,188,124,875,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,random_geometry,22307,1560,1307,195,58,1089,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,random_geometry,23509,1560,1235,257,68,1007,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,random_geometry,24733,1560,1123,273,164,601,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1__random_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,random_geometry,pooled,6240,4913,913,414,3572,
+ERGT without edge features,t1,all,shuffled_geometry,21101,2280,1923,211,146,1492,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,all,shuffled_geometry,22307,2280,1979,227,74,1732,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,all,shuffled_geometry,23509,2280,1902,302,76,1636,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,all,shuffled_geometry,24733,2280,1779,308,193,1172,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,all,shuffled_geometry,pooled,9120,7583,1048,489,6032,
+ERGT without edge features,t1,5-10 and 12,shuffled_geometry,21101,1560,1248,188,124,875,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,shuffled_geometry,22307,1560,1307,195,58,1089,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,shuffled_geometry,23509,1560,1235,257,68,1007,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,shuffled_geometry,24733,1560,1123,273,164,601,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1__shuffled_geometry/rows.csv
+ERGT without edge features,t1,5-10 and 12,shuffled_geometry,pooled,6240,4913,913,414,3572,
+ERGT without edge features,t1,all,no_phi,21101,2280,1923,211,146,1492,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,all,no_phi,22307,2280,1979,227,74,1732,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,all,no_phi,23509,2280,1902,302,76,1636,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,all,no_phi,24733,2280,1779,308,193,1172,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,all,no_phi,pooled,9120,7583,1048,489,6032,
+ERGT without edge features,t1,5-10 and 12,no_phi,21101,1560,1248,188,124,875,natural_text_nt3/results/final/ergt_identity_noedge/seed_21101/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,5-10 and 12,no_phi,22307,1560,1307,195,58,1089,natural_text_nt3/results/final/ergt_identity_noedge/seed_22307/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,5-10 and 12,no_phi,23509,1560,1235,257,68,1007,natural_text_nt3/results/final/ergt_identity_noedge/seed_23509/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,5-10 and 12,no_phi,24733,1560,1123,273,164,601,natural_text_nt3/results/final/ergt_identity_noedge/seed_24733/eval/t1__no_phi/rows.csv
+ERGT without edge features,t1,5-10 and 12,no_phi,pooled,6240,4913,913,414,3572,
+Transformer with shared solver,t1,all,full,21101,2280,1623,536,121,1263,natural_text_nt3/results/final/arm_b/seed_21101/eval/t1/rows.csv
+Transformer with shared solver,t1,all,full,22307,2280,2059,138,83,1866,natural_text_nt3/results/final/arm_b/seed_22307/eval/t1/rows.csv
+Transformer with shared solver,t1,all,full,23509,2280,1862,324,94,1368,natural_text_nt3/results/final/arm_b/seed_23509/eval/t1/rows.csv
+Transformer with shared solver,t1,all,full,24733,2280,1922,278,80,1577,natural_text_nt3/results/final/arm_b/seed_24733/eval/t1/rows.csv
+Transformer with shared solver,t1,all,full,pooled,9120,7466,1276,378,6074,
+Transformer with shared solver,t1,5-10 and 12,full,21101,1560,988,477,95,683,natural_text_nt3/results/final/arm_b/seed_21101/eval/t1/rows.csv
+Transformer with shared solver,t1,5-10 and 12,full,22307,1560,1376,116,68,1206,natural_text_nt3/results/final/arm_b/seed_22307/eval/t1/rows.csv
+Transformer with shared solver,t1,5-10 and 12,full,23509,1560,1204,276,80,780,natural_text_nt3/results/final/arm_b/seed_23509/eval/t1/rows.csv
+Transformer with shared solver,t1,5-10 and 12,full,24733,1560,1259,232,69,957,natural_text_nt3/results/final/arm_b/seed_24733/eval/t1/rows.csv
+Transformer with shared solver,t1,5-10 and 12,full,pooled,6240,4827,1101,312,3626,

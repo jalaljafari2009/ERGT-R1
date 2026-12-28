@@ -1,0 +1,110 @@
+{
+ "2": {
+  "made": 10,
+  "asked": 10,
+  "seconds": 2.5,
+  "sibling_share": 0.45,
+  "answers": {
+   "mother": 2,
+   "daughter": 1,
+   "son": 1,
+   "brother": 1,
+   "granddaughter": 1,
+   "grandson": 1,
+   "sister": 1,
+   "father": 1
+  }
+ },
+ "4": {
+  "made": 10,
+  "asked": 10,
+  "seconds": 3.0,
+  "sibling_share": 0.175,
+  "answers": {
+   "grandfather": 3,
+   "uncle": 1,
+   "niece": 1,
+   "granddaughter": 1,
+   "father": 1,
+   "daughter": 1,
+   "grandson": 1,
+   "brother": 1
+  }
+ },
+ "6": {
+  "made": 10,
+  "asked": 10,
+  "seconds": 2.7,
+  "sibling_share": 0.217,
+  "answers": {
+   "daughter": 2,
+   "brother": 1,
+   "father": 1,
+   "mother": 1,
+   "grandmother": 1,
+   "uncle": 1,
+   "grandson": 1,
+   "aunt": 1
+  }
+ },
+ "8": {
+  "made": 10,
+  "asked": 10,
+  "seconds": 6.7,
+  "sibling_share": 0.225,
+  "answers": {
+   "aunt": 2,
+   "granddaughter": 2,
+   "sister": 1,
+   "mother": 1,
+   "son-in-law": 1,
+   "grandson": 1,
+   "uncle": 1,
+   "grandfather": 1
+  }
+ },
+ "10": {
+  "made": 10,
+  "asked": 10,
+  "seconds": 20.7,
+  "sibling_share": 0.16,
+  "answers": {
+   "daughter": 3,
+   "uncle": 2,
+   "mother": 2,
+   "grandfather": 1,
+   "grandmother": 1,
+   "sister": 1
+  }
+ },
+ "12": {
+  "made": 10,
+  "asked": 10,
+  "seconds": 38.9,
+  "sibling_share": 0.192,
+  "answers": {
+   "nephew": 2,
+   "grandfather": 2,
+   "grandmother": 2,
+   "granddaughter": 2,
+   "aunt": 1,
+   "grandson": 1
+  }
+ },
+ "16": {
+  "made": 1,
+  "asked": 10,
+  "seconds": 242.1,
+  "sibling_share": 0.188,
+  "answers": {
+   "grandfather": 1
+  }
+ },
+ "24": {
+  "made": 0,
+  "asked": 10,
+  "seconds": 460.3,
+  "sibling_share": 0.0,
+  "answers": {}
+ }
+}

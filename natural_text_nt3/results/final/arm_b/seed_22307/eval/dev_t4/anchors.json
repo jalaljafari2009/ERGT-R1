@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1647,
+    "on_kinship_word": 0.9732847601700061,
+    "word_is_relation": 0.5361262902246509,
+    "word_same_type": 0.9732847601700061,
+    "window_has_kinship_word": 0.9981785063752276,
+    "window_same_type": 0.9981785063752276,
+    "same_sentence": 0.9277474195506983,
+    "between_names": 0.9489981785063752
+  },
+  "correctly_read": {
+    "read_relations": 1598,
+    "on_kinship_word": 0.976846057571965,
+    "word_is_relation": 0.5369211514392991,
+    "word_same_type": 0.976846057571965,
+    "window_has_kinship_word": 0.9993742177722152,
+    "window_same_type": 0.9993742177722152,
+    "same_sentence": 0.9561952440550688,
+    "between_names": 0.9505632040050063
+  },
+  "wrongly_read": {
+    "read_relations": 49,
+    "on_kinship_word": 0.8571428571428571,
+    "word_is_relation": 0.5102040816326531,
+    "word_same_type": 0.8571428571428571,
+    "window_has_kinship_word": 0.9591836734693877,
+    "window_same_type": 0.9591836734693877,
+    "same_sentence": 0.0,
+    "between_names": 0.8979591836734694
+  },
+  "top_anchor_tokens": [
+    [
+      "father",
+      226
+    ],
+    [
+      "mother",
+      210
+    ],
+    [
+      "daughter",
+      210
+    ],
+    [
+      "son",
+      209
+    ],
+    [
+      "sister",
+      184
+    ],
+    [
+      "brother",
+      136
+    ],
+    [
+      "husband",
+      68
+    ],
+    [
+      "wife",
+      66
+    ],
+    [
+      "grandfather",
+      52
+    ],
+    [
+      "granddaughter",
+      44
+    ],
+    [
+      "uncle",
+      40
+    ],
+    [
+      "grandson",
+      38
+    ],
+    [
+      "aunt",
+      36
+    ],
+    [
+      "grandmother",
+      36
+    ],
+    [
+      "niece",
+      26
+    ],
+    [
+      "nephew",
+      22
+    ],
+    [
+      "with",
+      11
+    ],
+    [
+      "take",
+      6
+    ],
+    [
+      "for",
+      6
+    ],
+    [
+      "<name>",
+      5
+    ],
+    [
+      "'",
+      4
+    ],
+    [
+      "up",
+      2
+    ],
+    [
+      "that",
+      2
+    ],
+    [
+      "had",
+      2
+    ],
+    [
+      "taking",
+      2
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 615,
+    "on_kinship_word": 0.9739837398373984,
+    "word_is_relation": 0.526829268292683,
+    "word_same_type": 0.9739837398373984,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9398373983739837,
+    "between_names": 0.959349593495935
+  },
+  "hop_6": {
+    "read_relations": 1032,
+    "on_kinship_word": 0.9728682170542635,
+    "word_is_relation": 0.5416666666666666,
+    "word_same_type": 0.9728682170542635,
+    "window_has_kinship_word": 0.997093023255814,
+    "window_same_type": 0.997093023255814,
+    "same_sentence": 0.9205426356589147,
+    "between_names": 0.9428294573643411
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

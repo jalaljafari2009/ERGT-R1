@@ -1,0 +1,203 @@
+model,source_group,split,intervention,rule,runs,pooled_pct,seed_sd_pp,min_seed_pct,supported,correct,abstain,wrong,unsupported,false_accept,h32_n,h32_correct
+answer_only,retrained setting (development only),dev_long,full,single_path,4,0.0,0.0,0.0,1024,0,1024,0,512,0,512,0
+answer_only,retrained setting (development only),dev_short,full,single_path,4,0.0,0.0,0.0,512,0,512,0,256,0,0,0
+gamma0,retrained setting (development only),dev_long,full,single_path,4,99.6094,0.3189,99.2188,1024,1020,1,3,512,5,512,508
+gamma0,retrained setting (development only),dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+kernel_identity,evaluation,dev_long,full,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,evaluation,test_id,full,single_path,4,99.8535,0.187,99.6094,2048,2045,0,3,1024,2,512,510
+kernel_identity,evaluation,test_id_fresh,full,single_path,4,99.9023,0.1953,99.6094,2048,2046,1,1,1024,4,512,510
+kernel_identity,evaluation,test_ood,full,single_path,4,91.5527,11.0282,76.3672,2048,1875,16,157,1024,8,512,483
+kernel_identity,evaluation,test_ood_fresh,full,single_path,4,91.9434,10.3759,77.9297,2048,1883,12,153,1024,7,512,492
+kernel_identity,graph interventions,dev_long,direct_world_gate,single_path,4,9.7656,10.9002,0.3906,1024,100,893,31,512,17,512,0
+kernel_identity,graph interventions,dev_long,drop_world_0,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,drop_world_1,single_path,4,99.8047,0.3906,99.2188,1024,1022,0,2,512,4,512,510
+kernel_identity,graph interventions,dev_long,drop_world_2,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,drop_world_3,single_path,4,99.9023,0.1953,99.6094,1024,1023,0,1,512,5,512,511
+kernel_identity,graph interventions,dev_long,drop_world_4,single_path,4,99.6094,0.7812,98.4375,1024,1020,0,4,512,4,512,508
+kernel_identity,graph interventions,dev_long,drop_world_5,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,drop_world_6,single_path,4,56.0547,20.0922,29.6875,1024,574,403,47,512,42,512,237
+kernel_identity,graph interventions,dev_long,drop_world_7,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,full,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,no_cone,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,no_event_backreaction,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,no_memory_geometry,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,no_multiscale_backbone,single_path,4,43.75,23.5501,20.3125,1024,448,494,82,512,35,512,78
+kernel_identity,graph interventions,dev_long,no_phi,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,no_world_transitions,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,random_geometry,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_long,shuffled_geometry,single_path,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,512,509
+kernel_identity,graph interventions,dev_short,direct_world_gate,single_path,4,98.8281,1.496,96.875,512,506,2,4,256,3,0,0
+kernel_identity,graph interventions,dev_short,drop_world_0,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,drop_world_1,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,drop_world_2,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,drop_world_3,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,drop_world_4,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,drop_world_5,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,drop_world_6,single_path,4,61.9141,24.3684,26.5625,512,317,181,14,256,14,0,0
+kernel_identity,graph interventions,dev_short,drop_world_7,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,no_cone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,no_event_backreaction,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,no_memory_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,no_multiscale_backbone,single_path,4,99.8047,0.3906,99.2188,512,511,0,1,256,1,0,0
+kernel_identity,graph interventions,dev_short,no_phi,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,no_world_transitions,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,random_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_identity,graph interventions,dev_short,shuffled_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+kernel_mix25,evaluation,dev_long,full,single_path,4,100.0,0.0,100.0,1024,1024,0,0,512,0,512,512
+kernel_mix25,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+kernel_mix25,evaluation,test_id,full,single_path,4,99.9512,0.0977,99.8047,2048,2047,1,0,1024,0,512,511
+kernel_mix25,evaluation,test_ood,full,single_path,4,93.4082,4.2743,88.2812,2048,1913,28,107,1024,0,512,482
+kernel_mix50,evaluation,dev_long,full,single_path,4,99.5117,0.7394,98.4375,1024,1019,5,0,512,3,512,508
+kernel_mix50,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+kernel_mix50,evaluation,test_id,full,single_path,4,99.4629,0.7373,98.4375,2048,2037,9,2,1024,0,512,503
+kernel_mix50,evaluation,test_ood,full,single_path,4,86.1816,13.2385,71.6797,2048,1765,28,255,1024,1,512,484
+kernel_qk,evaluation,dev_long,full,single_path,4,96.9727,3.2585,92.9688,1024,993,18,13,512,11,512,481
+kernel_qk,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+kernel_qk,evaluation,test_id,full,single_path,4,99.0234,1.5706,96.6797,2048,2028,10,10,1024,20,512,493
+kernel_qk,evaluation,test_ood,full,single_path,4,87.9883,10.574,72.2656,2048,1802,44,202,1024,26,512,436
+kernel_random,evaluation,dev_long,full,single_path,4,44.8242,4.3891,39.8438,1024,459,497,68,512,69,512,229
+kernel_random,evaluation,dev_short,full,single_path,4,64.2578,6.7621,57.8125,512,329,141,42,256,38,0,0
+kernel_random,evaluation,test_id,full,single_path,4,51.5625,1.9335,49.4141,2048,1056,863,129,1024,114,512,211
+kernel_random,evaluation,test_ood,full,single_path,4,49.4141,6.4876,40.4297,2048,1012,861,175,1024,252,512,247
+nt_tau036,retrained setting (development only),dev_long,full,single_path,4,90.918,10.4979,75.7812,1024,931,79,14,512,18,512,434
+nt_tau036,retrained setting (development only),dev_short,full,single_path,4,99.8047,0.3906,99.2188,512,511,1,0,256,2,0,0
+nt_tau144,retrained setting (development only),dev_long,full,single_path,4,78.2227,20.7543,54.2969,1024,801,181,42,512,23,512,379
+nt_tau144,retrained setting (development only),dev_short,full,single_path,4,97.8516,2.5012,95.3125,512,501,5,6,256,1,0,0
+r1_cosine_tail,evaluation,dev_long,full,single_path,4,94.1406,7.0312,84.375,1024,964,44,16,512,27,512,460
+r1_cosine_tail,evaluation,dev_long,no_multiscale_backbone,single_path,4,29.7852,14.4245,12.1094,1024,305,636,83,512,32,512,18
+r1_cosine_tail,evaluation,dev_long,no_transport,single_path,4,82.2266,5.9626,74.2188,1024,842,165,17,512,27,512,402
+r1_cosine_tail,evaluation,dev_long,random_geometry,single_path,4,34.668,3.7109,29.6875,1024,355,618,51,512,53,512,202
+r1_cosine_tail,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,evaluation,dev_short,no_multiscale_backbone,single_path,4,99.6094,0.7812,98.4375,512,510,0,2,256,4,0,0
+r1_cosine_tail,evaluation,dev_short,no_transport,single_path,4,87.5,0.0,87.5,512,448,64,0,256,2,0,0
+r1_cosine_tail,evaluation,dev_short,random_geometry,single_path,4,29.4922,4.0532,26.5625,512,151,331,30,256,22,0,0
+r1_cosine_tail,evaluation,test_id,full,single_path,4,96.0449,5.0287,89.0625,2048,1967,67,14,1024,24,512,442
+r1_cosine_tail,evaluation,test_id,no_multiscale_backbone,single_path,4,63.8672,5.5174,58.0078,2048,1308,634,106,1024,40,512,18
+r1_cosine_tail,evaluation,test_id,no_transport,single_path,4,84.0332,4.5676,77.7344,2048,1721,311,16,1024,24,512,388
+r1_cosine_tail,evaluation,test_id,random_geometry,single_path,4,36.8164,6.0231,31.8359,2048,754,1195,99,1024,113,512,197
+r1_cosine_tail,evaluation,test_id_fresh,full,single_path,4,97.0703,4.4624,90.4297,2048,1988,41,19,1024,36,512,460
+r1_cosine_tail,evaluation,test_ood,full,single_path,4,87.8906,3.9676,83.5938,2048,1800,64,184,1024,50,512,431
+r1_cosine_tail,evaluation,test_ood,no_multiscale_backbone,single_path,4,57.666,10.5292,46.875,2048,1181,676,191,1024,45,512,19
+r1_cosine_tail,evaluation,test_ood,no_transport,single_path,4,66.1133,1.9693,63.2812,2048,1354,102,592,1024,50,512,385
+r1_cosine_tail,evaluation,test_ood,random_geometry,single_path,4,38.2324,6.0817,31.25,2048,783,1014,251,1024,296,512,203
+r1_cosine_tail,evaluation,test_ood_fresh,full,single_path,4,86.5234,2.0731,83.9844,2048,1772,80,196,1024,54,512,414
+r1_cosine_tail,graph interventions,dev_long,direct_world_gate,single_path,4,1.8555,2.0266,0.0,1024,19,998,7,512,3,512,0
+r1_cosine_tail,graph interventions,dev_long,drop_world_0,single_path,4,91.3086,6.3579,82.0312,1024,935,58,31,512,23,512,439
+r1_cosine_tail,graph interventions,dev_long,drop_world_1,single_path,4,93.6523,7.0916,83.5938,1024,959,47,18,512,25,512,457
+r1_cosine_tail,graph interventions,dev_long,drop_world_2,single_path,4,94.1406,6.9512,84.375,1024,964,40,20,512,26,512,462
+r1_cosine_tail,graph interventions,dev_long,drop_world_3,single_path,4,93.9453,7.2905,83.5938,1024,962,47,15,512,27,512,460
+r1_cosine_tail,graph interventions,dev_long,drop_world_4,single_path,4,94.3359,7.2204,83.9844,1024,966,42,16,512,26,512,461
+r1_cosine_tail,graph interventions,dev_long,drop_world_5,single_path,4,88.6719,11.5834,77.7344,1024,908,93,23,512,29,512,436
+r1_cosine_tail,graph interventions,dev_long,drop_world_6,single_path,4,83.9844,18.4409,57.8125,1024,860,132,32,512,31,512,400
+r1_cosine_tail,graph interventions,dev_long,drop_world_7,single_path,4,58.2031,31.7137,29.6875,1024,596,389,39,512,49,512,284
+r1_cosine_tail,graph interventions,dev_long,full,single_path,4,94.1406,7.0312,84.375,1024,964,44,16,512,27,512,460
+r1_cosine_tail,graph interventions,dev_long,no_cone,single_path,4,94.1406,7.0312,84.375,1024,964,44,16,512,27,512,460
+r1_cosine_tail,graph interventions,dev_long,no_event_backreaction,single_path,4,94.1406,7.0312,84.375,1024,964,44,16,512,27,512,460
+r1_cosine_tail,graph interventions,dev_long,no_memory_geometry,single_path,4,91.6016,8.2587,79.6875,1024,938,64,22,512,39,512,452
+r1_cosine_tail,graph interventions,dev_long,no_multiscale_backbone,single_path,4,29.7852,14.4245,12.1094,1024,305,636,83,512,32,512,18
+r1_cosine_tail,graph interventions,dev_long,no_phi,single_path,4,90.2344,8.2124,80.0781,1024,924,76,24,512,27,512,454
+r1_cosine_tail,graph interventions,dev_long,no_world_transitions,single_path,4,94.1406,7.0312,84.375,1024,964,44,16,512,27,512,460
+r1_cosine_tail,graph interventions,dev_long,random_geometry,single_path,4,35.1562,3.9964,29.6875,1024,360,617,47,512,50,512,205
+r1_cosine_tail,graph interventions,dev_long,shuffled_geometry,single_path,4,35.1562,4.134,29.6875,1024,360,615,49,512,44,512,207
+r1_cosine_tail,graph interventions,dev_short,direct_world_gate,single_path,4,96.2891,1.846,93.75,512,493,7,12,256,5,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_0,single_path,4,99.8047,0.3906,99.2188,512,511,0,1,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_1,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_2,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_3,single_path,4,100.0,0.0,100.0,512,512,0,0,256,1,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_4,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_5,single_path,4,96.6797,5.1969,89.0625,512,495,11,6,256,3,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_6,single_path,4,97.2656,5.4688,89.0625,512,498,10,4,256,3,0,0
+r1_cosine_tail,graph interventions,dev_short,drop_world_7,single_path,4,53.9062,30.345,26.5625,512,276,214,22,256,15,0,0
+r1_cosine_tail,graph interventions,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,no_cone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,no_event_backreaction,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,no_memory_geometry,single_path,4,97.2656,3.1574,94.5312,512,498,10,4,256,3,0,0
+r1_cosine_tail,graph interventions,dev_short,no_multiscale_backbone,single_path,4,99.6094,0.7812,98.4375,512,510,0,2,256,4,0,0
+r1_cosine_tail,graph interventions,dev_short,no_phi,single_path,4,99.4141,0.748,98.4375,512,509,2,1,256,1,0,0
+r1_cosine_tail,graph interventions,dev_short,no_world_transitions,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+r1_cosine_tail,graph interventions,dev_short,random_geometry,single_path,4,29.4922,4.0532,26.5625,512,151,331,30,256,22,0,0
+r1_cosine_tail,graph interventions,dev_short,shuffled_geometry,single_path,4,30.2734,5.1576,26.5625,512,155,329,28,256,21,0,0
+retrain_no_backreaction,retrained setting (development only),dev_long,full,single_path,4,98.5352,2.9297,94.1406,1024,1009,10,5,512,6,512,497
+retrain_no_backreaction,retrained setting (development only),dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+retrain_no_closure,retrained setting (development only),dev_long,full,single_path,4,52.0508,28.884,23.4375,1024,533,418,73,512,29,512,138
+retrain_no_closure,retrained setting (development only),dev_short,full,single_path,4,99.6094,0.7812,98.4375,512,510,1,1,256,2,0,0
+retrain_no_memory,retrained setting (development only),dev_long,full,single_path,4,99.0234,1.9531,96.0938,1024,1014,8,2,512,6,512,512
+retrain_no_memory,retrained setting (development only),dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+topk32,retrained setting (development only),dev_long,full,single_path,4,100.0,0.0,100.0,1024,1024,0,0,512,2,512,512
+topk32,retrained setting (development only),dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+topk8,retrained setting (development only),dev_long,full,single_path,4,98.4375,3.125,93.75,1024,1008,7,9,512,13,512,512
+topk8,retrained setting (development only),dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,dev_long,direct_world_gate,single_path,4,0.9766,1.0335,0.0,1024,10,1009,5,512,2,512,0
+world_learned1,evaluation,dev_long,full,single_path,4,94.7266,9.7812,80.0781,1024,970,42,12,512,2,512,467
+world_learned1,evaluation,dev_long,no_cone,single_path,4,94.7266,9.7812,80.0781,1024,970,42,12,512,2,512,467
+world_learned1,evaluation,dev_long,no_memory_geometry,single_path,4,94.7266,9.7812,80.0781,1024,970,42,12,512,2,512,467
+world_learned1,evaluation,dev_long,no_multiscale_backbone,single_path,4,46.875,8.2372,37.1094,1024,480,456,88,512,28,512,75
+world_learned1,evaluation,dev_long,no_phi,single_path,4,94.7266,9.7812,80.0781,1024,970,42,12,512,2,512,467
+world_learned1,evaluation,dev_long,random_geometry,single_path,4,94.7266,9.7812,80.0781,1024,970,42,12,512,2,512,467
+world_learned1,evaluation,dev_long,shuffled_geometry,single_path,4,94.7266,9.7812,80.0781,1024,970,42,12,512,2,512,467
+world_learned1,evaluation,dev_short,direct_world_gate,single_path,4,87.5,11.4287,71.0938,512,448,37,27,256,5,0,0
+world_learned1,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,dev_short,no_cone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,dev_short,no_memory_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,dev_short,no_multiscale_backbone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,5,0,0
+world_learned1,evaluation,dev_short,no_phi,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,dev_short,random_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,dev_short,shuffled_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_learned1,evaluation,test_id_fresh,full,single_path,4,97.9492,4.1016,91.7969,2048,2006,26,16,1024,0,512,477
+world_learned1,evaluation,test_ood_fresh,full,single_path,4,94.5801,4.432,89.4531,2048,1937,39,72,1024,1,512,458
+world_local1,evaluation,dev_long,direct_world_gate,single_path,4,0.0,0.0,0.0,1024,0,1024,0,512,0,512,0
+world_local1,evaluation,dev_long,full,single_path,4,90.0391,6.9109,84.375,1024,922,88,14,512,20,512,415
+world_local1,evaluation,dev_long,no_cone,single_path,4,90.0391,6.9109,84.375,1024,922,88,14,512,20,512,415
+world_local1,evaluation,dev_long,no_memory_geometry,single_path,4,90.0391,6.9109,84.375,1024,922,88,14,512,20,512,415
+world_local1,evaluation,dev_long,no_multiscale_backbone,single_path,4,62.4023,23.5509,33.9844,1024,639,287,98,512,38,512,249
+world_local1,evaluation,dev_long,no_phi,single_path,4,90.0391,6.9109,84.375,1024,922,88,14,512,20,512,415
+world_local1,evaluation,dev_long,random_geometry,single_path,4,90.0391,6.9109,84.375,1024,922,88,14,512,20,512,415
+world_local1,evaluation,dev_long,shuffled_geometry,single_path,4,90.0391,6.9109,84.375,1024,922,88,14,512,20,512,415
+world_local1,evaluation,dev_short,direct_world_gate,single_path,4,15.625,3.5516,12.5,512,80,396,36,256,10,0,0
+world_local1,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+world_local1,evaluation,dev_short,no_cone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+world_local1,evaluation,dev_short,no_memory_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+world_local1,evaluation,dev_short,no_multiscale_backbone,single_path,4,99.2188,1.5625,96.875,512,508,1,3,256,2,0,0
+world_local1,evaluation,dev_short,no_phi,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+world_local1,evaluation,dev_short,random_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+world_local1,evaluation,dev_short,shuffled_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,2,0,0
+world_local1,evaluation,test_id_fresh,full,single_path,4,94.8242,3.3394,91.2109,2048,1942,82,24,1024,19,512,426
+world_local1,evaluation,test_ood_fresh,full,single_path,4,88.7207,5.7771,83.5938,2048,1817,126,105,1024,14,512,364
+world_mix1,evaluation,dev_long,direct_world_gate,single_path,4,0.6836,0.6671,0.0,1024,7,1013,4,512,0,512,0
+world_mix1,evaluation,dev_long,full,single_path,4,98.9258,1.3295,97.2656,1024,1013,8,3,512,1,512,503
+world_mix1,evaluation,dev_long,no_cone,single_path,4,98.9258,1.3295,97.2656,1024,1013,8,3,512,1,512,503
+world_mix1,evaluation,dev_long,no_memory_geometry,single_path,4,98.9258,1.3295,97.2656,1024,1013,8,3,512,1,512,503
+world_mix1,evaluation,dev_long,no_multiscale_backbone,single_path,4,67.5781,12.0399,55.4688,1024,692,235,97,512,39,512,228
+world_mix1,evaluation,dev_long,no_phi,single_path,4,98.9258,1.3295,97.2656,1024,1013,8,3,512,1,512,503
+world_mix1,evaluation,dev_long,random_geometry,single_path,4,98.9258,1.3295,97.2656,1024,1013,8,3,512,1,512,503
+world_mix1,evaluation,dev_long,shuffled_geometry,single_path,4,98.9258,1.3295,97.2656,1024,1013,8,3,512,1,512,503
+world_mix1,evaluation,dev_short,direct_world_gate,single_path,4,93.9453,3.0174,90.625,512,481,12,19,256,7,0,0
+world_mix1,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,dev_short,no_cone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,dev_short,no_memory_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,dev_short,no_multiscale_backbone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,dev_short,no_phi,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,dev_short,random_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,dev_short,shuffled_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix1,evaluation,test_id_fresh,full,single_path,4,99.7559,0.4883,99.0234,2048,2043,5,0,1024,0,512,507
+world_mix1,evaluation,test_ood_fresh,full,single_path,4,89.0625,12.4276,70.5078,2048,1824,20,204,1024,2,512,472
+world_mix2,evaluation,dev_long,direct_world_gate,single_path,4,0.7812,1.0578,0.0,1024,8,1014,2,512,3,512,0
+world_mix2,evaluation,dev_long,full,single_path,4,92.5781,14.5845,70.7031,1024,948,56,20,512,3,512,449
+world_mix2,evaluation,dev_long,no_cone,single_path,4,92.5781,14.5845,70.7031,1024,948,56,20,512,3,512,449
+world_mix2,evaluation,dev_long,no_memory_geometry,single_path,4,92.5781,14.5845,70.7031,1024,948,56,20,512,3,512,449
+world_mix2,evaluation,dev_long,no_multiscale_backbone,single_path,4,57.0312,25.0589,19.9219,1024,584,349,91,512,35,512,198
+world_mix2,evaluation,dev_long,no_phi,single_path,4,92.5781,14.5845,70.7031,1024,948,56,20,512,3,512,449
+world_mix2,evaluation,dev_long,random_geometry,single_path,4,92.5781,14.5845,70.7031,1024,948,56,20,512,3,512,449
+world_mix2,evaluation,dev_long,shuffled_geometry,single_path,4,92.5781,14.5845,70.7031,1024,948,56,20,512,3,512,449
+world_mix2,evaluation,dev_short,direct_world_gate,single_path,4,96.2891,3.2133,92.1875,512,493,7,12,256,8,0,0
+world_mix2,evaluation,dev_short,full,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,dev_short,no_cone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,dev_short,no_memory_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,dev_short,no_multiscale_backbone,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,dev_short,no_phi,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,dev_short,random_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,dev_short,shuffled_geometry,single_path,4,100.0,0.0,100.0,512,512,0,0,256,0,0,0
+world_mix2,evaluation,test_id_fresh,full,single_path,4,96.3379,7.3242,85.3516,2048,1973,62,13,1024,6,512,454
+world_mix2,evaluation,test_ood_fresh,full,single_path,4,81.0547,6.6464,73.8281,2048,1660,79,309,1024,3,512,434

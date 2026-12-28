@@ -1,0 +1,167 @@
+{
+  "chance_kinship_word": 0.08665218440743423,
+  "all": {
+    "read_relations": 17873,
+    "on_kinship_word": 0.7966206009063951,
+    "word_is_relation": 0.5197784367481676,
+    "word_same_type": 0.791696973087898,
+    "window_has_kinship_word": 0.9328036703407374,
+    "window_same_type": 0.9218374083813573,
+    "same_sentence": 0.8918480389414201,
+    "between_names": 0.9320203659150674
+  },
+  "correctly_read": {
+    "read_relations": 17063,
+    "on_kinship_word": 0.7993904940514563,
+    "word_is_relation": 0.5235890523354627,
+    "word_same_type": 0.7950536248022037,
+    "window_has_kinship_word": 0.9365293324737737,
+    "window_same_type": 0.9264490417863213,
+    "same_sentence": 0.9112699994139366,
+    "between_names": 0.9346539295551779
+  },
+  "wrongly_read": {
+    "read_relations": 810,
+    "on_kinship_word": 0.7382716049382716,
+    "word_is_relation": 0.43950617283950616,
+    "word_same_type": 0.7209876543209877,
+    "window_has_kinship_word": 0.854320987654321,
+    "window_same_type": 0.8246913580246914,
+    "same_sentence": 0.48271604938271606,
+    "between_names": 0.8765432098765432
+  },
+  "top_anchor_tokens": [
+    [
+      "brother",
+      2507
+    ],
+    [
+      "sister",
+      2336
+    ],
+    [
+      "daughter",
+      1948
+    ],
+    [
+      "son",
+      1447
+    ],
+    [
+      "father",
+      1296
+    ],
+    [
+      "her",
+      1176
+    ],
+    [
+      "mother",
+      1115
+    ],
+    [
+      "wife",
+      743
+    ],
+    [
+      "husband",
+      534
+    ],
+    [
+      "his",
+      496
+    ],
+    [
+      "s",
+      428
+    ],
+    [
+      "grandfather",
+      385
+    ],
+    [
+      "uncle",
+      353
+    ],
+    [
+      "aunt",
+      341
+    ],
+    [
+      "grandmother",
+      332
+    ],
+    [
+      "grandson",
+      308
+    ],
+    [
+      "granddaughter",
+      260
+    ],
+    [
+      "mom",
+      178
+    ],
+    [
+      "nephew",
+      168
+    ],
+    [
+      "dad",
+      166
+    ],
+    [
+      "niece",
+      165
+    ],
+    [
+      "brothers",
+      151
+    ],
+    [
+      "and",
+      115
+    ],
+    [
+      "daughters",
+      78
+    ],
+    [
+      "a",
+      75
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 4061,
+    "on_kinship_word": 0.8160551588278749,
+    "word_is_relation": 0.5168677665599606,
+    "word_same_type": 0.8123614873183945,
+    "window_has_kinship_word": 0.9406550110810146,
+    "window_same_type": 0.9322826889928589,
+    "same_sentence": 0.8985471558729377,
+    "between_names": 0.9401625215464171
+  },
+  "hop_3": {
+    "read_relations": 5990,
+    "on_kinship_word": 0.7943238731218698,
+    "word_is_relation": 0.5237061769616027,
+    "word_same_type": 0.7908180300500834,
+    "window_has_kinship_word": 0.9358931552587646,
+    "window_same_type": 0.9247078464106845,
+    "same_sentence": 0.8984974958263773,
+    "between_names": 0.9337228714524207
+  },
+  "hop_4": {
+    "read_relations": 7822,
+    "on_kinship_word": 0.7882894400409103,
+    "word_is_relation": 0.5182817693684479,
+    "word_same_type": 0.7816415239069292,
+    "window_has_kinship_word": 0.9263615443620558,
+    "window_same_type": 0.9142163129634364,
+    "same_sentence": 0.8832779340322168,
+    "between_names": 0.9264893889030938
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4523996298978196
+}

@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1612,
+    "on_kinship_word": 0.2661290322580645,
+    "word_is_relation": 0.26054590570719605,
+    "word_same_type": 0.2655086848635236,
+    "window_has_kinship_word": 0.9975186104218362,
+    "window_same_type": 0.9956575682382134,
+    "same_sentence": 0.96712158808933,
+    "between_names": 0.9689826302729528
+  },
+  "correctly_read": {
+    "read_relations": 1597,
+    "on_kinship_word": 0.2661239824671259,
+    "word_is_relation": 0.2617407639323732,
+    "word_same_type": 0.2661239824671259,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9730745147150908,
+    "between_names": 0.9730745147150908
+  },
+  "wrongly_read": {
+    "read_relations": 15,
+    "on_kinship_word": 0.26666666666666666,
+    "word_is_relation": 0.13333333333333333,
+    "word_same_type": 0.2,
+    "window_has_kinship_word": 0.7333333333333333,
+    "window_same_type": 0.5333333333333333,
+    "same_sentence": 0.3333333333333333,
+    "between_names": 0.5333333333333333
+  },
+  "top_anchor_tokens": [
+    [
+      "her",
+      420
+    ],
+    [
+      "his",
+      416
+    ],
+    [
+      "s",
+      330
+    ],
+    [
+      "father",
+      107
+    ],
+    [
+      "son",
+      92
+    ],
+    [
+      "daughter",
+      71
+    ],
+    [
+      "grandfather",
+      26
+    ],
+    [
+      "granddaughter",
+      22
+    ],
+    [
+      "uncle",
+      20
+    ],
+    [
+      "grandson",
+      19
+    ],
+    [
+      "grandmother",
+      18
+    ],
+    [
+      "aunt",
+      16
+    ],
+    [
+      "brother",
+      13
+    ],
+    [
+      "niece",
+      13
+    ],
+    [
+      "nephew",
+      11
+    ],
+    [
+      "favorite",
+      3
+    ],
+    [
+      "younger",
+      2
+    ],
+    [
+      "annoying",
+      2
+    ],
+    [
+      "new",
+      2
+    ],
+    [
+      "for",
+      1
+    ],
+    [
+      "often",
+      1
+    ],
+    [
+      "sister",
+      1
+    ],
+    [
+      "own",
+      1
+    ],
+    [
+      "grandparents",
+      1
+    ],
+    [
+      "adoring",
+      1
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 606,
+    "on_kinship_word": 0.25577557755775576,
+    "word_is_relation": 0.24917491749174916,
+    "word_same_type": 0.25412541254125415,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 0.9966996699669967,
+    "same_sentence": 0.976897689768977,
+    "between_names": 0.976897689768977
+  },
+  "hop_6": {
+    "read_relations": 1006,
+    "on_kinship_word": 0.27236580516898606,
+    "word_is_relation": 0.2673956262425447,
+    "word_same_type": 0.27236580516898606,
+    "window_has_kinship_word": 0.9960238568588469,
+    "window_same_type": 0.9950298210735586,
+    "same_sentence": 0.9612326043737575,
+    "between_names": 0.9642147117296223
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

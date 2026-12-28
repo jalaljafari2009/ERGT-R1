@@ -1,0 +1,383 @@
+{
+  "config": "ergt_neighbour_transport",
+  "variant": "ergt",
+  "seed": 24733,
+  "run_dir": "revision/results/p1_action_recipe/r1_cosine_tail/seed_24733",
+  "checkpoint_sha256": "6df25196a5abbcad2e0b46e3cf2440d034e86cecb2aebcd711a71e40eb791f4b",
+  "split": "dev_long",
+  "n_rows": 384,
+  "compared_fields": [
+    "pred_single_path",
+    "pred_original",
+    "n_endpoint_errors",
+    "n_missing_edges",
+    "n_extra_edges"
+  ],
+  "single_path_correct_soft": 332,
+  "metrics_soft": {
+    "supported": {
+      "all": {
+        "n": 256,
+        "correct": 216,
+        "accuracy": 0.84375,
+        "abstain": 33,
+        "abstain_rate": 0.12890625,
+        "wrong": 7,
+        "wrong_rate": 0.02734375,
+        "n_groups": 64,
+        "group_accuracy": 0.84375
+      },
+      "by_hops": {
+        "16": {
+          "n": 128,
+          "correct": 126,
+          "accuracy": 0.984375,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 2,
+          "wrong_rate": 0.015625,
+          "n_groups": 32,
+          "group_accuracy": 0.984375
+        },
+        "32": {
+          "n": 128,
+          "correct": 90,
+          "accuracy": 0.703125,
+          "abstain": 33,
+          "abstain_rate": 0.2578125,
+          "wrong": 5,
+          "wrong_rate": 0.0390625,
+          "n_groups": 32,
+          "group_accuracy": 0.703125
+        }
+      },
+      "by_bypass": {
+        "0": {
+          "n": 128,
+          "correct": 105,
+          "accuracy": 0.8203125,
+          "abstain": 18,
+          "abstain_rate": 0.140625,
+          "wrong": 5,
+          "wrong_rate": 0.0390625,
+          "n_groups": 64,
+          "group_accuracy": 0.8203125
+        },
+        "1": {
+          "n": 128,
+          "correct": 111,
+          "accuracy": 0.8671875,
+          "abstain": 15,
+          "abstain_rate": 0.1171875,
+          "wrong": 2,
+          "wrong_rate": 0.015625,
+          "n_groups": 64,
+          "group_accuracy": 0.8671875
+        }
+      },
+      "by_scenario": {
+        "action": {
+          "n": 64,
+          "correct": 51,
+          "accuracy": 0.796875,
+          "abstain": 10,
+          "abstain_rate": 0.15625,
+          "wrong": 3,
+          "wrong_rate": 0.046875,
+          "n_groups": 16,
+          "group_accuracy": 0.796875
+        },
+        "deficit": {
+          "n": 64,
+          "correct": 51,
+          "accuracy": 0.796875,
+          "abstain": 13,
+          "abstain_rate": 0.203125,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.796875
+        },
+        "payload": {
+          "n": 64,
+          "correct": 55,
+          "accuracy": 0.859375,
+          "abstain": 9,
+          "abstain_rate": 0.140625,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 0.859375
+        },
+        "typed": {
+          "n": 64,
+          "correct": 59,
+          "accuracy": 0.921875,
+          "abstain": 1,
+          "abstain_rate": 0.015625,
+          "wrong": 4,
+          "wrong_rate": 0.0625,
+          "n_groups": 16,
+          "group_accuracy": 0.921875
+        }
+      }
+    },
+    "unsupported": {
+      "all": {
+        "n": 128,
+        "false_accept": 12,
+        "false_accept_rate": 0.09375
+      },
+      "by_hops": {
+        "16": {
+          "n": 64,
+          "false_accept": 4,
+          "false_accept_rate": 0.0625
+        },
+        "32": {
+          "n": 64,
+          "false_accept": 8,
+          "false_accept_rate": 0.125
+        }
+      },
+      "by_mechanism": {
+        "unsupported_cost_tie": {
+          "n": 32,
+          "false_accept": 7,
+          "false_accept_rate": 0.21875
+        },
+        "unsupported_deficit_overflow": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_disconnected": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_register_mismatch": {
+          "n": 32,
+          "false_accept": 5,
+          "false_accept_rate": 0.15625
+        }
+      }
+    }
+  },
+  "rules": {
+    "top_token": {
+      "rows_with_any_difference": 55,
+      "differing_example_ids": [
+        "seed_24733:dev_long:two_corridors:16:typed:3:unsupported:bypass_0",
+        "seed_24733:dev_long:two_corridors:16:typed:3:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:16:action:4:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:16:action:4:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:16:action:4:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:16:deficit:3:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:16:deficit:5:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:1:unsupported:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:1:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:2:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:2:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:2:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:2:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:3:unsupported:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:3:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:4:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:4:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:4:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:5:unsupported:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:5:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:typed:7:unsupported:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:typed:7:unsupported:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:action:0:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:action:0:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:action:0:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:action:0:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:action:4:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:action:4:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:action:4:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:action:7:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:action:7:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:action:7:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:action:7:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:payload:0:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:payload:1:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:payload:1:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:payload:1:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:payload:1:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:payload:2:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:payload:2:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:payload:2:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:payload:2:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:deficit:0:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:4:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:4:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:deficit:4:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:4:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:deficit:6:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:6:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:deficit:6:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:6:degraded_1:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:deficit:7:degraded_0:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:7:degraded_0:bypass_1",
+        "seed_24733:dev_long:two_corridors:32:deficit:7:degraded_1:bypass_0",
+        "seed_24733:dev_long:two_corridors:32:deficit:7:degraded_1:bypass_1"
+      ],
+      "single_path_correct_hard": 384,
+      "metrics_hard": {
+        "supported": {
+          "all": {
+            "n": 256,
+            "correct": 256,
+            "accuracy": 1.0,
+            "abstain": 0,
+            "abstain_rate": 0.0,
+            "wrong": 0,
+            "wrong_rate": 0.0,
+            "n_groups": 64,
+            "group_accuracy": 1.0
+          },
+          "by_hops": {
+            "16": {
+              "n": 128,
+              "correct": 128,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 32,
+              "group_accuracy": 1.0
+            },
+            "32": {
+              "n": 128,
+              "correct": 128,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 32,
+              "group_accuracy": 1.0
+            }
+          },
+          "by_bypass": {
+            "0": {
+              "n": 128,
+              "correct": 128,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 64,
+              "group_accuracy": 1.0
+            },
+            "1": {
+              "n": 128,
+              "correct": 128,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 64,
+              "group_accuracy": 1.0
+            }
+          },
+          "by_scenario": {
+            "action": {
+              "n": 64,
+              "correct": 64,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 16,
+              "group_accuracy": 1.0
+            },
+            "deficit": {
+              "n": 64,
+              "correct": 64,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 16,
+              "group_accuracy": 1.0
+            },
+            "payload": {
+              "n": 64,
+              "correct": 64,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 16,
+              "group_accuracy": 1.0
+            },
+            "typed": {
+              "n": 64,
+              "correct": 64,
+              "accuracy": 1.0,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 16,
+              "group_accuracy": 1.0
+            }
+          }
+        },
+        "unsupported": {
+          "all": {
+            "n": 128,
+            "false_accept": 0,
+            "false_accept_rate": 0.0
+          },
+          "by_hops": {
+            "16": {
+              "n": 64,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "32": {
+              "n": 64,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            }
+          },
+          "by_mechanism": {
+            "unsupported_cost_tie": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "unsupported_deficit_overflow": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "unsupported_disconnected": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "unsupported_register_mismatch": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "created_utc": "2026-12-19T09:59:29Z",
+  "code_commit": null,
+  "smoke": false
+}

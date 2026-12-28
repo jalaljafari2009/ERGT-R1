@@ -1,0 +1,37 @@
+# ergt_reviewer/training_v9.py (Transformer warm-up uses one-hop examples), lines 1980-1995
+ 1980              run_hash=run_hash,
+ 1981              device=device,
+ 1982          )
+ 1983  
+ 1984      rng = random.Random(seed + int(recipe.get("seed_offset", 0)) + warmup_sampling_seed_offset)
+ 1985      if restored.get("sampling_rng_state") is not None:
+ 1986          rng.setstate(restored["sampling_rng_state"])
+ 1987      by_hop = _pair_groups_by_hop(train)
+ 1988      warmup_examples = tuple(example for group in by_hop.get(1, ()) for example in group)
+ 1989      if not warmup_examples:
+ 1990          raise ValueError("V8.1 baseline qualification requires one-hop training examples")
+ 1991      train_pad = max(len(example.tokens) for example in train)
+ 1992      phase = str(restored.get("phase", "warmup"))
+ 1993      phase_step = int(restored.get("phase_step", start_step if phase == "warmup" else 0))
+ 1994      curriculum_stage_index = int(restored.get("curriculum_stage_index", 0))
+ 1995      warmup_streak = int(restored.get("warmup_streak", 0))
+
+# ergt_reviewer/training_v9.py (resource record: registered vs completed steps), lines 2246-2262
+ 2246          save_state(phase, phase_step)
+ 2247  
+ 2248      if best_state is not None:
+ 2249          model.load_state_dict(best_state)
+ 2250      elapsed = time.perf_counter() - started
+ 2251      selected = best_state is not None
+ 2252      total_registered_steps = warmup_steps + sum(int(stage["steps"]) for stage in stages)
+ 2253      resource = {
+ 2254          "model": "direct_transformer",
+ 2255          "candidate_id": candidate_id,
+ 2256          "loss_mode": loss_mode,
+ 2257          "training_seconds": elapsed,
+ 2258          "steps": total_registered_steps,
+ 2259          "steps_completed": completed_total_step,
+ 2260          "warmup_steps_completed": warmup_steps_completed,
+ 2261          "curriculum_stages_completed": curriculum_stage_index,
+ 2262          "peak_cuda_allocated_gib": (
+

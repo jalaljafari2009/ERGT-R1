@@ -1,0 +1,58 @@
+{
+  "all": {
+    "abstain": 24,
+    "abstain_no_path": 23,
+    "abstain_tie": 1,
+    "accuracy": 0.915,
+    "accuracy_determined": 0.915,
+    "correct": 549,
+    "correct_determined": 549,
+    "graph_correct": 0.7716666666666666,
+    "n": 600,
+    "n_determined": 600,
+    "pair_error_rate": 0.00547029702970297,
+    "wrong": 27
+  },
+  "hop_10": {
+    "abstain": 10,
+    "abstain_no_path": 10,
+    "abstain_tie": 0,
+    "accuracy": 0.895,
+    "accuracy_determined": 0.895,
+    "correct": 179,
+    "correct_determined": 179,
+    "graph_correct": 0.67,
+    "n": 200,
+    "n_determined": 200,
+    "pair_error_rate": 0.004818181818181818,
+    "wrong": 11
+  },
+  "hop_4": {
+    "abstain": 3,
+    "abstain_no_path": 2,
+    "abstain_tie": 1,
+    "accuracy": 0.94,
+    "accuracy_determined": 0.94,
+    "correct": 188,
+    "correct_determined": 188,
+    "graph_correct": 0.875,
+    "n": 200,
+    "n_determined": 200,
+    "pair_error_rate": 0.01,
+    "wrong": 9
+  },
+  "hop_8": {
+    "abstain": 11,
+    "abstain_no_path": 11,
+    "abstain_tie": 0,
+    "accuracy": 0.91,
+    "accuracy_determined": 0.91,
+    "correct": 182,
+    "correct_determined": 182,
+    "graph_correct": 0.77,
+    "n": 200,
+    "n_determined": 200,
+    "pair_error_rate": 0.005208333333333333,
+    "wrong": 7
+  }
+}

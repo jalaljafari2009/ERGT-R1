@@ -1,0 +1,46 @@
+{
+  "checkpoint_sha256": "136124fe65b5f05f96ea493a6469231ad009a204a1c5a07ae7205d5fbd4a43eb",
+  "code_commit": null,
+  "device": "cuda",
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "experiment": "sensitivity",
+  "final_train_probe": {
+    "supported_bypass_0": {
+      "abstain_rate": 0.0,
+      "accuracy": 1.0
+    },
+    "supported_bypass_1": {
+      "abstain_rate": 0.0,
+      "accuracy": 0.484375
+    },
+    "unsupported_mixed": {
+      "abstain_rate": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "finished_utc": "2026-12-21T14:06:11Z",
+  "kind": "ergt_train",
+  "lr_schedule": "cosine_tail",
+  "parameters": 171616,
+  "python": "3.13.18",
+  "r2_change": {
+    "substrate": {
+      "transport_temperature": 0.36
+    },
+    "variant": "ergt"
+  },
+  "r2_setting": "nt_tau036",
+  "recipe": "r1_cosine_tail",
+  "run_dir": "revision/results/ergt_settings/nt_tau036/seed_21101",
+  "seed": 21101,
+  "smoke": false,
+  "splits_read": [
+    "train"
+  ],
+  "started_utc": "2026-12-21T12:37:05Z",
+  "status": "complete",
+  "steps": 1800,
+  "torch": "2.14.1+cu130",
+  "variant": "ergt"
+}

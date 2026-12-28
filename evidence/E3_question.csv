@@ -1,0 +1,11 @@
+model,split,readout,runs,pooled_pct,seed_sd_pp,min_seed_pct,supported,correct,abstain,wrong,unsupported,false_accept,correct_all,all_rows,h32_n,h32_correct
+ergt,dev_long,soft,4,99.707,0.5859,98.8281,1024,1021,0,3,512,4,1529,1536,512,509
+ergt,dev_long,top_token,4,100.0,0.0,100.0,1024,1024,0,0,512,0,1536,1536,512,512
+ergt,dev_short,soft,4,100.0,0.0,100.0,512,512,0,0,256,1,767,768,0,0
+ergt,dev_short,token_role,4,100.0,0.0,100.0,512,512,0,0,256,0,768,768,0,0
+ergt,dev_short,top_token,4,100.0,0.0,100.0,512,512,0,0,256,0,768,768,0,0
+ergt_neighbour_transport,dev_long,soft,4,94.1406,7.0312,84.375,1024,964,44,16,512,27,1449,1536,512,460
+ergt_neighbour_transport,dev_long,top_token,4,96.582,6.8359,86.3281,1024,989,30,5,512,2,1499,1536,512,484
+ergt_neighbour_transport,dev_short,soft,4,100.0,0.0,100.0,512,512,0,0,256,2,766,768,0,0
+ergt_neighbour_transport,dev_short,token_role,4,97.6562,2.0172,95.3125,512,500,9,3,256,2,754,768,0,0
+ergt_neighbour_transport,dev_short,top_token,4,100.0,0.0,100.0,512,512,0,0,256,0,768,768,0,0

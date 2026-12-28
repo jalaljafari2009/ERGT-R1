@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1663,
+    "on_kinship_word": 0.35417919422730004,
+    "word_is_relation": 0.21226698737221888,
+    "word_same_type": 0.35417919422730004,
+    "window_has_kinship_word": 0.9975947083583885,
+    "window_same_type": 0.9969933854479855,
+    "same_sentence": 0.9302465423932652,
+    "between_names": 0.8935658448586891
+  },
+  "correctly_read": {
+    "read_relations": 1560,
+    "on_kinship_word": 0.3474358974358974,
+    "word_is_relation": 0.21474358974358973,
+    "word_same_type": 0.3474358974358974,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9653846153846154,
+    "between_names": 0.8942307692307693
+  },
+  "wrongly_read": {
+    "read_relations": 103,
+    "on_kinship_word": 0.4563106796116505,
+    "word_is_relation": 0.17475728155339806,
+    "word_same_type": 0.4563106796116505,
+    "window_has_kinship_word": 0.9611650485436893,
+    "window_same_type": 0.9514563106796117,
+    "same_sentence": 0.39805825242718446,
+    "between_names": 0.883495145631068
+  },
+  "top_anchor_tokens": [
+    [
+      "her",
+      331
+    ],
+    [
+      "his",
+      260
+    ],
+    [
+      "s",
+      238
+    ],
+    [
+      "<name>",
+      116
+    ],
+    [
+      "mother",
+      105
+    ],
+    [
+      "wife",
+      68
+    ],
+    [
+      "husband",
+      68
+    ],
+    [
+      "grandfather",
+      52
+    ],
+    [
+      "granddaughter",
+      44
+    ],
+    [
+      "daughter",
+      41
+    ],
+    [
+      "uncle",
+      40
+    ],
+    [
+      "grandmother",
+      38
+    ],
+    [
+      "grandson",
+      38
+    ],
+    [
+      "aunt",
+      36
+    ],
+    [
+      "niece",
+      27
+    ],
+    [
+      "nephew",
+      22
+    ],
+    [
+      "to",
+      16
+    ],
+    [
+      "son",
+      9
+    ],
+    [
+      ",",
+      6
+    ],
+    [
+      "game",
+      5
+    ],
+    [
+      "care",
+      5
+    ],
+    [
+      "proud",
+      5
+    ],
+    [
+      "stew",
+      4
+    ],
+    [
+      "golf",
+      3
+    ],
+    [
+      "was",
+      3
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 627,
+    "on_kinship_word": 0.3253588516746411,
+    "word_is_relation": 0.19138755980861244,
+    "word_same_type": 0.3253588516746411,
+    "window_has_kinship_word": 0.9968102073365231,
+    "window_same_type": 0.9952153110047847,
+    "same_sentence": 0.9441786283891547,
+    "between_names": 0.8947368421052632
+  },
+  "hop_6": {
+    "read_relations": 1036,
+    "on_kinship_word": 0.3716216216216216,
+    "word_is_relation": 0.2249034749034749,
+    "word_same_type": 0.3716216216216216,
+    "window_has_kinship_word": 0.9980694980694981,
+    "window_same_type": 0.9980694980694981,
+    "same_sentence": 0.9218146718146718,
+    "between_names": 0.8928571428571429
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

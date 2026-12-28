@@ -1,0 +1,167 @@
+{
+  "chance_kinship_word": 0.08665218440743423,
+  "all": {
+    "read_relations": 17951,
+    "on_kinship_word": 0.04406439752660019,
+    "word_is_relation": 0.015486602417692608,
+    "word_same_type": 0.03905074926187956,
+    "window_has_kinship_word": 0.933374185282157,
+    "window_same_type": 0.9222327446938889,
+    "same_sentence": 0.891816611887917,
+    "between_names": 0.7479806138933764
+  },
+  "correctly_read": {
+    "read_relations": 17049,
+    "on_kinship_word": 0.04352161417091911,
+    "word_is_relation": 0.015484779165933486,
+    "word_same_type": 0.03877060238137134,
+    "window_has_kinship_word": 0.9351868144759223,
+    "window_same_type": 0.9247463194322247,
+    "same_sentence": 0.9161241128511937,
+    "between_names": 0.7440319080297965
+  },
+  "wrongly_read": {
+    "read_relations": 902,
+    "on_kinship_word": 0.05432372505543237,
+    "word_is_relation": 0.015521064301552107,
+    "word_same_type": 0.04434589800443459,
+    "window_has_kinship_word": 0.8991130820399114,
+    "window_same_type": 0.8747228381374723,
+    "same_sentence": 0.43237250554323725,
+    "between_names": 0.8226164079822617
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      3830
+    ],
+    [
+      "her",
+      3662
+    ],
+    [
+      "his",
+      3464
+    ],
+    [
+      "s",
+      1778
+    ],
+    [
+      "wife",
+      376
+    ],
+    [
+      "to",
+      338
+    ],
+    [
+      "husband",
+      272
+    ],
+    [
+      "a",
+      267
+    ],
+    [
+      "is",
+      191
+    ],
+    [
+      "and",
+      176
+    ],
+    [
+      "proud",
+      129
+    ],
+    [
+      ",",
+      98
+    ],
+    [
+      "their",
+      79
+    ],
+    [
+      "the",
+      76
+    ],
+    [
+      "'",
+      71
+    ],
+    [
+      "younger",
+      63
+    ],
+    [
+      "he",
+      46
+    ],
+    [
+      "man",
+      45
+    ],
+    [
+      "park",
+      44
+    ],
+    [
+      "up",
+      42
+    ],
+    [
+      "she",
+      41
+    ],
+    [
+      "went",
+      40
+    ],
+    [
+      "t",
+      39
+    ],
+    [
+      "son",
+      38
+    ],
+    [
+      "relationship",
+      35
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 4063,
+    "on_kinship_word": 0.05931577651981294,
+    "word_is_relation": 0.02338173763229141,
+    "word_same_type": 0.05611617031749939,
+    "window_has_kinship_word": 0.9419148412503077,
+    "window_same_type": 0.9328082697514152,
+    "same_sentence": 0.9015505783903519,
+    "between_names": 0.7627368939207482
+  },
+  "hop_3": {
+    "read_relations": 6012,
+    "on_kinship_word": 0.04258150365934797,
+    "word_is_relation": 0.01330671989354624,
+    "word_same_type": 0.037258815701929474,
+    "window_has_kinship_word": 0.9374584165003327,
+    "window_same_type": 0.9263140385894877,
+    "same_sentence": 0.8983699268130406,
+    "between_names": 0.7451763140385895
+  },
+  "hop_4": {
+    "read_relations": 7876,
+    "on_kinship_word": 0.03732859319451498,
+    "word_is_relation": 0.013077704418486541,
+    "word_same_type": 0.03161503301168106,
+    "window_has_kinship_word": 0.925850685627222,
+    "window_same_type": 0.9136617572371762,
+    "same_sentence": 0.8817927882173692,
+    "between_names": 0.7425088877602845
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4523996298978196
+}

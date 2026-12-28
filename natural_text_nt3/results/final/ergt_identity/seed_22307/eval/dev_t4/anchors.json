@@ -1,0 +1,133 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1608,
+    "on_kinship_word": 0.2568407960199005,
+    "word_is_relation": 0.11567164179104478,
+    "word_same_type": 0.2568407960199005,
+    "window_has_kinship_word": 0.9987562189054726,
+    "window_same_type": 0.9987562189054726,
+    "same_sentence": 0.9657960199004975,
+    "between_names": 0.9695273631840796
+  },
+  "correctly_read": {
+    "read_relations": 1593,
+    "on_kinship_word": 0.2573760200878845,
+    "word_is_relation": 0.1155053358443189,
+    "word_same_type": 0.2573760200878845,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9736346516007532,
+    "between_names": 0.9736346516007532
+  },
+  "wrongly_read": {
+    "read_relations": 15,
+    "on_kinship_word": 0.2,
+    "word_is_relation": 0.13333333333333333,
+    "word_same_type": 0.2,
+    "window_has_kinship_word": 0.8666666666666667,
+    "window_same_type": 0.8666666666666667,
+    "same_sentence": 0.13333333333333333,
+    "between_names": 0.5333333333333333
+  },
+  "top_anchor_tokens": [
+    [
+      "her",
+      482
+    ],
+    [
+      "his",
+      385
+    ],
+    [
+      "s",
+      320
+    ],
+    [
+      "grandfather",
+      53
+    ],
+    [
+      "granddaughter",
+      46
+    ],
+    [
+      "mother",
+      42
+    ],
+    [
+      "wife",
+      41
+    ],
+    [
+      "uncle",
+      40
+    ],
+    [
+      "grandson",
+      38
+    ],
+    [
+      "grandmother",
+      34
+    ],
+    [
+      "aunt",
+      32
+    ],
+    [
+      "father",
+      27
+    ],
+    [
+      "niece",
+      26
+    ],
+    [
+      "nephew",
+      22
+    ],
+    [
+      "son",
+      12
+    ],
+    [
+      "younger",
+      2
+    ],
+    [
+      "annoying",
+      2
+    ],
+    [
+      "adoring",
+      2
+    ],
+    [
+      "home",
+      2
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 604,
+    "on_kinship_word": 0.2433774834437086,
+    "word_is_relation": 0.11423841059602649,
+    "word_same_type": 0.2433774834437086,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9751655629139073,
+    "between_names": 0.9751655629139073
+  },
+  "hop_6": {
+    "read_relations": 1004,
+    "on_kinship_word": 0.2649402390438247,
+    "word_is_relation": 0.11653386454183266,
+    "word_same_type": 0.2649402390438247,
+    "window_has_kinship_word": 0.99800796812749,
+    "window_same_type": 0.99800796812749,
+    "same_sentence": 0.9601593625498008,
+    "between_names": 0.9661354581673307
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

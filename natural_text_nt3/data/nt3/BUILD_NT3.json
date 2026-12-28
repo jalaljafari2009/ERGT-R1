@@ -1,0 +1,133 @@
+{
+ "sources_sha256": {
+  "train": "a6123f6e305cc528f0cd9fe441014fc244cc4b4a1e13a56c381624a7ca26c392",
+  "validation": "414390d3322b9fd27ca00d99e442df63b497c9c05918a09f72843c926556cfaa",
+  "test_234": "e139a9ebeece6901f0aa076dd6dd86ee9ff4a750473e3d477362b7f81da359cf",
+  "test_23": "d49c7cbe4f575b48b279313e706ef43e127bfa85b0e860db94fdeb617aea07e9"
+ },
+ "correction_train": {
+  "edges_agree": 26304,
+  "edges_other": 89,
+  "edges_reversed": 367,
+  "edges_unchecked": 9401,
+  "stories_answer_changed": 102,
+  "stories_corrected": 361,
+  "stories_dropped_no_unique_answer": 258,
+  "stories_in": 12064,
+  "stories_out": 11806
+ },
+ "correction_validation": {
+  "edges_agree": 6580,
+  "edges_other": 22,
+  "edges_reversed": 108,
+  "edges_unchecked": 2339,
+  "stories_answer_changed": 33,
+  "stories_corrected": 108,
+  "stories_dropped_no_unique_answer": 75,
+  "stories_in": 3019,
+  "stories_out": 2944
+ },
+ "correction_test_234": {
+  "edges_agree": 4855,
+  "edges_other": 15,
+  "edges_reversed": 236,
+  "edges_unchecked": 1655,
+  "stories_answer_changed": 38,
+  "stories_corrected": 196,
+  "stories_dropped_no_unique_answer": 134,
+  "stories_in": 1048,
+  "stories_out": 914
+ },
+ "correction_test_23": {
+  "edges_agree": 5184,
+  "edges_other": 18,
+  "edges_reversed": 210,
+  "edges_unchecked": 1720,
+  "stories_answer_changed": 44,
+  "stories_corrected": 190,
+  "stories_dropped_no_unique_answer": 122,
+  "stories_in": 1146,
+  "stories_out": 1024
+ },
+ "pools": {
+  "train": {
+   "templates": 2472,
+   "keys": {
+    "aunt|female": 6,
+    "aunt|male": 25,
+    "brother|female": 157,
+    "brother|male": 177,
+    "daughter|female": 151,
+    "daughter|male": 174,
+    "father|female": 101,
+    "father|male": 86,
+    "granddaughter|female": 43,
+    "granddaughter|male": 53,
+    "grandfather|female": 57,
+    "grandfather|male": 45,
+    "grandmother|female": 50,
+    "grandmother|male": 40,
+    "grandson|female": 71,
+    "grandson|male": 47,
+    "husband|female": 120,
+    "mother|female": 68,
+    "mother|male": 79,
+    "nephew|female": 14,
+    "nephew|male": 14,
+    "niece|female": 7,
+    "niece|male": 5,
+    "sister|female": 171,
+    "sister|male": 170,
+    "son|female": 183,
+    "son|male": 165,
+    "uncle|female": 7,
+    "uncle|male": 23,
+    "wife|male": 163
+   }
+  },
+  "test": {
+   "templates": 629,
+   "keys": {
+    "aunt|female": 4,
+    "aunt|male": 8,
+    "brother|female": 46,
+    "brother|male": 54,
+    "daughter|female": 51,
+    "daughter|male": 55,
+    "father|female": 24,
+    "father|male": 20,
+    "granddaughter|female": 4,
+    "granddaughter|male": 9,
+    "grandfather|female": 12,
+    "grandfather|male": 6,
+    "grandmother|female": 6,
+    "grandmother|male": 11,
+    "grandson|female": 13,
+    "grandson|male": 11,
+    "husband|female": 24,
+    "mother|female": 16,
+    "mother|male": 16,
+    "nephew|female": 1,
+    "nephew|male": 6,
+    "niece|female": 1,
+    "sister|female": 44,
+    "sister|male": 43,
+    "son|female": 56,
+    "son|male": 52,
+    "uncle|female": 4,
+    "uncle|male": 4,
+    "wife|male": 28
+   }
+  }
+ },
+ "names": {
+  "male": 166,
+  "female": 207
+ },
+ "files_sha256": {
+  "train.csv": "a526b464e4130c3e148b8cd1d3812821bbe20bd74fb3b4ceaa99c8056713376a",
+  "validation.csv": "def9b8c777242ada5e8beb358732acee685f69b2f6704fc9fabd5767008cd1a1",
+  "template_pools.json": "399ebdf1d8790bb8f29d735e4fa3959ba42e21eec030a1b4de2856266bdac2b7",
+  "names.json": "46529db2a5b1103a9356abe73956be80bb96c0d8ebd378ea87906968ce70eb47"
+ }
+}

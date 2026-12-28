@@ -1,0 +1,237 @@
+{
+  "chance_kinship_word": 0.09090626108935608,
+  "all": {
+    "read_relations": 29398,
+    "on_kinship_word": 0.002381114361521192,
+    "word_is_relation": 0.0017007959725151372,
+    "word_same_type": 0.002347098442070889,
+    "window_has_kinship_word": 0.9973467582828763,
+    "window_same_type": 0.9908837335873188,
+    "same_sentence": 0.8927818218926458,
+    "between_names": 0.3818967276685489
+  },
+  "correctly_read": {
+    "read_relations": 27865,
+    "on_kinship_word": 0.002332675399246366,
+    "word_is_relation": 0.0017943656917279742,
+    "word_same_type": 0.002332675399246366,
+    "window_has_kinship_word": 0.998779831329625,
+    "window_same_type": 0.9986003947604521,
+    "same_sentence": 0.9326036246186973,
+    "between_names": 0.36845505113942223
+  },
+  "wrongly_read": {
+    "read_relations": 1533,
+    "on_kinship_word": 0.0032615786040443573,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.002609262883235486,
+    "window_has_kinship_word": 0.9712981082844097,
+    "window_same_type": 0.8506196999347684,
+    "same_sentence": 0.1689497716894977,
+    "between_names": 0.6262230919765166
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      17021
+    ],
+    [
+      ",",
+      5941
+    ],
+    [
+      "to",
+      1053
+    ],
+    [
+      "s",
+      277
+    ],
+    [
+      "went",
+      252
+    ],
+    [
+      "game",
+      230
+    ],
+    [
+      "dinner",
+      173
+    ],
+    [
+      "was",
+      146
+    ],
+    [
+      "zoo",
+      141
+    ],
+    [
+      "go",
+      136
+    ],
+    [
+      "and",
+      135
+    ],
+    [
+      "cake",
+      100
+    ],
+    [
+      "time",
+      95
+    ],
+    [
+      "called",
+      94
+    ],
+    [
+      "she",
+      91
+    ],
+    [
+      "is",
+      80
+    ],
+    [
+      "'",
+      80
+    ],
+    [
+      "tournament",
+      68
+    ],
+    [
+      "beach",
+      64
+    ],
+    [
+      "dress",
+      61
+    ],
+    [
+      "fishing",
+      60
+    ],
+    [
+      "lunch",
+      59
+    ],
+    [
+      "shopping",
+      59
+    ],
+    [
+      "talking",
+      51
+    ],
+    [
+      "care",
+      49
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 958,
+    "on_kinship_word": 0.003131524008350731,
+    "word_is_relation": 0.0020876826722338203,
+    "word_same_type": 0.003131524008350731,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9509394572025052,
+    "between_names": 0.34237995824634654
+  },
+  "hop_3": {
+    "read_relations": 1452,
+    "on_kinship_word": 0.003443526170798898,
+    "word_is_relation": 0.003443526170798898,
+    "word_same_type": 0.003443526170798898,
+    "window_has_kinship_word": 0.9972451790633609,
+    "window_same_type": 0.993801652892562,
+    "same_sentence": 0.9290633608815427,
+    "between_names": 0.365702479338843
+  },
+  "hop_4": {
+    "read_relations": 1953,
+    "on_kinship_word": 0.0035842293906810036,
+    "word_is_relation": 0.002048131080389145,
+    "word_same_type": 0.0030721966205837174,
+    "window_has_kinship_word": 0.996415770609319,
+    "window_same_type": 0.9933435739887353,
+    "same_sentence": 0.9088581669226831,
+    "between_names": 0.391705069124424
+  },
+  "hop_5": {
+    "read_relations": 2446,
+    "on_kinship_word": 0.003270645952575634,
+    "word_is_relation": 0.0028618152085036794,
+    "word_same_type": 0.003270645952575634,
+    "window_has_kinship_word": 0.9963205233033524,
+    "window_same_type": 0.9885527391659853,
+    "same_sentence": 0.8969746524938675,
+    "between_names": 0.3634505314799673
+  },
+  "hop_6": {
+    "read_relations": 2943,
+    "on_kinship_word": 0.0027183146449201497,
+    "word_is_relation": 0.0020387359836901123,
+    "word_same_type": 0.0027183146449201497,
+    "window_has_kinship_word": 0.9972816853550799,
+    "window_same_type": 0.9891267414203194,
+    "same_sentence": 0.8933061501868841,
+    "between_names": 0.38871899422358136
+  },
+  "hop_7": {
+    "read_relations": 3422,
+    "on_kinship_word": 0.0014611338398597311,
+    "word_is_relation": 0.0008766803039158387,
+    "word_same_type": 0.0014611338398597311,
+    "window_has_kinship_word": 0.9959088252483927,
+    "window_same_type": 0.9909409701928696,
+    "same_sentence": 0.8866160140268848,
+    "between_names": 0.38836937463471655
+  },
+  "hop_8": {
+    "read_relations": 3916,
+    "on_kinship_word": 0.0022982635342185904,
+    "word_is_relation": 0.0022982635342185904,
+    "word_same_type": 0.0022982635342185904,
+    "window_has_kinship_word": 0.9964249233912156,
+    "window_same_type": 0.9895301327885597,
+    "same_sentence": 0.8848314606741573,
+    "between_names": 0.37895812053115424
+  },
+  "hop_9": {
+    "read_relations": 4419,
+    "on_kinship_word": 0.0011314777098891152,
+    "word_is_relation": 0.0006788866259334691,
+    "word_same_type": 0.0011314777098891152,
+    "window_has_kinship_word": 0.9988685222901109,
+    "window_same_type": 0.9902692916949536,
+    "same_sentence": 0.8859470468431772,
+    "between_names": 0.37995021498076487
+  },
+  "hop_10": {
+    "read_relations": 4942,
+    "on_kinship_word": 0.002225819506272764,
+    "word_is_relation": 0.00141643059490085,
+    "word_same_type": 0.002225819506272764,
+    "window_has_kinship_word": 0.9971671388101983,
+    "window_same_type": 0.990287333063537,
+    "same_sentence": 0.8820315661675435,
+    "between_names": 0.3905301497369486
+  },
+  "hop_12": {
+    "read_relations": 2947,
+    "on_kinship_word": 0.003053953172718018,
+    "word_is_relation": 0.0013573125212080082,
+    "word_same_type": 0.003053953172718018,
+    "window_has_kinship_word": 0.9989820156090939,
+    "window_same_type": 0.992195453003054,
+    "same_sentence": 0.8873430607397353,
+    "between_names": 0.38954869358669836
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4794648471303081
+}

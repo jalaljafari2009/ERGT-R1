@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1651,
+    "on_kinship_word": 0.9618413082980012,
+    "word_is_relation": 0.5408843125378558,
+    "word_same_type": 0.9618413082980012,
+    "window_has_kinship_word": 0.9957601453664445,
+    "window_same_type": 0.9951544518473653,
+    "same_sentence": 0.9218655360387644,
+    "between_names": 0.9248940036341611
+  },
+  "correctly_read": {
+    "read_relations": 1592,
+    "on_kinship_word": 0.9692211055276382,
+    "word_is_relation": 0.5439698492462312,
+    "word_same_type": 0.9692211055276382,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9554020100502513,
+    "between_names": 0.9277638190954773
+  },
+  "wrongly_read": {
+    "read_relations": 59,
+    "on_kinship_word": 0.7627118644067796,
+    "word_is_relation": 0.4576271186440678,
+    "word_same_type": 0.7627118644067796,
+    "window_has_kinship_word": 0.8813559322033898,
+    "window_same_type": 0.864406779661017,
+    "same_sentence": 0.01694915254237288,
+    "between_names": 0.847457627118644
+  },
+  "top_anchor_tokens": [
+    [
+      "son",
+      232
+    ],
+    [
+      "father",
+      227
+    ],
+    [
+      "daughter",
+      216
+    ],
+    [
+      "mother",
+      207
+    ],
+    [
+      "sister",
+      177
+    ],
+    [
+      "brother",
+      139
+    ],
+    [
+      "husband",
+      68
+    ],
+    [
+      "wife",
+      66
+    ],
+    [
+      "grandfather",
+      54
+    ],
+    [
+      "granddaughter",
+      44
+    ],
+    [
+      "grandson",
+      38
+    ],
+    [
+      "grandmother",
+      36
+    ],
+    [
+      "uncle",
+      33
+    ],
+    [
+      "aunt",
+      27
+    ],
+    [
+      ".",
+      15
+    ],
+    [
+      "niece",
+      13
+    ],
+    [
+      "nephew",
+      11
+    ],
+    [
+      "<name>",
+      10
+    ],
+    [
+      "was",
+      10
+    ],
+    [
+      "to",
+      8
+    ],
+    [
+      "for",
+      4
+    ],
+    [
+      "grandparents",
+      2
+    ],
+    [
+      "from",
+      2
+    ],
+    [
+      "misses",
+      2
+    ],
+    [
+      "took",
+      2
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 613,
+    "on_kinship_word": 0.9690048939641109,
+    "word_is_relation": 0.533442088091354,
+    "word_same_type": 0.9690048939641109,
+    "window_has_kinship_word": 0.9967373572593801,
+    "window_same_type": 0.9951060358890701,
+    "same_sentence": 0.9396411092985318,
+    "between_names": 0.9396411092985318
+  },
+  "hop_6": {
+    "read_relations": 1038,
+    "on_kinship_word": 0.9576107899807321,
+    "word_is_relation": 0.5452793834296724,
+    "word_same_type": 0.9576107899807321,
+    "window_has_kinship_word": 0.9951830443159922,
+    "window_same_type": 0.9951830443159922,
+    "same_sentence": 0.9113680154142582,
+    "between_names": 0.9161849710982659
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

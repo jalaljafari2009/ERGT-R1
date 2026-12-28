@@ -1,0 +1,163 @@
+{
+  "run_dir": "revision/results/comparators/tuning/graph/t1",
+  "seed": 21101,
+  "model": "graph_bellman_ford",
+  "split": "dev_short",
+  "n_rows": 192,
+  "checkpoint_sha256": "fbb86dab5f1ccae862a179e45682a56adddd405b0774b4f65b16e5aaa9bd93da",
+  "smoke": false,
+  "evaluated_utc": "2026-12-20T06:27:55Z",
+  "parameters": 63011,
+  "training_steps": 1800,
+  "lr": 0.0003,
+  "graph": {
+    "supported": {
+      "all": {
+        "n": 128,
+        "correct": 50,
+        "accuracy": 0.390625,
+        "abstain": 28,
+        "abstain_rate": 0.21875,
+        "wrong": 50,
+        "wrong_rate": 0.390625,
+        "n_groups": 32,
+        "group_accuracy": 0.390625
+      },
+      "by_hops": {
+        "4": {
+          "n": 64,
+          "correct": 26,
+          "accuracy": 0.40625,
+          "abstain": 12,
+          "abstain_rate": 0.1875,
+          "wrong": 26,
+          "wrong_rate": 0.40625,
+          "n_groups": 16,
+          "group_accuracy": 0.40625
+        },
+        "8": {
+          "n": 64,
+          "correct": 24,
+          "accuracy": 0.375,
+          "abstain": 16,
+          "abstain_rate": 0.25,
+          "wrong": 24,
+          "wrong_rate": 0.375,
+          "n_groups": 16,
+          "group_accuracy": 0.375
+        }
+      },
+      "by_bypass": {
+        "0": {
+          "n": 64,
+          "correct": 25,
+          "accuracy": 0.390625,
+          "abstain": 14,
+          "abstain_rate": 0.21875,
+          "wrong": 25,
+          "wrong_rate": 0.390625,
+          "n_groups": 32,
+          "group_accuracy": 0.390625
+        },
+        "1": {
+          "n": 64,
+          "correct": 25,
+          "accuracy": 0.390625,
+          "abstain": 14,
+          "abstain_rate": 0.21875,
+          "wrong": 25,
+          "wrong_rate": 0.390625,
+          "n_groups": 32,
+          "group_accuracy": 0.390625
+        }
+      },
+      "by_scenario": {
+        "action": {
+          "n": 32,
+          "correct": 12,
+          "accuracy": 0.375,
+          "abstain": 8,
+          "abstain_rate": 0.25,
+          "wrong": 12,
+          "wrong_rate": 0.375,
+          "n_groups": 8,
+          "group_accuracy": 0.375
+        },
+        "deficit": {
+          "n": 32,
+          "correct": 14,
+          "accuracy": 0.4375,
+          "abstain": 4,
+          "abstain_rate": 0.125,
+          "wrong": 14,
+          "wrong_rate": 0.4375,
+          "n_groups": 8,
+          "group_accuracy": 0.4375
+        },
+        "payload": {
+          "n": 32,
+          "correct": 12,
+          "accuracy": 0.375,
+          "abstain": 8,
+          "abstain_rate": 0.25,
+          "wrong": 12,
+          "wrong_rate": 0.375,
+          "n_groups": 8,
+          "group_accuracy": 0.375
+        },
+        "typed": {
+          "n": 32,
+          "correct": 12,
+          "accuracy": 0.375,
+          "abstain": 8,
+          "abstain_rate": 0.25,
+          "wrong": 12,
+          "wrong_rate": 0.375,
+          "n_groups": 8,
+          "group_accuracy": 0.375
+        }
+      }
+    },
+    "unsupported": {
+      "all": {
+        "n": 64,
+        "false_accept": 10,
+        "false_accept_rate": 0.15625
+      },
+      "by_hops": {
+        "4": {
+          "n": 32,
+          "false_accept": 8,
+          "false_accept_rate": 0.25
+        },
+        "8": {
+          "n": 32,
+          "false_accept": 2,
+          "false_accept_rate": 0.0625
+        }
+      },
+      "by_mechanism": {
+        "unsupported_cost_tie": {
+          "n": 16,
+          "false_accept": 6,
+          "false_accept_rate": 0.375
+        },
+        "unsupported_deficit_overflow": {
+          "n": 16,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_disconnected": {
+          "n": 16,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_register_mismatch": {
+          "n": 16,
+          "false_accept": 4,
+          "false_accept_rate": 0.25
+        }
+      }
+    }
+  }
+}

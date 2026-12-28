@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "be70ef3be3266e3a1ff3c56e559e12c4470d617d06c74decc49c8b65ddad9aee",
+  "code_commit": null,
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "experiment": "baselines",
+  "finished_utc": "2026-12-22T06:19:57Z",
+  "kind": "baseline_train",
+  "layers": 2,
+  "lr": 0.0003,
+  "parameters": 156412,
+  "phase": "P3",
+  "recipe": "alibi_S3_t5x8",
+  "run_dir": "revision/results/p3d_baseline_capacity/extended/alibi_S3_t5x8/seed_22307",
+  "seed": 22307,
+  "status": "complete",
+  "steps": 57600,
+  "supervision": "S3",
+  "variant": "alibi",
+  "width": 64
+}

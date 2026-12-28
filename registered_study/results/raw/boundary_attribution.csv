@@ -1,0 +1,5 @@
+"attribution_evaluable","data_seed","eligible_pairs","full_accuracy","intervention","intervention_accuracy","mechanism_shard","optimization_seed","panel","panel_full_accuracy","scenario","targeted_drop"
+"True","21101","4","1.0","no_boundary","0.000","NaN","17117","heldout_final","1.000","boundary_deficit","1.000"
+"False","22307","3","1.0","no_boundary","0.000","NaN","18313","heldout_final","0.750","boundary_deficit","1.000"
+"True","23509","4","1.0","no_boundary","0.000","NaN","19501","heldout_final","1.000","boundary_deficit","1.000"
+"False","24733","3","1.0","no_boundary","0.000","NaN","20707","heldout_final","0.750","boundary_deficit","1.000"

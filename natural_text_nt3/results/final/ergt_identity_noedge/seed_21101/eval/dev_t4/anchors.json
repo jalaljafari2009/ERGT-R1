@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1663,
+    "on_kinship_word": 0.00661455201443175,
+    "word_is_relation": 0.005411906193625977,
+    "word_same_type": 0.005411906193625977,
+    "window_has_kinship_word": 0.9933854479855683,
+    "window_same_type": 0.9933854479855683,
+    "same_sentence": 0.9320505111244738,
+    "between_names": 0.6975345760673481
+  },
+  "correctly_read": {
+    "read_relations": 1589,
+    "on_kinship_word": 0.0062932662051604785,
+    "word_is_relation": 0.005663939584644431,
+    "word_same_type": 0.005663939584644431,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9729389553178099,
+    "between_names": 0.6891126494650723
+  },
+  "wrongly_read": {
+    "read_relations": 74,
+    "on_kinship_word": 0.013513513513513514,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.8513513513513513,
+    "window_same_type": 0.8513513513513513,
+    "same_sentence": 0.05405405405405406,
+    "between_names": 0.8783783783783784
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      471
+    ],
+    [
+      "her",
+      303
+    ],
+    [
+      "his",
+      302
+    ],
+    [
+      "s",
+      206
+    ],
+    [
+      "to",
+      43
+    ],
+    [
+      ",",
+      12
+    ],
+    [
+      "sister",
+      9
+    ],
+    [
+      "is",
+      8
+    ],
+    [
+      "time",
+      7
+    ],
+    [
+      "proud",
+      7
+    ],
+    [
+      "was",
+      6
+    ],
+    [
+      "she",
+      6
+    ],
+    [
+      "just",
+      6
+    ],
+    [
+      "golf",
+      5
+    ],
+    [
+      "arcade",
+      5
+    ],
+    [
+      "see",
+      5
+    ],
+    [
+      "present",
+      5
+    ],
+    [
+      "relationship",
+      5
+    ],
+    [
+      "day",
+      5
+    ],
+    [
+      "favorite",
+      4
+    ],
+    [
+      "game",
+      4
+    ],
+    [
+      "picking",
+      4
+    ],
+    [
+      "dinner",
+      4
+    ],
+    [
+      "went",
+      4
+    ],
+    [
+      "pick",
+      4
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 627,
+    "on_kinship_word": 0.0,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9920255183413078,
+    "window_same_type": 0.9920255183413078,
+    "same_sentence": 0.9425837320574163,
+    "between_names": 0.7033492822966507
+  },
+  "hop_6": {
+    "read_relations": 1036,
+    "on_kinship_word": 0.010617760617760617,
+    "word_is_relation": 0.008687258687258687,
+    "word_same_type": 0.008687258687258687,
+    "window_has_kinship_word": 0.9942084942084942,
+    "window_same_type": 0.9942084942084942,
+    "same_sentence": 0.9256756756756757,
+    "between_names": 0.694015444015444
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

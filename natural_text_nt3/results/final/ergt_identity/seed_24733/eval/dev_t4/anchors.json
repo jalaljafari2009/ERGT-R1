@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1610,
+    "on_kinship_word": 0.0006211180124223603,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9968944099378882,
+    "window_same_type": 0.9968944099378882,
+    "same_sentence": 0.9397515527950311,
+    "between_names": 0.37453416149068325
+  },
+  "correctly_read": {
+    "read_relations": 1595,
+    "on_kinship_word": 0.0006269592476489029,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9479623824451411,
+    "between_names": 0.3711598746081505
+  },
+  "wrongly_read": {
+    "read_relations": 15,
+    "on_kinship_word": 0.0,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.6666666666666666,
+    "window_same_type": 0.6666666666666666,
+    "same_sentence": 0.06666666666666667,
+    "between_names": 0.7333333333333333
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      973
+    ],
+    [
+      ",",
+      293
+    ],
+    [
+      "to",
+      44
+    ],
+    [
+      "time",
+      9
+    ],
+    [
+      "she",
+      9
+    ],
+    [
+      "game",
+      8
+    ],
+    [
+      "relationship",
+      8
+    ],
+    [
+      "is",
+      8
+    ],
+    [
+      "golf",
+      6
+    ],
+    [
+      "present",
+      5
+    ],
+    [
+      "pick",
+      5
+    ],
+    [
+      "cycles",
+      4
+    ],
+    [
+      "anniversary",
+      4
+    ],
+    [
+      "happy",
+      4
+    ],
+    [
+      "bring",
+      4
+    ],
+    [
+      "dinner",
+      4
+    ],
+    [
+      "went",
+      4
+    ],
+    [
+      "park",
+      4
+    ],
+    [
+      "pizza",
+      4
+    ],
+    [
+      "along",
+      4
+    ],
+    [
+      "wait",
+      4
+    ],
+    [
+      "care",
+      4
+    ],
+    [
+      "day",
+      4
+    ],
+    [
+      "lot",
+      4
+    ],
+    [
+      "stew",
+      4
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 605,
+    "on_kinship_word": 0.0,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9570247933884297,
+    "between_names": 0.3669421487603306
+  },
+  "hop_6": {
+    "read_relations": 1005,
+    "on_kinship_word": 0.0009950248756218905,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9950248756218906,
+    "window_same_type": 0.9950248756218906,
+    "same_sentence": 0.9293532338308458,
+    "between_names": 0.37910447761194027
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

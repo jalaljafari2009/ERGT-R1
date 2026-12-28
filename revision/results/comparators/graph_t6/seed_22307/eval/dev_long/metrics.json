@@ -1,0 +1,163 @@
+{
+  "run_dir": "revision/results/comparators/graph_t6/seed_22307",
+  "seed": 22307,
+  "model": "graph_bellman_ford",
+  "split": "dev_long",
+  "n_rows": 384,
+  "checkpoint_sha256": "ae09f330d8ffc846026261b3df6e20324f73aed87e3be78b70283e0b7064655e",
+  "smoke": false,
+  "evaluated_utc": "2026-12-20T07:01:38Z",
+  "parameters": 63011,
+  "training_steps": 7200,
+  "lr": 0.001,
+  "graph": {
+    "supported": {
+      "all": {
+        "n": 256,
+        "correct": 221,
+        "accuracy": 0.86328125,
+        "abstain": 0,
+        "abstain_rate": 0.0,
+        "wrong": 35,
+        "wrong_rate": 0.13671875,
+        "n_groups": 64,
+        "group_accuracy": 0.86328125
+      },
+      "by_hops": {
+        "16": {
+          "n": 128,
+          "correct": 119,
+          "accuracy": 0.9296875,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 9,
+          "wrong_rate": 0.0703125,
+          "n_groups": 32,
+          "group_accuracy": 0.9296875
+        },
+        "32": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 26,
+          "wrong_rate": 0.203125,
+          "n_groups": 32,
+          "group_accuracy": 0.796875
+        }
+      },
+      "by_bypass": {
+        "0": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 26,
+          "wrong_rate": 0.203125,
+          "n_groups": 64,
+          "group_accuracy": 0.796875
+        },
+        "1": {
+          "n": 128,
+          "correct": 119,
+          "accuracy": 0.9296875,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 9,
+          "wrong_rate": 0.0703125,
+          "n_groups": 64,
+          "group_accuracy": 0.9296875
+        }
+      },
+      "by_scenario": {
+        "action": {
+          "n": 64,
+          "correct": 58,
+          "accuracy": 0.90625,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 6,
+          "wrong_rate": 0.09375,
+          "n_groups": 16,
+          "group_accuracy": 0.90625
+        },
+        "deficit": {
+          "n": 64,
+          "correct": 58,
+          "accuracy": 0.90625,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 6,
+          "wrong_rate": 0.09375,
+          "n_groups": 16,
+          "group_accuracy": 0.90625
+        },
+        "payload": {
+          "n": 64,
+          "correct": 60,
+          "accuracy": 0.9375,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 4,
+          "wrong_rate": 0.0625,
+          "n_groups": 16,
+          "group_accuracy": 0.9375
+        },
+        "typed": {
+          "n": 64,
+          "correct": 45,
+          "accuracy": 0.703125,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 19,
+          "wrong_rate": 0.296875,
+          "n_groups": 16,
+          "group_accuracy": 0.703125
+        }
+      }
+    },
+    "unsupported": {
+      "all": {
+        "n": 128,
+        "false_accept": 0,
+        "false_accept_rate": 0.0
+      },
+      "by_hops": {
+        "16": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "32": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        }
+      },
+      "by_mechanism": {
+        "unsupported_cost_tie": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_deficit_overflow": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_disconnected": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_register_mismatch": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        }
+      }
+    }
+  }
+}

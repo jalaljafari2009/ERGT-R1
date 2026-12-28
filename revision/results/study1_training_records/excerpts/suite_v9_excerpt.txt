@@ -1,0 +1,12 @@
+# ergt_reviewer/suite_v9.py (tuning and validation use id_hops), lines 938-947
+  938          training_distribution_pass = (
+  939              not expected_training_pair_counts
+  940              or observed_training_pair_counts == expected_training_pair_counts
+  941          )
+  942          id_hops = int(config.get("id_hops", 1))
+  943          id_split_pass = all(
+  944              int(example.base.metadata["path_hops"]) == id_hops
+  945              for example in (*datasets.tuning, *datasets.validation)
+  946          )
+  947          mechanism_shards = partition_mechanism_tuning_shards(datasets.mechanism_tuning)
+

@@ -1,0 +1,64 @@
+# ergt_reviewer/physics_core.py (config: transport_temperature), lines 60-66
+   60      local_decay: float = 5.0
+   61      bridge_decay: float = 18.0
+   62      edge_memory_rate: float = 0.45
+   63      field_momentum: float = 0.55
+   64      transport_temperature: float = 0.72
+   65      cone_velocity_floor: float = 1.25
+   66      identity_fibre_dim: int = 64
+
+# ergt_reviewer/physics_core.py (forward: transport and field update), lines 560-612
+  560              separation = (positions[:, None] - positions[None, :]).abs().to(psi.dtype)
+  561              # Proper time is an intrinsic per-example quantity.  Normalizing
+  562              # by the padded tensor width made cone budgets depend on how an
+  563              # otherwise identical example happened to be batched at audit
+  564              # time.  The valid-token extent removes that external gauge.
+  565              valid_extent = (
+  566                  attention_mask.sum(dim=1).sub(1).clamp_min(1).to(psi.dtype).view(-1, 1, 1)
+  567              )
+  568              proper_time = 1.0 + separation.unsqueeze(0) / valid_extent
+  569              cone_budget = velocity[:, None, :, None] * proper_time[:, None]
+  570              cone = edge_length <= cone_budget
+  571              admissible = (sparse_gate.detach() > 0.5) & cone & obs["off_diagonal"][:, None]
+  572              action = (
+  573                  edge_length
+  574                  + 0.75 * (1.0 - obs["boundary_reconstructibility"][:, None])
+  575                  + 0.50 * (1.0 - obs["stability"][:, None])
+  576                  + (~cone).to(psi.dtype) * 8.0
+  577              )
+  578  
+  579              diagonal = torch.eye(token_ids.size(1), dtype=torch.bool, device=psi.device).view(
+  580                  1, 1, token_ids.size(1), token_ids.size(1)
+  581              )
+  582              identity_transport = diagonal & attention_mask[:, None, :, None]
+  583              transport_mask = admissible | identity_transport
+  584              transport_logits = -action / self.config.transport_temperature
+  585              transport_logits = transport_logits.masked_fill(~transport_mask, -1.0e4)
+  586              transport = torch.softmax(transport_logits, dim=-1)
+  587              program_admissible = admissible
+  588              if intervention == "no_transport":
+  589                  transport = identity_transport.to(psi.dtype).expand(
+  590                      token_ids.size(0), self.config.n_worlds, -1, -1
+  591                  )
+  592                  program_admissible = torch.zeros_like(admissible)
+  593              transported_worlds = torch.stack(
+  594                  [
+  595                      torch.bmm(transport[:, world], self.world_value[world](psi))
+  596                      for world in range(self.config.n_worlds)
+  597                  ],
+  598                  dim=1,
+  599              )
+  600              active_count = active_worlds.sum().clamp_min(1).to(psi.dtype)
+  601              message = (transported_worlds * active_worlds.view(1, -1, 1, 1).to(psi.dtype)).sum(
+  602                  dim=1
+  603              ) / active_count
+  604              force = self.field_update(torch.cat((psi, message), dim=-1))
+  605              momentum = (
+  606                  self.config.field_momentum * momentum + (1.0 - self.config.field_momentum) * force
+  607              )
+  608              psi = self.field_norm(psi + momentum)
+  609              psi = psi * attention_mask.unsqueeze(-1).to(psi.dtype)
+  610              bulk_deficit, bulk_loss = self._bulk_boundary_deficit(psi, transport, attention_mask)
+  611              bulk_losses.append(bulk_loss)
+  612              final = {
+

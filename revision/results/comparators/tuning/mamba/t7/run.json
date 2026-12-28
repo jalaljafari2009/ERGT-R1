@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "60bd77337085353397a2fa562c39e84485837482f86428b82b69198681172414",
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "experiment": "tuning",
+  "finished_utc": "2026-12-20T06:13:52Z",
+  "kind": "baseline_train",
+  "layers": 3,
+  "lr": 0.0003,
+  "parameters": 605852,
+  "recipe": "mamba",
+  "run_dir": "revision/results/comparators/tuning/mamba/t7",
+  "seed": 21101,
+  "status": "complete",
+  "steps": 7200,
+  "supervision": "S3",
+  "training_seconds": 863.0718699919989,
+  "variant": "mamba",
+  "width": 96
+}

@@ -1,0 +1,2 @@
+"bootstrap_ci_high","bootstrap_ci_low","cohort","data_seed","hierarchical_data_seed_bootstrap","independent_data_replicates","mcnemar_exact_pvalue","mcnemar_native_only_correct","mcnemar_transformer_only_correct","native_minus_transformer_accuracy","optimization_seed","paired_counterfactual_clusters","paired_examples","statistical_unit_is_counterfactual_pair"
+"0.500000","0.375000","hop_32","hierarchical","1.0","4.0","9.860761e-32","104.0","0.0","0.455357","aggregate","112.0","224.0","1.0"

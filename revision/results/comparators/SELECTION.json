@@ -1,0 +1,223 @@
+{
+  "selected": {
+    "mamba": {
+      "arm_a": "t1",
+      "arm_b": "t6"
+    },
+    "graph": {
+      "graph": "t6"
+    }
+  },
+  "tuning_seed": 21101,
+  "trials": {
+    "t1": {
+      "lr": 0.0003,
+      "width": 64,
+      "layers": 2,
+      "steps": 1800
+    },
+    "t2": {
+      "lr": 0.001,
+      "width": 64,
+      "layers": 2,
+      "steps": 1800
+    },
+    "t3": {
+      "lr": 0.0003,
+      "width": 96,
+      "layers": 3,
+      "steps": 1800
+    },
+    "t4": {
+      "lr": 0.001,
+      "width": 96,
+      "layers": 3,
+      "steps": 1800
+    },
+    "t5": {
+      "lr": 0.0003,
+      "width": 64,
+      "layers": 2,
+      "steps": 7200
+    },
+    "t6": {
+      "lr": 0.001,
+      "width": 64,
+      "layers": 2,
+      "steps": 7200
+    },
+    "t7": {
+      "lr": 0.0003,
+      "width": 96,
+      "layers": 3,
+      "steps": 7200
+    },
+    "t8": {
+      "lr": 0.001,
+      "width": 96,
+      "layers": 4,
+      "steps": 7200
+    }
+  },
+  "scores": {
+    "mamba": {
+      "t1": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3385416666666667,
+          "supported_accuracy": 0.1640625,
+          "false_accept_rate": 0.3125
+        }
+      },
+      "t2": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.375,
+          "supported_accuracy": 0.0859375,
+          "false_accept_rate": 0.046875
+        }
+      },
+      "t3": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3229166666666667,
+          "supported_accuracy": 0.1015625,
+          "false_accept_rate": 0.234375
+        }
+      },
+      "t4": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3489583333333333,
+          "supported_accuracy": 0.09375,
+          "false_accept_rate": 0.140625
+        }
+      },
+      "t5": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3541666666666667,
+          "supported_accuracy": 0.1015625,
+          "false_accept_rate": 0.140625
+        }
+      },
+      "t6": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3958333333333333,
+          "supported_accuracy": 0.1328125,
+          "false_accept_rate": 0.078125
+        }
+      },
+      "t7": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3489583333333333,
+          "supported_accuracy": 0.0546875,
+          "false_accept_rate": 0.0625
+        }
+      },
+      "t8": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3645833333333333,
+          "supported_accuracy": 0.078125,
+          "false_accept_rate": 0.0625
+        }
+      }
+    },
+    "graph": {
+      "t1": {
+        "graph": {
+          "overall_accuracy": 0.5416666666666666,
+          "supported_accuracy": 0.390625,
+          "false_accept_rate": 0.15625
+        }
+      },
+      "t2": {
+        "graph": {
+          "overall_accuracy": 0.9427083333333334,
+          "supported_accuracy": 0.9140625,
+          "false_accept_rate": 0.0
+        }
+      },
+      "t3": {
+        "graph": {
+          "overall_accuracy": 0.890625,
+          "supported_accuracy": 0.8359375,
+          "false_accept_rate": 0.0
+        }
+      },
+      "t4": {
+        "graph": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        }
+      },
+      "t5": {
+        "graph": {
+          "overall_accuracy": 0.9427083333333334,
+          "supported_accuracy": 0.9140625,
+          "false_accept_rate": 0.0
+        }
+      },
+      "t6": {
+        "graph": {
+          "overall_accuracy": 0.9479166666666666,
+          "supported_accuracy": 0.921875,
+          "false_accept_rate": 0.0
+        }
+      },
+      "t7": {
+        "graph": {
+          "overall_accuracy": 0.9479166666666666,
+          "supported_accuracy": 0.921875,
+          "false_accept_rate": 0.0
+        }
+      },
+      "t8": {
+        "graph": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        }
+      }
+    }
+  },
+  "selected_utc": "2026-12-20T06:31:04Z",
+  "rule": "highest dev_short accuracy over all rows (supported correct + unsupported abstained), then supported accuracy, then the earlier trial; separately for each model and read-out (the rule used for the ALiBi and LRU baselines)",
+  "graph_layers_meaning": "for the graph network, 'layers' is the depth of the message network; one layer with shared weights is applied for 40 iterations"
+}

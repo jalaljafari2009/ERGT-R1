@@ -1,0 +1,656 @@
+{
+  "bypass_action_sampler": "Each side independently draws two integer edge costs from 1..5; matched variants share draws. Entire groups with supported bypass typed-action ties are resampled. Non-bypass equal-cost controls and unsupported ties are retained.",
+  "counts_family_scenario_hops_bypass": {
+    "branching_dag_ood/action/hop_16/bypass_0": 16,
+    "branching_dag_ood/action/hop_16/bypass_1": 16,
+    "branching_dag_ood/action/hop_32/bypass_0": 16,
+    "branching_dag_ood/action/hop_32/bypass_1": 16,
+    "branching_dag_ood/action/hop_4/bypass_0": 16,
+    "branching_dag_ood/action/hop_4/bypass_1": 16,
+    "branching_dag_ood/action/hop_8/bypass_0": 16,
+    "branching_dag_ood/action/hop_8/bypass_1": 16,
+    "branching_dag_ood/deficit/hop_16/bypass_0": 16,
+    "branching_dag_ood/deficit/hop_16/bypass_1": 16,
+    "branching_dag_ood/deficit/hop_32/bypass_0": 16,
+    "branching_dag_ood/deficit/hop_32/bypass_1": 16,
+    "branching_dag_ood/deficit/hop_4/bypass_0": 16,
+    "branching_dag_ood/deficit/hop_4/bypass_1": 16,
+    "branching_dag_ood/deficit/hop_8/bypass_0": 16,
+    "branching_dag_ood/deficit/hop_8/bypass_1": 16,
+    "branching_dag_ood/payload/hop_16/bypass_0": 16,
+    "branching_dag_ood/payload/hop_16/bypass_1": 16,
+    "branching_dag_ood/payload/hop_32/bypass_0": 16,
+    "branching_dag_ood/payload/hop_32/bypass_1": 16,
+    "branching_dag_ood/payload/hop_4/bypass_0": 16,
+    "branching_dag_ood/payload/hop_4/bypass_1": 16,
+    "branching_dag_ood/payload/hop_8/bypass_0": 16,
+    "branching_dag_ood/payload/hop_8/bypass_1": 16,
+    "branching_dag_ood/typed/hop_16/bypass_0": 16,
+    "branching_dag_ood/typed/hop_16/bypass_1": 16,
+    "branching_dag_ood/typed/hop_32/bypass_0": 16,
+    "branching_dag_ood/typed/hop_32/bypass_1": 16,
+    "branching_dag_ood/typed/hop_4/bypass_0": 16,
+    "branching_dag_ood/typed/hop_4/bypass_1": 16,
+    "branching_dag_ood/typed/hop_8/bypass_0": 16,
+    "branching_dag_ood/typed/hop_8/bypass_1": 16,
+    "branching_dag_ood/unsupported_cost_tie/hop_16/bypass_0": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_16/bypass_1": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_32/bypass_0": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_32/bypass_1": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_4/bypass_0": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_4/bypass_1": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_8/bypass_0": 8,
+    "branching_dag_ood/unsupported_cost_tie/hop_8/bypass_1": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_16/bypass_0": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_16/bypass_1": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_32/bypass_0": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_32/bypass_1": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_4/bypass_0": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_4/bypass_1": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_8/bypass_0": 8,
+    "branching_dag_ood/unsupported_deficit_overflow/hop_8/bypass_1": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_16/bypass_0": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_16/bypass_1": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_32/bypass_0": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_32/bypass_1": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_4/bypass_0": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_4/bypass_1": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_8/bypass_0": 8,
+    "branching_dag_ood/unsupported_disconnected/hop_8/bypass_1": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_16/bypass_0": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_16/bypass_1": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_32/bypass_0": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_32/bypass_1": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_4/bypass_0": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_4/bypass_1": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_8/bypass_0": 8,
+    "branching_dag_ood/unsupported_register_mismatch/hop_8/bypass_1": 8,
+    "two_corridors/action/hop_16/bypass_0": 32,
+    "two_corridors/action/hop_16/bypass_1": 32,
+    "two_corridors/action/hop_2/bypass_0": 8,
+    "two_corridors/action/hop_2/bypass_1": 8,
+    "two_corridors/action/hop_32/bypass_0": 32,
+    "two_corridors/action/hop_32/bypass_1": 32,
+    "two_corridors/action/hop_4/bypass_0": 32,
+    "two_corridors/action/hop_4/bypass_1": 32,
+    "two_corridors/action/hop_6/bypass_0": 8,
+    "two_corridors/action/hop_6/bypass_1": 8,
+    "two_corridors/action/hop_8/bypass_0": 32,
+    "two_corridors/action/hop_8/bypass_1": 32,
+    "two_corridors/deficit/hop_16/bypass_0": 32,
+    "two_corridors/deficit/hop_16/bypass_1": 32,
+    "two_corridors/deficit/hop_2/bypass_0": 8,
+    "two_corridors/deficit/hop_2/bypass_1": 8,
+    "two_corridors/deficit/hop_32/bypass_0": 32,
+    "two_corridors/deficit/hop_32/bypass_1": 32,
+    "two_corridors/deficit/hop_4/bypass_0": 32,
+    "two_corridors/deficit/hop_4/bypass_1": 32,
+    "two_corridors/deficit/hop_6/bypass_0": 8,
+    "two_corridors/deficit/hop_6/bypass_1": 8,
+    "two_corridors/deficit/hop_8/bypass_0": 32,
+    "two_corridors/deficit/hop_8/bypass_1": 32,
+    "two_corridors/payload/hop_16/bypass_0": 32,
+    "two_corridors/payload/hop_16/bypass_1": 32,
+    "two_corridors/payload/hop_2/bypass_0": 8,
+    "two_corridors/payload/hop_2/bypass_1": 8,
+    "two_corridors/payload/hop_32/bypass_0": 32,
+    "two_corridors/payload/hop_32/bypass_1": 32,
+    "two_corridors/payload/hop_4/bypass_0": 32,
+    "two_corridors/payload/hop_4/bypass_1": 32,
+    "two_corridors/payload/hop_6/bypass_0": 8,
+    "two_corridors/payload/hop_6/bypass_1": 8,
+    "two_corridors/payload/hop_8/bypass_0": 32,
+    "two_corridors/payload/hop_8/bypass_1": 32,
+    "two_corridors/typed/hop_16/bypass_0": 32,
+    "two_corridors/typed/hop_16/bypass_1": 32,
+    "two_corridors/typed/hop_2/bypass_0": 8,
+    "two_corridors/typed/hop_2/bypass_1": 8,
+    "two_corridors/typed/hop_32/bypass_0": 32,
+    "two_corridors/typed/hop_32/bypass_1": 32,
+    "two_corridors/typed/hop_4/bypass_0": 32,
+    "two_corridors/typed/hop_4/bypass_1": 32,
+    "two_corridors/typed/hop_6/bypass_0": 8,
+    "two_corridors/typed/hop_6/bypass_1": 8,
+    "two_corridors/typed/hop_8/bypass_0": 32,
+    "two_corridors/typed/hop_8/bypass_1": 32,
+    "two_corridors/unsupported_cost_tie/hop_16/bypass_0": 16,
+    "two_corridors/unsupported_cost_tie/hop_16/bypass_1": 16,
+    "two_corridors/unsupported_cost_tie/hop_2/bypass_0": 4,
+    "two_corridors/unsupported_cost_tie/hop_2/bypass_1": 4,
+    "two_corridors/unsupported_cost_tie/hop_32/bypass_0": 16,
+    "two_corridors/unsupported_cost_tie/hop_32/bypass_1": 16,
+    "two_corridors/unsupported_cost_tie/hop_4/bypass_0": 16,
+    "two_corridors/unsupported_cost_tie/hop_4/bypass_1": 16,
+    "two_corridors/unsupported_cost_tie/hop_6/bypass_0": 4,
+    "two_corridors/unsupported_cost_tie/hop_6/bypass_1": 4,
+    "two_corridors/unsupported_cost_tie/hop_8/bypass_0": 16,
+    "two_corridors/unsupported_cost_tie/hop_8/bypass_1": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_16/bypass_0": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_16/bypass_1": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_2/bypass_0": 4,
+    "two_corridors/unsupported_deficit_overflow/hop_2/bypass_1": 4,
+    "two_corridors/unsupported_deficit_overflow/hop_32/bypass_0": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_32/bypass_1": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_4/bypass_0": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_4/bypass_1": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_6/bypass_0": 4,
+    "two_corridors/unsupported_deficit_overflow/hop_6/bypass_1": 4,
+    "two_corridors/unsupported_deficit_overflow/hop_8/bypass_0": 16,
+    "two_corridors/unsupported_deficit_overflow/hop_8/bypass_1": 16,
+    "two_corridors/unsupported_disconnected/hop_16/bypass_0": 16,
+    "two_corridors/unsupported_disconnected/hop_16/bypass_1": 16,
+    "two_corridors/unsupported_disconnected/hop_2/bypass_0": 4,
+    "two_corridors/unsupported_disconnected/hop_2/bypass_1": 4,
+    "two_corridors/unsupported_disconnected/hop_32/bypass_0": 16,
+    "two_corridors/unsupported_disconnected/hop_32/bypass_1": 16,
+    "two_corridors/unsupported_disconnected/hop_4/bypass_0": 16,
+    "two_corridors/unsupported_disconnected/hop_4/bypass_1": 16,
+    "two_corridors/unsupported_disconnected/hop_6/bypass_0": 4,
+    "two_corridors/unsupported_disconnected/hop_6/bypass_1": 4,
+    "two_corridors/unsupported_disconnected/hop_8/bypass_0": 16,
+    "two_corridors/unsupported_disconnected/hop_8/bypass_1": 16,
+    "two_corridors/unsupported_register_mismatch/hop_16/bypass_0": 16,
+    "two_corridors/unsupported_register_mismatch/hop_16/bypass_1": 16,
+    "two_corridors/unsupported_register_mismatch/hop_2/bypass_0": 4,
+    "two_corridors/unsupported_register_mismatch/hop_2/bypass_1": 4,
+    "two_corridors/unsupported_register_mismatch/hop_32/bypass_0": 16,
+    "two_corridors/unsupported_register_mismatch/hop_32/bypass_1": 16,
+    "two_corridors/unsupported_register_mismatch/hop_4/bypass_0": 16,
+    "two_corridors/unsupported_register_mismatch/hop_4/bypass_1": 16,
+    "two_corridors/unsupported_register_mismatch/hop_6/bypass_0": 4,
+    "two_corridors/unsupported_register_mismatch/hop_6/bypass_1": 4,
+    "two_corridors/unsupported_register_mismatch/hop_8/bypass_0": 16,
+    "two_corridors/unsupported_register_mismatch/hop_8/bypass_1": 16
+  },
+  "groups_per_cell": {
+    "dev_long": 8,
+    "dev_short": 4,
+    "test_id": 8,
+    "test_ood": 8,
+    "train": 4
+  },
+  "hashes_sha256": {
+    "all.jsonl": "ed9a63c26896cb615f80a5124ee5dd37ce7013230d8ff072824e337b3489d892",
+    "controls.json": "9b712bad6d4ed1dab5eded3915a36c04aa6e79056949a329e8f74e94e0039e64",
+    "depth_curves.csv": "a43fa9456ed694acf459ff302a0f2cd9e2f4e2f2e98d1a6263f446e0c12550c4",
+    "dev_long.jsonl": "c78ac88447a1764385fd5de704214de28b04cec65d1807f56135f1a470dc7b5a",
+    "dev_long_controls.json": "a3b254d5b8d9437984282357c2d24f5635b7a9d5e4b74333c158b0511f8bb378",
+    "dev_short.jsonl": "5486c5ac6253be02210800a951c230a777f4a9680745ee03eafa0b894fa9dfd5",
+    "dev_short_controls.json": "caa10368600397847b17e4802c6cc4eddb3886811a91a1ca2e26e2e74fd7a747",
+    "original_shortcut_a3_answered_features.jsonl": "9890300d3ce84bd2a21517277a76092be5f415ec94b7c8d0dc933d5a8c3a7dc8",
+    "original_shortcut_a3_sanity_answered_features.jsonl": "330a14a7d6183c919dde2cc650954ab45a673b96a2781e59579642defbfdbeb9",
+    "sanity_no_bypass.jsonl": "388e477cbdf1cb9f0f4fa9c387b9f083bec97627a1a4db90ccca9d7c0402c3b6",
+    "test_id.jsonl": "fdd52a8ab0f3076272b239eff9fc77a16c1e54a07601036ca42384be57c23282",
+    "test_id_controls.json": "7ab265c729c890b9f13e908893e6f3604c0dbe399cdf24d376c932dba64418fb",
+    "test_ood.jsonl": "f47a5490b3bb7d43178257ab53c916168940b53035e7a58386f541a7cf7117ba",
+    "test_ood_controls.json": "bc3da61bb65c779095b181b6f2bd0ffb3a8e23c3b4192968a36ad3483f718921",
+    "train.jsonl": "d2db43c9607dc281acaf404bf934f6b37e7840833d2eccdf4ba5711008686c00",
+    "train_controls.json": "f271f7ac7cb9d12956cdbb7f9bf47aa520eb554750dfa53f1d1dee26ce320c03"
+  },
+  "kind": "A3 prototype only; in-distribution and structural OOD held-out tests",
+  "split_composition": {
+    "dev_long": {
+      "bypass_share": 0.5,
+      "family": {
+        "two_corridors": 384
+      },
+      "groups_per_cell": {
+        "two_corridors/action/h16": 8,
+        "two_corridors/action/h32": 8,
+        "two_corridors/deficit/h16": 8,
+        "two_corridors/deficit/h32": 8,
+        "two_corridors/payload/h16": 8,
+        "two_corridors/payload/h32": 8,
+        "two_corridors/typed/h16": 8,
+        "two_corridors/typed/h32": 8
+      },
+      "hops_histogram": {
+        "16": 192,
+        "32": 192
+      },
+      "label_balance": {
+        "0": 128,
+        "1": 128,
+        "2": 128
+      },
+      "n": 384,
+      "n_groups": 64,
+      "scenario_shares": {
+        "action": 0.16666666666666666,
+        "deficit": 0.16666666666666666,
+        "payload": 0.16666666666666666,
+        "typed": 0.16666666666666666,
+        "unsupported_cost_tie": 0.08333333333333333,
+        "unsupported_deficit_overflow": 0.08333333333333333,
+        "unsupported_disconnected": 0.08333333333333333,
+        "unsupported_register_mismatch": 0.08333333333333333
+      },
+      "token_lengths": {
+        "max_tokens": 768,
+        "safe_limit": 760,
+        "with_16_paper_distractors": {
+          "max": 735,
+          "p99": 735
+        },
+        "without_paper_distractors": {
+          "max": 719,
+          "p99": 719
+        }
+      }
+    },
+    "dev_short": {
+      "bypass_share": 0.5,
+      "family": {
+        "two_corridors": 192
+      },
+      "groups_per_cell": {
+        "two_corridors/action/h4": 4,
+        "two_corridors/action/h8": 4,
+        "two_corridors/deficit/h4": 4,
+        "two_corridors/deficit/h8": 4,
+        "two_corridors/payload/h4": 4,
+        "two_corridors/payload/h8": 4,
+        "two_corridors/typed/h4": 4,
+        "two_corridors/typed/h8": 4
+      },
+      "hops_histogram": {
+        "4": 96,
+        "8": 96
+      },
+      "label_balance": {
+        "0": 64,
+        "1": 64,
+        "2": 64
+      },
+      "n": 192,
+      "n_groups": 32,
+      "scenario_shares": {
+        "action": 0.16666666666666666,
+        "deficit": 0.16666666666666666,
+        "payload": 0.16666666666666666,
+        "typed": 0.16666666666666666,
+        "unsupported_cost_tie": 0.08333333333333333,
+        "unsupported_deficit_overflow": 0.08333333333333333,
+        "unsupported_disconnected": 0.08333333333333333,
+        "unsupported_register_mismatch": 0.08333333333333333
+      },
+      "token_lengths": {
+        "max_tokens": 768,
+        "safe_limit": 760,
+        "with_16_paper_distractors": {
+          "max": 255,
+          "p99": 255
+        },
+        "without_paper_distractors": {
+          "max": 239,
+          "p99": 239
+        }
+      }
+    },
+    "test_id": {
+      "bypass_share": 0.5,
+      "family": {
+        "two_corridors": 768
+      },
+      "groups_per_cell": {
+        "two_corridors/action/h16": 8,
+        "two_corridors/action/h32": 8,
+        "two_corridors/action/h4": 8,
+        "two_corridors/action/h8": 8,
+        "two_corridors/deficit/h16": 8,
+        "two_corridors/deficit/h32": 8,
+        "two_corridors/deficit/h4": 8,
+        "two_corridors/deficit/h8": 8,
+        "two_corridors/payload/h16": 8,
+        "two_corridors/payload/h32": 8,
+        "two_corridors/payload/h4": 8,
+        "two_corridors/payload/h8": 8,
+        "two_corridors/typed/h16": 8,
+        "two_corridors/typed/h32": 8,
+        "two_corridors/typed/h4": 8,
+        "two_corridors/typed/h8": 8
+      },
+      "hops_histogram": {
+        "16": 192,
+        "32": 192,
+        "4": 192,
+        "8": 192
+      },
+      "label_balance": {
+        "0": 256,
+        "1": 256,
+        "2": 256
+      },
+      "n": 768,
+      "n_groups": 128,
+      "scenario_shares": {
+        "action": 0.16666666666666666,
+        "deficit": 0.16666666666666666,
+        "payload": 0.16666666666666666,
+        "typed": 0.16666666666666666,
+        "unsupported_cost_tie": 0.08333333333333333,
+        "unsupported_deficit_overflow": 0.08333333333333333,
+        "unsupported_disconnected": 0.08333333333333333,
+        "unsupported_register_mismatch": 0.08333333333333333
+      },
+      "token_lengths": {
+        "max_tokens": 768,
+        "safe_limit": 760,
+        "with_16_paper_distractors": {
+          "max": 735,
+          "p99": 735
+        },
+        "without_paper_distractors": {
+          "max": 719,
+          "p99": 719
+        }
+      }
+    },
+    "test_ood": {
+      "bypass_share": 0.5,
+      "family": {
+        "branching_dag_ood": 768
+      },
+      "groups_per_cell": {
+        "branching_dag_ood/action/h16": 8,
+        "branching_dag_ood/action/h32": 8,
+        "branching_dag_ood/action/h4": 8,
+        "branching_dag_ood/action/h8": 8,
+        "branching_dag_ood/deficit/h16": 8,
+        "branching_dag_ood/deficit/h32": 8,
+        "branching_dag_ood/deficit/h4": 8,
+        "branching_dag_ood/deficit/h8": 8,
+        "branching_dag_ood/payload/h16": 8,
+        "branching_dag_ood/payload/h32": 8,
+        "branching_dag_ood/payload/h4": 8,
+        "branching_dag_ood/payload/h8": 8,
+        "branching_dag_ood/typed/h16": 8,
+        "branching_dag_ood/typed/h32": 8,
+        "branching_dag_ood/typed/h4": 8,
+        "branching_dag_ood/typed/h8": 8
+      },
+      "hops_histogram": {
+        "16": 192,
+        "32": 192,
+        "4": 192,
+        "8": 192
+      },
+      "label_balance": {
+        "0": 256,
+        "1": 256,
+        "2": 256
+      },
+      "n": 768,
+      "n_groups": 128,
+      "scenario_shares": {
+        "action": 0.16666666666666666,
+        "deficit": 0.16666666666666666,
+        "payload": 0.16666666666666666,
+        "typed": 0.16666666666666666,
+        "unsupported_cost_tie": 0.08333333333333333,
+        "unsupported_deficit_overflow": 0.08333333333333333,
+        "unsupported_disconnected": 0.08333333333333333,
+        "unsupported_register_mismatch": 0.08333333333333333
+      },
+      "token_lengths": {
+        "max_tokens": 768,
+        "safe_limit": 760,
+        "with_16_paper_distractors": {
+          "max": 753,
+          "p99": 753
+        },
+        "without_paper_distractors": {
+          "max": 737,
+          "p99": 737
+        }
+      }
+    },
+    "train": {
+      "bypass_share": 0.5,
+      "family": {
+        "two_corridors": 384
+      },
+      "groups_per_cell": {
+        "two_corridors/action/h2": 4,
+        "two_corridors/action/h4": 4,
+        "two_corridors/action/h6": 4,
+        "two_corridors/action/h8": 4,
+        "two_corridors/deficit/h2": 4,
+        "two_corridors/deficit/h4": 4,
+        "two_corridors/deficit/h6": 4,
+        "two_corridors/deficit/h8": 4,
+        "two_corridors/payload/h2": 4,
+        "two_corridors/payload/h4": 4,
+        "two_corridors/payload/h6": 4,
+        "two_corridors/payload/h8": 4,
+        "two_corridors/typed/h2": 4,
+        "two_corridors/typed/h4": 4,
+        "two_corridors/typed/h6": 4,
+        "two_corridors/typed/h8": 4
+      },
+      "hops_histogram": {
+        "2": 96,
+        "4": 96,
+        "6": 96,
+        "8": 96
+      },
+      "label_balance": {
+        "0": 128,
+        "1": 128,
+        "2": 128
+      },
+      "n": 384,
+      "n_groups": 64,
+      "scenario_shares": {
+        "action": 0.16666666666666666,
+        "deficit": 0.16666666666666666,
+        "payload": 0.16666666666666666,
+        "typed": 0.16666666666666666,
+        "unsupported_cost_tie": 0.08333333333333333,
+        "unsupported_deficit_overflow": 0.08333333333333333,
+        "unsupported_disconnected": 0.08333333333333333,
+        "unsupported_register_mismatch": 0.08333333333333333
+      },
+      "token_lengths": {
+        "max_tokens": 768,
+        "safe_limit": 760,
+        "with_16_paper_distractors": {
+          "max": 255,
+          "p99": 255
+        },
+        "without_paper_distractors": {
+          "max": 239,
+          "p99": 239
+        }
+      }
+    }
+  },
+  "split_contract": "train: corridors h2/4/6/8; dev_short: corridors h4/8 tuning; dev_long: corridors h16/32 monitoring only; test_id: corridors h4/8/16/32; test_ood: DAG h4/8/16/32. Only dev_short may tune.",
+  "split_n": {
+    "dev_long": 384,
+    "dev_short": 192,
+    "test_id": 768,
+    "test_ood": 768,
+    "train": 384
+  },
+  "split_seeds": {
+    "dev_long": 223512,
+    "dev_short": 123512,
+    "test_id": 323512,
+    "test_ood": 423512,
+    "train": 23509
+  },
+  "split_structures": {
+    "dev_long": [
+      "two_corridors/h16",
+      "two_corridors/h32"
+    ],
+    "dev_short": [
+      "two_corridors/h4",
+      "two_corridors/h8"
+    ],
+    "test_id": [
+      "two_corridors/h16",
+      "two_corridors/h32",
+      "two_corridors/h4",
+      "two_corridors/h8"
+    ],
+    "test_ood": [
+      "branching_dag_ood/h16",
+      "branching_dag_ood/h32",
+      "branching_dag_ood/h4",
+      "branching_dag_ood/h8"
+    ],
+    "train": [
+      "two_corridors/h2",
+      "two_corridors/h4",
+      "two_corridors/h6",
+      "two_corridors/h8"
+    ]
+  },
+  "study_seed": 23509,
+  "supported_bypass_cost_rule": {
+    "dev_long/action": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 14,
+      "prediction_b": 18
+    },
+    "dev_long/deficit": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 22,
+      "prediction_b": 10
+    },
+    "dev_long/payload": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 12,
+      "prediction_b": 20
+    },
+    "dev_long/typed": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 24,
+      "prediction_b": 8
+    },
+    "dev_short/action": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 16,
+      "prediction_a": 10,
+      "prediction_b": 6
+    },
+    "dev_short/deficit": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 16,
+      "prediction_a": 2,
+      "prediction_b": 14
+    },
+    "dev_short/payload": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 16,
+      "prediction_a": 12,
+      "prediction_b": 4
+    },
+    "dev_short/typed": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 16,
+      "prediction_a": 10,
+      "prediction_b": 6
+    },
+    "test_id/action": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 64,
+      "prediction_a": 36,
+      "prediction_b": 28
+    },
+    "test_id/deficit": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 64,
+      "prediction_a": 26,
+      "prediction_b": 38
+    },
+    "test_id/payload": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 64,
+      "prediction_a": 40,
+      "prediction_b": 24
+    },
+    "test_id/typed": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 64,
+      "prediction_a": 34,
+      "prediction_b": 30
+    },
+    "test_ood/action": {
+      "abstain": 2,
+      "accuracy": 0.484375,
+      "n": 64,
+      "prediction_a": 4,
+      "prediction_b": 58
+    },
+    "test_ood/deficit": {
+      "abstain": 1,
+      "accuracy": 0.359375,
+      "n": 64,
+      "prediction_a": 10,
+      "prediction_b": 53
+    },
+    "test_ood/payload": {
+      "abstain": 3,
+      "accuracy": 0.3125,
+      "n": 64,
+      "prediction_a": 12,
+      "prediction_b": 49
+    },
+    "test_ood/typed": {
+      "abstain": 2,
+      "accuracy": 0.484375,
+      "n": 64,
+      "prediction_a": 12,
+      "prediction_b": 50
+    },
+    "train/action": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 18,
+      "prediction_b": 14
+    },
+    "train/deficit": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 14,
+      "prediction_b": 18
+    },
+    "train/payload": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 22,
+      "prediction_b": 10
+    },
+    "train/typed": {
+      "abstain": 0,
+      "accuracy": 0.5,
+      "n": 32,
+      "prediction_a": 14,
+      "prediction_b": 18
+    }
+  },
+  "supported_bypass_typed_action_ties": 0,
+  "unsupported_cost_tie_rows": 208
+}

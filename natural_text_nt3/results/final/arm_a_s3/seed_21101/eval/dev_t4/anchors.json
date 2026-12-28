@@ -1,0 +1,157 @@
+{
+  "chance_kinship_word": 0.09207589285714286,
+  "all": {
+    "read_relations": 1672,
+    "on_kinship_word": 0.04126794258373206,
+    "word_is_relation": 0.02033492822966507,
+    "word_same_type": 0.04007177033492823,
+    "window_has_kinship_word": 0.9982057416267942,
+    "window_same_type": 0.9982057416267942,
+    "same_sentence": 0.9264354066985646,
+    "between_names": 0.7464114832535885
+  },
+  "correctly_read": {
+    "read_relations": 1595,
+    "on_kinship_word": 0.04200626959247649,
+    "word_is_relation": 0.020689655172413793,
+    "word_same_type": 0.041379310344827586,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9686520376175548,
+    "between_names": 0.7410658307210032
+  },
+  "wrongly_read": {
+    "read_relations": 77,
+    "on_kinship_word": 0.025974025974025976,
+    "word_is_relation": 0.012987012987012988,
+    "word_same_type": 0.012987012987012988,
+    "window_has_kinship_word": 0.961038961038961,
+    "window_same_type": 0.961038961038961,
+    "same_sentence": 0.05194805194805195,
+    "between_names": 0.8571428571428571
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      384
+    ],
+    [
+      "her",
+      343
+    ],
+    [
+      "his",
+      322
+    ],
+    [
+      "s",
+      242
+    ],
+    [
+      "to",
+      37
+    ],
+    [
+      "husband",
+      34
+    ],
+    [
+      "wife",
+      33
+    ],
+    [
+      ",",
+      9
+    ],
+    [
+      "is",
+      8
+    ],
+    [
+      "time",
+      7
+    ],
+    [
+      "proud",
+      7
+    ],
+    [
+      "was",
+      6
+    ],
+    [
+      "golf",
+      5
+    ],
+    [
+      "see",
+      5
+    ],
+    [
+      "present",
+      5
+    ],
+    [
+      "went",
+      5
+    ],
+    [
+      "day",
+      5
+    ],
+    [
+      "t",
+      4
+    ],
+    [
+      "favorite",
+      4
+    ],
+    [
+      "game",
+      4
+    ],
+    [
+      "relationship",
+      4
+    ],
+    [
+      "she",
+      4
+    ],
+    [
+      "stew",
+      4
+    ],
+    [
+      "trip",
+      4
+    ],
+    [
+      "just",
+      4
+    ]
+  ],
+  "hop_4": {
+    "read_relations": 632,
+    "on_kinship_word": 0.03481012658227848,
+    "word_is_relation": 0.015822784810126583,
+    "word_same_type": 0.03481012658227848,
+    "window_has_kinship_word": 0.995253164556962,
+    "window_same_type": 0.995253164556962,
+    "same_sentence": 0.9272151898734177,
+    "between_names": 0.740506329113924
+  },
+  "hop_6": {
+    "read_relations": 1040,
+    "on_kinship_word": 0.04519230769230769,
+    "word_is_relation": 0.023076923076923078,
+    "word_same_type": 0.04326923076923077,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9259615384615385,
+    "between_names": 0.75
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.48158482142857145
+}

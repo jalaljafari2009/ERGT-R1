@@ -1,0 +1,7 @@
+model,source_group,split,intervention,rule,runs,pooled_pct,seed_sd_pp,min_seed_pct,supported,correct,abstain,wrong,unsupported,false_accept,h32_n,h32_correct
+graph_t6,evaluation,dev_long,full,graph,4,81.6406,10.5445,66.0156,1024,836,5,183,512,0,512,386
+graph_t6,evaluation,dev_short,full,graph,4,94.3359,2.1514,92.1875,512,483,0,29,256,0,0,0
+graph_t6,evaluation,test_id,full,graph,4,88.8184,5.2707,81.0547,2048,1819,12,217,1024,0,512,411
+graph_t6,evaluation,test_id_fresh,full,graph,4,89.5508,3.2073,85.3516,2048,1834,6,208,1024,0,512,411
+graph_t6,evaluation,test_ood,full,graph,4,71.4844,7.391,64.8438,2048,1464,68,516,1024,0,512,380
+graph_t6,evaluation,test_ood_fresh,full,graph,4,72.9004,5.7307,67.7734,2048,1493,52,503,1024,0,512,386

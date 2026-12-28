@@ -1,0 +1,65 @@
+series,device,nominal_tokens,actual_tokens,width,model,trained_weights,status,median_ms,peak_gib,repeats,source
+length,CPU (2 threads),128,123,,ERGT,yes,ok,175.8126,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),128,123,,ERGT + neighbour transport,yes,ok,172.6049,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),128,123,,ALiBi Transformer,no,ok,2.8074,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),128,123,,LRU,no,ok,4.2878,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),128,123,,Mamba,no,ok,14.7526,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),256,249,,ERGT,yes,ok,391.4563,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),256,249,,ERGT + neighbour transport,yes,ok,472.3781,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),256,249,,ALiBi Transformer,no,ok,3.9047,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),256,249,,LRU,no,ok,4.1119,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),256,249,,Mamba,no,ok,32.2091,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),512,510,,ERGT,yes,ok,1519.7774,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),512,510,,ERGT + neighbour transport,yes,ok,1543.907,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),512,510,,ALiBi Transformer,no,ok,12.944,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),512,510,,LRU,no,ok,6.1731,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),512,510,,Mamba,no,ok,68.4274,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),1024,1023,,ERGT,yes,ok,4649.945,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),1024,1023,,ERGT + neighbour transport,yes,ok,4574.6903,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),1024,1023,,ALiBi Transformer,no,ok,56.3149,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),1024,1023,,LRU,no,ok,10.0166,,3,revision/results/scaling/scaling_cpu.json
+length,CPU (2 threads),1024,1023,,Mamba,no,ok,178.7558,,3,revision/results/scaling/scaling_cpu.json
+width,CPU (2 threads),256,249,48,ERGT (untrained),no,ok,351.9681,,3,revision/results/scaling/scaling_cpu.json
+width,CPU (2 threads),256,249,96,ERGT (untrained),no,ok,366.7529,,3,revision/results/scaling/scaling_cpu.json
+width,CPU (2 threads),256,249,192,ERGT (untrained),no,ok,401.9599,,3,revision/results/scaling/scaling_cpu.json
+length,NVIDIA L4,128,123,,ERGT,yes,ok,224.3212,0.0293,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,128,123,,ERGT + neighbour transport,yes,ok,224.8367,0.0297,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,128,123,,ALiBi Transformer,no,ok,2.6835,0.0121,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,128,123,,LRU,no,ok,4.1369,0.0116,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,128,123,,Mamba,no,ok,6.8145,0.0171,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,256,249,,ERGT,yes,ok,226.0013,0.0858,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,256,249,,ERGT + neighbour transport,yes,ok,229.2739,0.0885,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,256,249,,ALiBi Transformer,no,ok,2.7857,0.0146,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,256,249,,LRU,no,ok,4.3344,0.0121,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,256,249,,Mamba,no,ok,6.6949,0.0237,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,512,510,,ERGT,yes,ok,241.693,0.3026,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,512,510,,ERGT + neighbour transport,yes,ok,246.1109,0.3097,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,512,510,,ALiBi Transformer,no,ok,2.9168,0.0252,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,512,510,,LRU,no,ok,4.5892,0.0132,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,512,510,,Mamba,no,ok,7.2175,0.0363,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,1024,1023,,ERGT,yes,ok,324.973,1.1675,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,1024,1023,,ERGT + neighbour transport,yes,ok,324.6501,1.1943,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,1024,1023,,ALiBi Transformer,no,ok,2.8447,0.0668,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,1024,1023,,LRU,no,ok,4.8036,0.0153,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,1024,1023,,Mamba,no,ok,7.35,0.061,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,2048,2040,,ERGT,yes,ok,748.7384,4.5944,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,2048,2040,,ERGT + neighbour transport,yes,ok,753.9976,4.7029,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,2048,2040,,ALiBi Transformer,no,ok,12.5663,0.2319,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,2048,2040,,LRU,no,ok,5.0783,0.0194,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,2048,2040,,Mamba,no,ok,19.6248,0.1111,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,4096,4092,,ERGT,yes,out of memory,,,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,4096,4092,,ERGT + neighbour transport,yes,out of memory,,,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,4096,4092,,ALiBi Transformer,no,ok,48.026,0.8902,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,4096,4092,,LRU,no,ok,5.1942,0.0282,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,4096,4092,,Mamba,no,ok,75.8241,0.211,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,8192,8187,,ERGT,yes,out of memory,,,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,8192,8187,,ERGT + neighbour transport,yes,out of memory,,,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,8192,8187,,ALiBi Transformer,no,ok,161.8397,3.5155,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,8192,8187,,LRU,no,ok,5.6608,0.0445,5,revision/results/scaling/scaling_cuda.json
+length,NVIDIA L4,8192,8187,,Mamba,no,ok,183.5717,0.4116,5,revision/results/scaling/scaling_cuda.json
+width,NVIDIA L4,256,249,48,ERGT (untrained),no,ok,229.7259,0.1078,5,revision/results/scaling/scaling_cuda.json
+width,NVIDIA L4,256,249,96,ERGT (untrained),no,ok,228.1907,0.1158,5,revision/results/scaling/scaling_cuda.json
+width,NVIDIA L4,256,249,192,ERGT (untrained),no,ok,230.7312,0.1923,5,revision/results/scaling/scaling_cuda.json
+width,NVIDIA L4,256,249,384,ERGT (untrained),no,ok,231.5006,0.3506,5,revision/results/scaling/scaling_cuda.json
+width,NVIDIA L4,256,249,768,ERGT (untrained),no,ok,239.7853,0.7219,5,revision/results/scaling/scaling_cuda.json
+width,NVIDIA L4,256,249,1536,ERGT (untrained),no,ok,249.5426,1.6501,5,revision/results/scaling/scaling_cuda.json

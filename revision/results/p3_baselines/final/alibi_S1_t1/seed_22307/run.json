@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "9a85497d1356f9aa9b130e6fa0adae9ec803a10acce7eccd84b3baf692f06306",
+  "code_commit": null,
+  "device_name": "Tesla T4",
+  "eligible": true,
+  "experiment": "baselines",
+  "finished_utc": "2026-11-29T12:11:36Z",
+  "kind": "baseline_train",
+  "layers": 2,
+  "lr": 0.0003,
+  "parameters": 143363,
+  "phase": "P3",
+  "recipe": "alibi_S1_t1",
+  "run_dir": "revision/results/p3_baselines/final/alibi_S1_t1/seed_22307",
+  "seed": 22307,
+  "status": "complete",
+  "steps": 1800,
+  "supervision": "S1",
+  "variant": "alibi",
+  "width": 64
+}

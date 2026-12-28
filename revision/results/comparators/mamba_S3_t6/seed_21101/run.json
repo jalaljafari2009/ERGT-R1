@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "2399621e8b6e3ff8053e3b6d8fc96ac13676b2e5179a9f4018b7b00f59fe506c",
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "experiment": "final",
+  "finished_utc": "2026-12-20T06:43:07Z",
+  "kind": "baseline_train",
+  "layers": 2,
+  "lr": 0.001,
+  "parameters": 220476,
+  "recipe": "mamba_S3_t6",
+  "run_dir": "revision/results/comparators/mamba_S3_t6/seed_21101",
+  "seed": 21101,
+  "status": "complete",
+  "steps": 7200,
+  "supervision": "S3",
+  "training_seconds": 698.5462113249519,
+  "variant": "mamba",
+  "width": 64
+}

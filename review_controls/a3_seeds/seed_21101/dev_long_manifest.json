@@ -1,0 +1,63 @@
+{
+  "composition": {
+    "bypass_share": 0.5,
+    "family": {
+      "two_corridors": 384
+    },
+    "groups_per_cell": {
+      "two_corridors/action/h16": 8,
+      "two_corridors/action/h32": 8,
+      "two_corridors/deficit/h16": 8,
+      "two_corridors/deficit/h32": 8,
+      "two_corridors/payload/h16": 8,
+      "two_corridors/payload/h32": 8,
+      "two_corridors/typed/h16": 8,
+      "two_corridors/typed/h32": 8
+    },
+    "hops_histogram": {
+      "16": 192,
+      "32": 192
+    },
+    "label_balance": {
+      "0": 128,
+      "1": 128,
+      "2": 128
+    },
+    "n": 384,
+    "n_groups": 64,
+    "scenario_shares": {
+      "action": 0.16666666666666666,
+      "deficit": 0.16666666666666666,
+      "payload": 0.16666666666666666,
+      "typed": 0.16666666666666666,
+      "unsupported_cost_tie": 0.08333333333333333,
+      "unsupported_deficit_overflow": 0.08333333333333333,
+      "unsupported_disconnected": 0.08333333333333333,
+      "unsupported_register_mismatch": 0.08333333333333333
+    },
+    "token_lengths": {
+      "max_tokens": 768,
+      "safe_limit": 760,
+      "with_16_paper_distractors": {
+        "max": 735,
+        "p99": 735
+      },
+      "without_paper_distractors": {
+        "max": 719,
+        "p99": 719
+      }
+    }
+  },
+  "controls_file": "dev_long_controls.json",
+  "controls_sha256": "549b42ffd3a5d08901326d80937fc87f7fabbb60cd5bfa91ce69c7b8390edb99",
+  "data_file": "dev_long.jsonl",
+  "data_sha256": "8c65124081140bc36fbe82c944a204bb34f21cb2ac226fc1ba143b0cfc27ec17",
+  "kind": "A3 prototype split; frozen benchmark v1",
+  "n_groups": 64,
+  "n_rows": 384,
+  "purpose": "monitoring",
+  "seed_manifest_sha256": "585430c7a05af362ab0f335ecd7c01dd0ebb124c26a20a336de030f6e109cb9d",
+  "split": "dev_long",
+  "split_seed": 221104,
+  "study_seed": 21101
+}

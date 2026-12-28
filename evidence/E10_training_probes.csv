@@ -1,0 +1,25 @@
+model,seed,step,cohort,n,teacher_weight,program_event_recall,boundary_final_accuracy,accuracy,abstain_rate,source
+answer_only,21101,1800,supported_bypass_0,64,0.0,0.255903,0.328125,0.0,1.0,revision/results/ergt_settings/answer_only/seed_21101/probe_history.csv
+answer_only,21101,1800,supported_bypass_1,64,0.0,0.21726,0.421875,0.0,1.0,revision/results/ergt_settings/answer_only/seed_21101/probe_history.csv
+answer_only,21101,1800,unsupported_mixed,64,0.0,0.254227,0.3125,1.0,1.0,revision/results/ergt_settings/answer_only/seed_21101/probe_history.csv
+answer_only,22307,1800,supported_bypass_0,64,0.0,0.0,0.28125,0.0,1.0,revision/results/ergt_settings/answer_only/seed_22307/probe_history.csv
+answer_only,22307,1800,supported_bypass_1,64,0.0,0.0,0.234375,0.0,1.0,revision/results/ergt_settings/answer_only/seed_22307/probe_history.csv
+answer_only,22307,1800,unsupported_mixed,64,0.0,0.0,0.210938,1.0,1.0,revision/results/ergt_settings/answer_only/seed_22307/probe_history.csv
+answer_only,23509,1800,supported_bypass_0,64,0.0,0.0,0.375,0.0,1.0,revision/results/ergt_settings/answer_only/seed_23509/probe_history.csv
+answer_only,23509,1800,supported_bypass_1,64,0.0,0.0,0.328125,0.0,1.0,revision/results/ergt_settings/answer_only/seed_23509/probe_history.csv
+answer_only,23509,1800,unsupported_mixed,64,0.0,0.0,0.34375,1.0,1.0,revision/results/ergt_settings/answer_only/seed_23509/probe_history.csv
+answer_only,24733,1800,supported_bypass_0,64,0.0,0.0,0.296875,0.0,1.0,revision/results/ergt_settings/answer_only/seed_24733/probe_history.csv
+answer_only,24733,1800,supported_bypass_1,64,0.0,0.0,0.21875,0.0,1.0,revision/results/ergt_settings/answer_only/seed_24733/probe_history.csv
+answer_only,24733,1800,unsupported_mixed,64,0.0,0.0,0.25,1.0,1.0,revision/results/ergt_settings/answer_only/seed_24733/probe_history.csv
+ERGT (reference),21101,1800,supported_bypass_0,64,0.0,1.0,1.0,1.0,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_21101/probe_history.csv
+ERGT (reference),21101,1800,supported_bypass_1,64,0.0,1.0,1.0,0.484375,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_21101/probe_history.csv
+ERGT (reference),21101,1800,unsupported_mixed,64,0.0,1.0,1.0,1.0,1.0,revision/results/p2_kernel_swap/kernel_identity/seed_21101/probe_history.csv
+ERGT (reference),22307,1800,supported_bypass_0,64,0.0,1.0,1.0,1.0,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_22307/probe_history.csv
+ERGT (reference),22307,1800,supported_bypass_1,64,0.0,1.0,1.0,0.453125,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_22307/probe_history.csv
+ERGT (reference),22307,1800,unsupported_mixed,64,0.0,1.0,1.0,1.0,1.0,revision/results/p2_kernel_swap/kernel_identity/seed_22307/probe_history.csv
+ERGT (reference),23509,1800,supported_bypass_0,64,0.0,1.0,1.0,1.0,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_23509/probe_history.csv
+ERGT (reference),23509,1800,supported_bypass_1,64,0.0,1.0,1.0,0.4375,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_23509/probe_history.csv
+ERGT (reference),23509,1800,unsupported_mixed,64,0.0,1.0,1.0,1.0,1.0,revision/results/p2_kernel_swap/kernel_identity/seed_23509/probe_history.csv
+ERGT (reference),24733,1800,supported_bypass_0,64,0.0,1.0,1.0,1.0,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_24733/probe_history.csv
+ERGT (reference),24733,1800,supported_bypass_1,64,0.0,1.0,1.0,0.46875,0.0,revision/results/p2_kernel_swap/kernel_identity/seed_24733/probe_history.csv
+ERGT (reference),24733,1800,unsupported_mixed,64,0.0,1.0,1.0,1.0,1.0,revision/results/p2_kernel_swap/kernel_identity/seed_24733/probe_history.csv

@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "c16077fa4ee45269027c0fdabb39a05e9a28857bbdfa108c9ca25d75a34bd6a8",
+  "code_commit": null,
+  "device_name": "NVIDIA L4",
+  "eligible": true,
+  "experiment": "baselines",
+  "finished_utc": "2026-12-22T07:43:48Z",
+  "kind": "baseline_train",
+  "layers": 2,
+  "lr": 0.001,
+  "parameters": 147900,
+  "phase": "P3",
+  "recipe": "lru_S3_t2x8",
+  "run_dir": "revision/results/p3d_baseline_capacity/extended/lru_S3_t2x8/seed_23509",
+  "seed": 23509,
+  "status": "complete",
+  "steps": 57600,
+  "supervision": "S3",
+  "variant": "lru",
+  "width": 64
+}

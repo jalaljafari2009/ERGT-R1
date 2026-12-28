@@ -1,0 +1,187 @@
+{
+  "chance_kinship_word": 0.09469853991064438,
+  "all": {
+    "read_relations": 4044,
+    "on_kinship_word": 0.9594460929772503,
+    "word_is_relation": 0.5432739861523245,
+    "word_same_type": 0.9594460929772503,
+    "window_has_kinship_word": 0.9943125618199802,
+    "window_same_type": 0.9938180019782393,
+    "same_sentence": 0.9396636993076162,
+    "between_names": 0.9230959446092978
+  },
+  "correctly_read": {
+    "read_relations": 3973,
+    "on_kinship_word": 0.9655172413793104,
+    "word_is_relation": 0.5471935565064183,
+    "word_same_type": 0.9655172413793104,
+    "window_has_kinship_word": 0.9994966020639315,
+    "window_same_type": 0.9994966020639315,
+    "same_sentence": 0.9544424867858041,
+    "between_names": 0.9257488044299018
+  },
+  "wrongly_read": {
+    "read_relations": 71,
+    "on_kinship_word": 0.6197183098591549,
+    "word_is_relation": 0.323943661971831,
+    "word_same_type": 0.6197183098591549,
+    "window_has_kinship_word": 0.704225352112676,
+    "window_same_type": 0.676056338028169,
+    "same_sentence": 0.11267605633802817,
+    "between_names": 0.7746478873239436
+  },
+  "top_anchor_tokens": [
+    [
+      "daughter",
+      557
+    ],
+    [
+      "mother",
+      547
+    ],
+    [
+      "son",
+      546
+    ],
+    [
+      "father",
+      482
+    ],
+    [
+      "sister",
+      374
+    ],
+    [
+      "brother",
+      371
+    ],
+    [
+      "husband",
+      176
+    ],
+    [
+      "wife",
+      171
+    ],
+    [
+      "grandmother",
+      124
+    ],
+    [
+      "grandson",
+      124
+    ],
+    [
+      "granddaughter",
+      118
+    ],
+    [
+      "grandfather",
+      112
+    ],
+    [
+      "aunt",
+      53
+    ],
+    [
+      "niece",
+      50
+    ],
+    [
+      "uncle",
+      47
+    ],
+    [
+      "<name>",
+      44
+    ],
+    [
+      ".",
+      32
+    ],
+    [
+      "nephew",
+      28
+    ],
+    [
+      "to",
+      25
+    ],
+    [
+      "was",
+      11
+    ],
+    [
+      "says",
+      10
+    ],
+    [
+      "misses",
+      6
+    ],
+    [
+      "for",
+      5
+    ],
+    [
+      "fishing",
+      4
+    ],
+    [
+      "could",
+      4
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 400,
+    "on_kinship_word": 0.98,
+    "word_is_relation": 0.5625,
+    "word_same_type": 0.98,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.985,
+    "between_names": 0.9675
+  },
+  "hop_3": {
+    "read_relations": 606,
+    "on_kinship_word": 0.9686468646864687,
+    "word_is_relation": 0.5495049504950495,
+    "word_same_type": 0.9686468646864687,
+    "window_has_kinship_word": 0.9966996699669967,
+    "window_same_type": 0.9966996699669967,
+    "same_sentence": 0.9356435643564357,
+    "between_names": 0.9306930693069307
+  },
+  "hop_4": {
+    "read_relations": 807,
+    "on_kinship_word": 0.9516728624535316,
+    "word_is_relation": 0.5390334572490706,
+    "word_same_type": 0.9516728624535316,
+    "window_has_kinship_word": 0.9913258983890955,
+    "window_same_type": 0.9913258983890955,
+    "same_sentence": 0.9417596034696406,
+    "between_names": 0.9132589838909542
+  },
+  "hop_5": {
+    "read_relations": 1011,
+    "on_kinship_word": 0.9525222551928784,
+    "word_is_relation": 0.5380811078140455,
+    "word_same_type": 0.9525222551928784,
+    "window_has_kinship_word": 0.9960435212660732,
+    "window_same_type": 0.9940652818991098,
+    "same_sentence": 0.9347181008902077,
+    "between_names": 0.913946587537092
+  },
+  "hop_6": {
+    "read_relations": 1220,
+    "on_kinship_word": 0.9590163934426229,
+    "word_is_relation": 0.5409836065573771,
+    "word_same_type": 0.9590163934426229,
+    "window_has_kinship_word": 0.9918032786885246,
+    "window_same_type": 0.9918032786885246,
+    "same_sentence": 0.9295081967213115,
+    "between_names": 0.9188524590163935
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4950025332780618
+}

@@ -1,0 +1,187 @@
+{
+  "chance_kinship_word": 0.09469853991064438,
+  "all": {
+    "read_relations": 4049,
+    "on_kinship_word": 0.7463571252161028,
+    "word_is_relation": 0.5280316127438873,
+    "word_same_type": 0.7463571252161028,
+    "window_has_kinship_word": 0.9987651271918992,
+    "window_same_type": 0.9987651271918992,
+    "same_sentence": 0.9449246727587058,
+    "between_names": 0.9560385280316127
+  },
+  "correctly_read": {
+    "read_relations": 3957,
+    "on_kinship_word": 0.7445034116755117,
+    "word_is_relation": 0.5284306292645944,
+    "word_same_type": 0.7445034116755117,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9583017437452616,
+    "between_names": 0.9583017437452616
+  },
+  "wrongly_read": {
+    "read_relations": 92,
+    "on_kinship_word": 0.8260869565217391,
+    "word_is_relation": 0.5108695652173914,
+    "word_same_type": 0.8260869565217391,
+    "window_has_kinship_word": 0.9456521739130435,
+    "window_same_type": 0.9456521739130435,
+    "same_sentence": 0.3695652173913043,
+    "between_names": 0.8586956521739131
+  },
+  "top_anchor_tokens": [
+    [
+      "his",
+      402
+    ],
+    [
+      "sister",
+      395
+    ],
+    [
+      "brother",
+      379
+    ],
+    [
+      "her",
+      344
+    ],
+    [
+      "daughter",
+      340
+    ],
+    [
+      "father",
+      300
+    ],
+    [
+      "son",
+      288
+    ],
+    [
+      "s",
+      253
+    ],
+    [
+      "mother",
+      200
+    ],
+    [
+      "husband",
+      176
+    ],
+    [
+      "wife",
+      173
+    ],
+    [
+      "grandson",
+      127
+    ],
+    [
+      "grandmother",
+      126
+    ],
+    [
+      "granddaughter",
+      118
+    ],
+    [
+      "grandfather",
+      107
+    ],
+    [
+      "niece",
+      101
+    ],
+    [
+      "aunt",
+      72
+    ],
+    [
+      "uncle",
+      64
+    ],
+    [
+      "nephew",
+      56
+    ],
+    [
+      "other",
+      5
+    ],
+    [
+      "young",
+      4
+    ],
+    [
+      "adoring",
+      4
+    ],
+    [
+      "loving",
+      3
+    ],
+    [
+      "own",
+      3
+    ],
+    [
+      "child",
+      2
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 405,
+    "on_kinship_word": 0.7555555555555555,
+    "word_is_relation": 0.5407407407407407,
+    "word_same_type": 0.7555555555555555,
+    "window_has_kinship_word": 0.9950617283950617,
+    "window_same_type": 0.9950617283950617,
+    "same_sentence": 0.9728395061728395,
+    "between_names": 0.9753086419753086
+  },
+  "hop_3": {
+    "read_relations": 607,
+    "on_kinship_word": 0.7331136738056013,
+    "word_is_relation": 0.5370675453047776,
+    "word_same_type": 0.7331136738056013,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9373970345963756,
+    "between_names": 0.957166392092257
+  },
+  "hop_4": {
+    "read_relations": 805,
+    "on_kinship_word": 0.7291925465838509,
+    "word_is_relation": 0.515527950310559,
+    "word_same_type": 0.7291925465838509,
+    "window_has_kinship_word": 0.9975155279503105,
+    "window_same_type": 0.9975155279503105,
+    "same_sentence": 0.9540372670807453,
+    "between_names": 0.9577639751552796
+  },
+  "hop_5": {
+    "read_relations": 1013,
+    "on_kinship_word": 0.7561697926949654,
+    "word_is_relation": 0.5301085883514314,
+    "word_same_type": 0.7561697926949654,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9417571569595261,
+    "between_names": 0.9526159921026653
+  },
+  "hop_6": {
+    "read_relations": 1219,
+    "on_kinship_word": 0.7530762920426579,
+    "word_is_relation": 0.5258408531583265,
+    "word_same_type": 0.7530762920426579,
+    "window_has_kinship_word": 0.9991796554552912,
+    "window_same_type": 0.9991796554552912,
+    "same_sentence": 0.9360131255127153,
+    "between_names": 0.9507793273174734
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4950025332780618
+}

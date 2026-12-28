@@ -1,0 +1,187 @@
+{
+  "chance_kinship_word": 0.09469853991064438,
+  "all": {
+    "read_relations": 4005,
+    "on_kinship_word": 0.11585518102372035,
+    "word_is_relation": 0.006242197253433208,
+    "word_same_type": 0.11560549313358302,
+    "window_has_kinship_word": 0.9990012484394507,
+    "window_same_type": 0.998501872659176,
+    "same_sentence": 0.9415730337078652,
+    "between_names": 0.42621722846441945
+  },
+  "correctly_read": {
+    "read_relations": 3990,
+    "on_kinship_word": 0.11578947368421053,
+    "word_is_relation": 0.006265664160401002,
+    "word_same_type": 0.11578947368421053,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9443609022556391,
+    "between_names": 0.42531328320802003
+  },
+  "wrongly_read": {
+    "read_relations": 15,
+    "on_kinship_word": 0.13333333333333333,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.06666666666666667,
+    "window_has_kinship_word": 0.7333333333333333,
+    "window_same_type": 0.6,
+    "same_sentence": 0.2,
+    "between_names": 0.6666666666666666
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      2208
+    ],
+    [
+      ",",
+      671
+    ],
+    [
+      "to",
+      106
+    ],
+    [
+      "daughter",
+      77
+    ],
+    [
+      "wife",
+      61
+    ],
+    [
+      "husband",
+      59
+    ],
+    [
+      "father",
+      46
+    ],
+    [
+      "sister",
+      43
+    ],
+    [
+      "mother",
+      35
+    ],
+    [
+      "granddaughter",
+      35
+    ],
+    [
+      "brother",
+      27
+    ],
+    [
+      "son",
+      23
+    ],
+    [
+      "grandson",
+      20
+    ],
+    [
+      "niece",
+      20
+    ],
+    [
+      "is",
+      19
+    ],
+    [
+      "nephew",
+      13
+    ],
+    [
+      "time",
+      11
+    ],
+    [
+      "relationship",
+      11
+    ],
+    [
+      "day",
+      10
+    ],
+    [
+      "gift",
+      10
+    ],
+    [
+      "dinner",
+      9
+    ],
+    [
+      "phone",
+      8
+    ],
+    [
+      "present",
+      8
+    ],
+    [
+      "shopping",
+      8
+    ],
+    [
+      "pick",
+      8
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 401,
+    "on_kinship_word": 0.12219451371571072,
+    "word_is_relation": 0.017456359102244388,
+    "word_same_type": 0.11970074812967581,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 0.9975062344139651,
+    "same_sentence": 0.970074812967581,
+    "between_names": 0.4463840399002494
+  },
+  "hop_3": {
+    "read_relations": 600,
+    "on_kinship_word": 0.10833333333333334,
+    "word_is_relation": 0.006666666666666667,
+    "word_same_type": 0.10833333333333334,
+    "window_has_kinship_word": 0.9983333333333333,
+    "window_same_type": 0.9983333333333333,
+    "same_sentence": 0.9433333333333334,
+    "between_names": 0.43333333333333335
+  },
+  "hop_4": {
+    "read_relations": 799,
+    "on_kinship_word": 0.12390488110137672,
+    "word_is_relation": 0.007509386733416771,
+    "word_same_type": 0.12390488110137672,
+    "window_has_kinship_word": 0.9987484355444305,
+    "window_same_type": 0.9987484355444305,
+    "same_sentence": 0.9399249061326659,
+    "between_names": 0.44680851063829785
+  },
+  "hop_5": {
+    "read_relations": 1002,
+    "on_kinship_word": 0.10479041916167664,
+    "word_is_relation": 0.003992015968063872,
+    "word_same_type": 0.10479041916167664,
+    "window_has_kinship_word": 0.998003992015968,
+    "window_same_type": 0.998003992015968,
+    "same_sentence": 0.9401197604790419,
+    "between_names": 0.42714570858283435
+  },
+  "hop_6": {
+    "read_relations": 1203,
+    "on_kinship_word": 0.12136325852036575,
+    "word_is_relation": 0.0033250207813798837,
+    "word_same_type": 0.12136325852036575,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 0.999168744804655,
+    "same_sentence": 0.9334995843724023,
+    "between_names": 0.4014962593516209
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4950025332780618
+}

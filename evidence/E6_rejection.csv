@@ -1,0 +1,9 @@
+model,panel,runs,pooled_pct,seed_sd_pp,min_seed_pct,unanswerable,correct_abstentions,false_accepts
+arm_b,dev_t4,4,94.0,1.0801,92.5,800,752,48
+arm_b,t4,4,96.9167,0.7758,96.1667,2400,2326,74
+ergt,dev_t4,4,99.75,0.2887,99.5,800,798,2
+ergt,t4,4,99.3333,0.2357,99.0,2400,2384,16
+ergt_identity,dev_t4,4,98.625,0.6292,98.0,800,789,11
+ergt_identity,t4,4,98.8333,0.4082,98.3333,2400,2372,28
+ergt_identity_noedge,dev_t4,4,94.0,2.1213,91.5,800,752,48
+ergt_identity_noedge,t4,4,95.5833,1.5184,93.6667,2400,2294,106

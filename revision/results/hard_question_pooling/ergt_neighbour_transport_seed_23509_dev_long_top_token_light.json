@@ -1,0 +1,371 @@
+{
+  "config": "ergt_neighbour_transport",
+  "variant": "ergt",
+  "seed": 23509,
+  "run_dir": "revision/results/p1_action_recipe/r1_cosine_tail/seed_23509",
+  "checkpoint_sha256": "d6aae7880d103fb014636922cd95b260e5426d97e530318aac15355505015b30",
+  "split": "dev_long",
+  "n_rows": 384,
+  "compared_fields": [
+    "pred_single_path",
+    "pred_original",
+    "n_endpoint_errors",
+    "n_missing_edges",
+    "n_extra_edges"
+  ],
+  "single_path_correct_soft": 378,
+  "metrics_soft": {
+    "supported": {
+      "all": {
+        "n": 256,
+        "correct": 256,
+        "accuracy": 1.0,
+        "abstain": 0,
+        "abstain_rate": 0.0,
+        "wrong": 0,
+        "wrong_rate": 0.0,
+        "n_groups": 64,
+        "group_accuracy": 1.0
+      },
+      "by_hops": {
+        "16": {
+          "n": 128,
+          "correct": 128,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 32,
+          "group_accuracy": 1.0
+        },
+        "32": {
+          "n": 128,
+          "correct": 128,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 32,
+          "group_accuracy": 1.0
+        }
+      },
+      "by_bypass": {
+        "0": {
+          "n": 128,
+          "correct": 128,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 64,
+          "group_accuracy": 1.0
+        },
+        "1": {
+          "n": 128,
+          "correct": 128,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 64,
+          "group_accuracy": 1.0
+        }
+      },
+      "by_scenario": {
+        "action": {
+          "n": 64,
+          "correct": 64,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 1.0
+        },
+        "deficit": {
+          "n": 64,
+          "correct": 64,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 1.0
+        },
+        "payload": {
+          "n": 64,
+          "correct": 64,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 1.0
+        },
+        "typed": {
+          "n": 64,
+          "correct": 64,
+          "accuracy": 1.0,
+          "abstain": 0,
+          "abstain_rate": 0.0,
+          "wrong": 0,
+          "wrong_rate": 0.0,
+          "n_groups": 16,
+          "group_accuracy": 1.0
+        }
+      }
+    },
+    "unsupported": {
+      "all": {
+        "n": 128,
+        "false_accept": 6,
+        "false_accept_rate": 0.046875
+      },
+      "by_hops": {
+        "16": {
+          "n": 64,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "32": {
+          "n": 64,
+          "false_accept": 6,
+          "false_accept_rate": 0.09375
+        }
+      },
+      "by_mechanism": {
+        "unsupported_cost_tie": {
+          "n": 32,
+          "false_accept": 5,
+          "false_accept_rate": 0.15625
+        },
+        "unsupported_deficit_overflow": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_disconnected": {
+          "n": 32,
+          "false_accept": 0,
+          "false_accept_rate": 0.0
+        },
+        "unsupported_register_mismatch": {
+          "n": 32,
+          "false_accept": 1,
+          "false_accept_rate": 0.03125
+        }
+      }
+    }
+  },
+  "rules": {
+    "top_token": {
+      "rows_with_any_difference": 43,
+      "differing_example_ids": [
+        "seed_23509:dev_long:two_corridors:16:typed:2:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:16:typed:2:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:16:action:1:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:16:action:5:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:16:payload:5:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:16:deficit:3:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:16:deficit:3:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:16:deficit:5:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:16:deficit:5:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:typed:1:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:typed:1:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:typed:1:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:typed:1:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:typed:3:unsupported:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:typed:3:unsupported:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:typed:5:unsupported:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:typed:7:unsupported:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:typed:7:unsupported:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:payload:6:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:payload:6:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:payload:6:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:payload:6:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:payload:7:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:payload:7:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:payload:7:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:payload:7:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:payload:7:unsupported:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:0:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:0:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:0:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:0:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:1:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:1:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:1:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:1:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:2:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:2:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:2:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:2:degraded_1:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:7:degraded_0:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:7:degraded_0:bypass_1",
+        "seed_23509:dev_long:two_corridors:32:deficit:7:degraded_1:bypass_0",
+        "seed_23509:dev_long:two_corridors:32:deficit:7:degraded_1:bypass_1"
+      ],
+      "single_path_correct_hard": 347,
+      "metrics_hard": {
+        "supported": {
+          "all": {
+            "n": 256,
+            "correct": 221,
+            "accuracy": 0.86328125,
+            "abstain": 30,
+            "abstain_rate": 0.1171875,
+            "wrong": 5,
+            "wrong_rate": 0.01953125,
+            "n_groups": 64,
+            "group_accuracy": 0.86328125
+          },
+          "by_hops": {
+            "16": {
+              "n": 128,
+              "correct": 121,
+              "accuracy": 0.9453125,
+              "abstain": 2,
+              "abstain_rate": 0.015625,
+              "wrong": 5,
+              "wrong_rate": 0.0390625,
+              "n_groups": 32,
+              "group_accuracy": 0.9453125
+            },
+            "32": {
+              "n": 128,
+              "correct": 100,
+              "accuracy": 0.78125,
+              "abstain": 28,
+              "abstain_rate": 0.21875,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 32,
+              "group_accuracy": 0.78125
+            }
+          },
+          "by_bypass": {
+            "0": {
+              "n": 128,
+              "correct": 111,
+              "accuracy": 0.8671875,
+              "abstain": 16,
+              "abstain_rate": 0.125,
+              "wrong": 1,
+              "wrong_rate": 0.0078125,
+              "n_groups": 64,
+              "group_accuracy": 0.8671875
+            },
+            "1": {
+              "n": 128,
+              "correct": 110,
+              "accuracy": 0.859375,
+              "abstain": 14,
+              "abstain_rate": 0.109375,
+              "wrong": 4,
+              "wrong_rate": 0.03125,
+              "n_groups": 64,
+              "group_accuracy": 0.859375
+            }
+          },
+          "by_scenario": {
+            "action": {
+              "n": 64,
+              "correct": 62,
+              "accuracy": 0.96875,
+              "abstain": 0,
+              "abstain_rate": 0.0,
+              "wrong": 2,
+              "wrong_rate": 0.03125,
+              "n_groups": 16,
+              "group_accuracy": 0.96875
+            },
+            "deficit": {
+              "n": 64,
+              "correct": 46,
+              "accuracy": 0.71875,
+              "abstain": 16,
+              "abstain_rate": 0.25,
+              "wrong": 2,
+              "wrong_rate": 0.03125,
+              "n_groups": 16,
+              "group_accuracy": 0.71875
+            },
+            "payload": {
+              "n": 64,
+              "correct": 55,
+              "accuracy": 0.859375,
+              "abstain": 8,
+              "abstain_rate": 0.125,
+              "wrong": 1,
+              "wrong_rate": 0.015625,
+              "n_groups": 16,
+              "group_accuracy": 0.859375
+            },
+            "typed": {
+              "n": 64,
+              "correct": 58,
+              "accuracy": 0.90625,
+              "abstain": 6,
+              "abstain_rate": 0.09375,
+              "wrong": 0,
+              "wrong_rate": 0.0,
+              "n_groups": 16,
+              "group_accuracy": 0.90625
+            }
+          }
+        },
+        "unsupported": {
+          "all": {
+            "n": 128,
+            "false_accept": 2,
+            "false_accept_rate": 0.015625
+          },
+          "by_hops": {
+            "16": {
+              "n": 64,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "32": {
+              "n": 64,
+              "false_accept": 2,
+              "false_accept_rate": 0.03125
+            }
+          },
+          "by_mechanism": {
+            "unsupported_cost_tie": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "unsupported_deficit_overflow": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "unsupported_disconnected": {
+              "n": 32,
+              "false_accept": 0,
+              "false_accept_rate": 0.0
+            },
+            "unsupported_register_mismatch": {
+              "n": 32,
+              "false_accept": 2,
+              "false_accept_rate": 0.0625
+            }
+          }
+        }
+      }
+    }
+  },
+  "created_utc": "2026-12-19T09:50:02Z",
+  "code_commit": null,
+  "smoke": false
+}

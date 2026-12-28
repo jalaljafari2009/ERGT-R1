@@ -1,0 +1,237 @@
+{
+  "chance_kinship_word": 0.09090626108935608,
+  "all": {
+    "read_relations": 28668,
+    "on_kinship_word": 0.0016743407283382169,
+    "word_is_relation": 0.00013952839402818474,
+    "word_same_type": 0.0002790567880563695,
+    "window_has_kinship_word": 0.9979768382865913,
+    "window_same_type": 0.9963373796567602,
+    "same_sentence": 0.9339681875261616,
+    "between_names": 0.40163248221012976
+  },
+  "correctly_read": {
+    "read_relations": 28389,
+    "on_kinship_word": 3.522491105709958e-05,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9988023530240586,
+    "window_same_type": 0.9986966782908873,
+    "same_sentence": 0.9402585508471591,
+    "between_names": 0.40001408996442284
+  },
+  "wrongly_read": {
+    "read_relations": 279,
+    "on_kinship_word": 0.16845878136200718,
+    "word_is_relation": 0.014336917562724014,
+    "word_same_type": 0.02867383512544803,
+    "window_has_kinship_word": 0.9139784946236559,
+    "window_same_type": 0.7562724014336918,
+    "same_sentence": 0.2939068100358423,
+    "between_names": 0.5663082437275986
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      16482
+    ],
+    [
+      ",",
+      5714
+    ],
+    [
+      "to",
+      942
+    ],
+    [
+      "game",
+      295
+    ],
+    [
+      "went",
+      256
+    ],
+    [
+      "zoo",
+      246
+    ],
+    [
+      "was",
+      203
+    ],
+    [
+      "dinner",
+      189
+    ],
+    [
+      "go",
+      160
+    ],
+    [
+      "she",
+      153
+    ],
+    [
+      "cake",
+      128
+    ],
+    [
+      "and",
+      128
+    ],
+    [
+      "time",
+      127
+    ],
+    [
+      "trait",
+      90
+    ],
+    [
+      "beach",
+      90
+    ],
+    [
+      "never",
+      89
+    ],
+    [
+      "mall",
+      86
+    ],
+    [
+      "house",
+      77
+    ],
+    [
+      "cookies",
+      76
+    ],
+    [
+      "know",
+      74
+    ],
+    [
+      "'",
+      73
+    ],
+    [
+      "paintings",
+      73
+    ],
+    [
+      "proud",
+      72
+    ],
+    [
+      "t",
+      70
+    ],
+    [
+      "picked",
+      68
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 947,
+    "on_kinship_word": 0.008447729672650475,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 0.9915522703273495,
+    "same_sentence": 0.9619852164730729,
+    "between_names": 0.3790918690601901
+  },
+  "hop_3": {
+    "read_relations": 1430,
+    "on_kinship_word": 0.0013986013986013986,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9965034965034965,
+    "window_same_type": 0.9951048951048951,
+    "same_sentence": 0.9552447552447553,
+    "between_names": 0.386013986013986
+  },
+  "hop_4": {
+    "read_relations": 1910,
+    "on_kinship_word": 0.0015706806282722514,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9968586387434555,
+    "window_same_type": 0.9952879581151832,
+    "same_sentence": 0.9434554973821989,
+    "between_names": 0.4109947643979058
+  },
+  "hop_5": {
+    "read_relations": 2383,
+    "on_kinship_word": 0.000839278220730172,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9970625262274444,
+    "window_same_type": 0.9953839697859841,
+    "same_sentence": 0.9353755770037767,
+    "between_names": 0.380612673101133
+  },
+  "hop_6": {
+    "read_relations": 2866,
+    "on_kinship_word": 0.0006978367062107466,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9982554082344731,
+    "window_same_type": 0.9972086531751571,
+    "same_sentence": 0.9323098394975575,
+    "between_names": 0.4026517794836008
+  },
+  "hop_7": {
+    "read_relations": 3354,
+    "on_kinship_word": 0.0017889087656529517,
+    "word_is_relation": 0.0002981514609421586,
+    "word_same_type": 0.0005963029218843172,
+    "window_has_kinship_word": 0.9976147883124628,
+    "window_same_type": 0.9961240310077519,
+    "same_sentence": 0.9299344066785927,
+    "between_names": 0.4129397734048897
+  },
+  "hop_8": {
+    "read_relations": 3834,
+    "on_kinship_word": 0.001564945226917058,
+    "word_is_relation": 0.0002608242044861763,
+    "word_same_type": 0.0005216484089723526,
+    "window_has_kinship_word": 0.9979134063641106,
+    "window_same_type": 0.9968701095461658,
+    "same_sentence": 0.923056859676578,
+    "between_names": 0.39697443922796033
+  },
+  "hop_9": {
+    "read_relations": 4310,
+    "on_kinship_word": 0.0018561484918793504,
+    "word_is_relation": 0.0002320185614849188,
+    "word_same_type": 0.0004640371229698376,
+    "window_has_kinship_word": 0.9986078886310905,
+    "window_same_type": 0.997215777262181,
+    "same_sentence": 0.9364269141531323,
+    "between_names": 0.3974477958236659
+  },
+  "hop_10": {
+    "read_relations": 4770,
+    "on_kinship_word": 0.0012578616352201257,
+    "word_is_relation": 0.00020964360587002095,
+    "word_same_type": 0.0004192872117400419,
+    "window_has_kinship_word": 0.9981132075471698,
+    "window_same_type": 0.9966457023060796,
+    "same_sentence": 0.929140461215933,
+    "between_names": 0.410062893081761
+  },
+  "hop_12": {
+    "read_relations": 2864,
+    "on_kinship_word": 0.0017458100558659217,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.0,
+    "window_has_kinship_word": 0.9986033519553073,
+    "window_same_type": 0.9968575418994413,
+    "same_sentence": 0.931913407821229,
+    "between_names": 0.4123603351955307
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4794648471303081
+}

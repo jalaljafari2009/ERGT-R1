@@ -1,0 +1,35 @@
+{
+  "config": "ergt",
+  "variant": "kernel_identity",
+  "seed": 21101,
+  "run_dir": "revision/results/p2_kernel_swap/kernel_identity/seed_21101",
+  "checkpoint_sha256": "d7755f5cd840e5f14e461a5fe935662afe56ca37b239d2eaa8c87d6ac733f20b",
+  "split": "dev_short",
+  "n_rows": 192,
+  "neutralized_layers": [
+    "source_stencil_probe",
+    "target_stencil_probe",
+    "endpoint_signature",
+    "anchor_signature",
+    "question_anchor_probe"
+  ],
+  "compared_fields": [
+    "pred_single_path",
+    "pred_original",
+    "n_endpoint_errors",
+    "n_missing_edges",
+    "n_extra_edges"
+  ],
+  "rows_with_any_difference": 0,
+  "differing_example_ids": [],
+  "single_path_correct_full": 191,
+  "single_path_correct_neutralized": 191,
+  "logit_outputs_with_changed_argmax": {
+    "question_anchor_logits": 192,
+    "native_answer_logits": 4,
+    "relation_logits": 9
+  },
+  "created_utc": "2026-12-03T20:11:04Z",
+  "code_commit": null,
+  "smoke": false
+}

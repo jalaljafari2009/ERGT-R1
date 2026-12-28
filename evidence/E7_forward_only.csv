@@ -1,0 +1,73 @@
+device,seed,length,configuration,repeats,threads,median_ms,source
+CPU,21101,128,transport,5,2,150.3923,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,128,no_transport,5,2,155.2581,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,128,no_transport_fast,5,2,155.2796,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,256,transport,5,2,407.0127,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,256,no_transport,5,2,383.8812,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,256,no_transport_fast,5,2,380.0705,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,512,transport,5,2,1554.1831,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,512,no_transport,5,2,1514.1743,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,512,no_transport_fast,5,2,1490.219,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,760,transport,5,2,2783.0024,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,760,no_transport,5,2,2838.2329,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+CPU,21101,760,no_transport_fast,5,2,2814.0776,revision/results/p5_supplementary/timing/timing_cpu_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,128,transport,10,4,228.648,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,128,no_transport,10,4,229.066,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,128,no_transport_fast,10,4,228.1608,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,256,transport,10,4,239.4573,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,256,no_transport,10,4,230.2702,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,256,no_transport_fast,10,4,229.7689,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,512,transport,10,4,253.4036,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,512,no_transport,10,4,243.5298,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,512,no_transport_fast,10,4,244.442,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,760,transport,10,4,272.6273,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,760,no_transport,10,4,263.6244,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+NVIDIA A100-SXM4-40GB,21101,760,no_transport_fast,10,4,261.5861,revision/results/p5_supplementary/timing/timing_cuda_seed_21101.json
+CPU,21101,128,r1_cosine_tail,5,2,237.6114,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,128,kernel_identity,5,2,240.113,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,128,world_mix1,5,2,179.6372,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,128,world_learned1,5,2,296.5219,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,128,world_mix2,5,2,572.8229,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,128,world_local1,5,2,182.4658,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,256,r1_cosine_tail,5,2,587.4988,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,256,kernel_identity,5,2,550.6834,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,256,world_mix1,5,2,529.9706,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,256,world_learned1,5,2,306.3897,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,256,world_mix2,5,2,328.8883,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,256,world_local1,5,2,322.5424,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,512,r1_cosine_tail,5,2,2382.444,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,512,kernel_identity,5,2,2183.6173,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,512,world_mix1,5,2,1059.0869,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,512,world_learned1,5,2,1155.035,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,512,world_mix2,5,2,1215.3478,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,512,world_local1,5,2,1240.1563,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,760,r1_cosine_tail,5,2,4576.1616,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,760,kernel_identity,5,2,5569.1231,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,760,world_mix1,5,2,2230.3081,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,760,world_learned1,5,2,2486.7196,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,760,world_mix2,5,2,2588.3398,revision/results/p6_world_design/timing/timing_cpu.json
+CPU,21101,760,world_local1,5,2,2455.1812,revision/results/p6_world_design/timing/timing_cpu.json
+Tesla T4,21101,128,r1_cosine_tail,10,2,234.4353,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,128,kernel_identity,10,2,223.9216,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,128,world_mix1,10,2,232.9128,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,128,world_learned1,10,2,221.0229,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,128,world_mix2,10,2,298.6142,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,128,world_local1,10,2,235.4571,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,256,r1_cosine_tail,10,2,239.3708,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,256,kernel_identity,10,2,234.2717,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,256,world_mix1,10,2,253.1764,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,256,world_learned1,10,2,319.8674,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,256,world_mix2,10,2,228.9981,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,256,world_local1,10,2,236.3837,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,512,r1_cosine_tail,10,2,268.5701,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,512,kernel_identity,10,2,329.8786,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,512,world_mix1,10,2,235.7192,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,512,world_learned1,10,2,240.6831,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,512,world_mix2,10,2,239.2171,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,512,world_local1,10,2,309.1924,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,760,r1_cosine_tail,10,2,335.0512,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,760,kernel_identity,10,2,316.953,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,760,world_mix1,10,2,250.827,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,760,world_learned1,10,2,328.496,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,760,world_mix2,10,2,261.4996,revision/results/p6_world_design/timing/timing_cuda.json
+Tesla T4,21101,760,world_local1,10,2,260.877,revision/results/p6_world_design/timing/timing_cuda.json

@@ -1,0 +1,6 @@
+quantity,value
+ERGT 32-hop accuracy,0.955357
+Direct Transformer 32-hop accuracy,0.500000
+ERGT minus Direct Transformer at 32 hops,0.455357
+Matched-ID seed count,0.000000
+Registered matched-ID count for stronger wording,3.000000

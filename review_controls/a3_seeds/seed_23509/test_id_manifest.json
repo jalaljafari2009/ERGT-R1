@@ -1,0 +1,73 @@
+{
+  "composition": {
+    "bypass_share": 0.5,
+    "family": {
+      "two_corridors": 768
+    },
+    "groups_per_cell": {
+      "two_corridors/action/h16": 8,
+      "two_corridors/action/h32": 8,
+      "two_corridors/action/h4": 8,
+      "two_corridors/action/h8": 8,
+      "two_corridors/deficit/h16": 8,
+      "two_corridors/deficit/h32": 8,
+      "two_corridors/deficit/h4": 8,
+      "two_corridors/deficit/h8": 8,
+      "two_corridors/payload/h16": 8,
+      "two_corridors/payload/h32": 8,
+      "two_corridors/payload/h4": 8,
+      "two_corridors/payload/h8": 8,
+      "two_corridors/typed/h16": 8,
+      "two_corridors/typed/h32": 8,
+      "two_corridors/typed/h4": 8,
+      "two_corridors/typed/h8": 8
+    },
+    "hops_histogram": {
+      "16": 192,
+      "32": 192,
+      "4": 192,
+      "8": 192
+    },
+    "label_balance": {
+      "0": 256,
+      "1": 256,
+      "2": 256
+    },
+    "n": 768,
+    "n_groups": 128,
+    "scenario_shares": {
+      "action": 0.16666666666666666,
+      "deficit": 0.16666666666666666,
+      "payload": 0.16666666666666666,
+      "typed": 0.16666666666666666,
+      "unsupported_cost_tie": 0.08333333333333333,
+      "unsupported_deficit_overflow": 0.08333333333333333,
+      "unsupported_disconnected": 0.08333333333333333,
+      "unsupported_register_mismatch": 0.08333333333333333
+    },
+    "token_lengths": {
+      "max_tokens": 768,
+      "safe_limit": 760,
+      "with_16_paper_distractors": {
+        "max": 735,
+        "p99": 735
+      },
+      "without_paper_distractors": {
+        "max": 719,
+        "p99": 719
+      }
+    }
+  },
+  "controls_file": "test_id_controls.json",
+  "controls_sha256": "7ab265c729c890b9f13e908893e6f3604c0dbe399cdf24d376c932dba64418fb",
+  "data_file": "test_id.jsonl",
+  "data_sha256": "fdd52a8ab0f3076272b239eff9fc77a16c1e54a07601036ca42384be57c23282",
+  "kind": "A3 prototype split; frozen benchmark v1",
+  "n_groups": 128,
+  "n_rows": 768,
+  "purpose": "evaluation",
+  "seed_manifest_sha256": "366cb3bef20053f4c3272c9d4a1c96ebc7793c4bc4b64c49e35f13954056438c",
+  "split": "test_id",
+  "split_seed": 323512,
+  "study_seed": 23509
+}

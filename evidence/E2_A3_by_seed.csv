@@ -1,0 +1,809 @@
+model,source_group,split,intervention,rule,seed,supported,correct,abstain,wrong,unsupported,false_accept,h32_n,h32_correct,source
+answer_only,retrained setting (development only),dev_long,full,single_path,21101,256,0,256,0,128,0,128,0,revision/results/ergt_settings/answer_only/seed_21101/eval/dev_long/full/metrics.json
+answer_only,retrained setting (development only),dev_short,full,single_path,21101,128,0,128,0,64,0,0,0,revision/results/ergt_settings/answer_only/seed_21101/eval/dev_short/full/metrics.json
+answer_only,retrained setting (development only),dev_long,full,single_path,22307,256,0,256,0,128,0,128,0,revision/results/ergt_settings/answer_only/seed_22307/eval/dev_long/full/metrics.json
+answer_only,retrained setting (development only),dev_short,full,single_path,22307,128,0,128,0,64,0,0,0,revision/results/ergt_settings/answer_only/seed_22307/eval/dev_short/full/metrics.json
+answer_only,retrained setting (development only),dev_long,full,single_path,23509,256,0,256,0,128,0,128,0,revision/results/ergt_settings/answer_only/seed_23509/eval/dev_long/full/metrics.json
+answer_only,retrained setting (development only),dev_short,full,single_path,23509,128,0,128,0,64,0,0,0,revision/results/ergt_settings/answer_only/seed_23509/eval/dev_short/full/metrics.json
+answer_only,retrained setting (development only),dev_long,full,single_path,24733,256,0,256,0,128,0,128,0,revision/results/ergt_settings/answer_only/seed_24733/eval/dev_long/full/metrics.json
+answer_only,retrained setting (development only),dev_short,full,single_path,24733,128,0,128,0,64,0,0,0,revision/results/ergt_settings/answer_only/seed_24733/eval/dev_short/full/metrics.json
+gamma0,retrained setting (development only),dev_long,full,single_path,21101,256,255,1,0,128,2,128,127,revision/results/ergt_settings/gamma0/seed_21101/eval/dev_long/full/metrics.json
+gamma0,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/gamma0/seed_21101/eval/dev_short/full/metrics.json
+gamma0,retrained setting (development only),dev_long,full,single_path,22307,256,255,0,1,128,3,128,127,revision/results/ergt_settings/gamma0/seed_22307/eval/dev_long/full/metrics.json
+gamma0,retrained setting (development only),dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/ergt_settings/gamma0/seed_22307/eval/dev_short/full/metrics.json
+gamma0,retrained setting (development only),dev_long,full,single_path,23509,256,254,0,2,128,0,128,126,revision/results/ergt_settings/gamma0/seed_23509/eval/dev_long/full/metrics.json
+gamma0,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/gamma0/seed_23509/eval/dev_short/full/metrics.json
+gamma0,retrained setting (development only),dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/ergt_settings/gamma0/seed_24733/eval/dev_long/full/metrics.json
+gamma0,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/ergt_settings/gamma0/seed_24733/eval/dev_short/full/metrics.json
+nt_tau036,retrained setting (development only),dev_long,full,single_path,21101,256,242,13,1,128,3,128,117,revision/results/ergt_settings/nt_tau036/seed_21101/eval/dev_long/full/metrics.json
+nt_tau036,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/nt_tau036/seed_21101/eval/dev_short/full/metrics.json
+nt_tau036,retrained setting (development only),dev_long,full,single_path,22307,256,239,11,6,128,3,128,118,revision/results/ergt_settings/nt_tau036/seed_22307/eval/dev_long/full/metrics.json
+nt_tau036,retrained setting (development only),dev_short,full,single_path,22307,128,127,1,0,64,0,0,0,revision/results/ergt_settings/nt_tau036/seed_22307/eval/dev_short/full/metrics.json
+nt_tau036,retrained setting (development only),dev_long,full,single_path,23509,256,256,0,0,128,5,128,128,revision/results/ergt_settings/nt_tau036/seed_23509/eval/dev_long/full/metrics.json
+nt_tau036,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/nt_tau036/seed_23509/eval/dev_short/full/metrics.json
+nt_tau036,retrained setting (development only),dev_long,full,single_path,24733,256,194,55,7,128,7,128,71,revision/results/ergt_settings/nt_tau036/seed_24733/eval/dev_long/full/metrics.json
+nt_tau036,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,2,0,0,revision/results/ergt_settings/nt_tau036/seed_24733/eval/dev_short/full/metrics.json
+nt_tau144,retrained setting (development only),dev_long,full,single_path,21101,256,139,104,13,128,9,128,69,revision/results/ergt_settings/nt_tau144/seed_21101/eval/dev_long/full/metrics.json
+nt_tau144,retrained setting (development only),dev_short,full,single_path,21101,128,122,2,4,64,0,0,0,revision/results/ergt_settings/nt_tau144/seed_21101/eval/dev_short/full/metrics.json
+nt_tau144,retrained setting (development only),dev_long,full,single_path,22307,256,234,14,8,128,3,128,108,revision/results/ergt_settings/nt_tau144/seed_22307/eval/dev_long/full/metrics.json
+nt_tau144,retrained setting (development only),dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/ergt_settings/nt_tau144/seed_22307/eval/dev_short/full/metrics.json
+nt_tau144,retrained setting (development only),dev_long,full,single_path,23509,256,254,1,1,128,7,128,126,revision/results/ergt_settings/nt_tau144/seed_23509/eval/dev_long/full/metrics.json
+nt_tau144,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/nt_tau144/seed_23509/eval/dev_short/full/metrics.json
+nt_tau144,retrained setting (development only),dev_long,full,single_path,24733,256,174,62,20,128,4,128,76,revision/results/ergt_settings/nt_tau144/seed_24733/eval/dev_long/full/metrics.json
+nt_tau144,retrained setting (development only),dev_short,full,single_path,24733,128,123,3,2,64,1,0,0,revision/results/ergt_settings/nt_tau144/seed_24733/eval/dev_short/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_long,full,single_path,21101,256,241,10,5,128,6,128,113,revision/results/ergt_settings/retrain_no_backreaction/seed_21101/eval/dev_long/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_backreaction/seed_21101/eval/dev_short/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/ergt_settings/retrain_no_backreaction/seed_22307/eval/dev_long/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_backreaction/seed_22307/eval/dev_short/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/ergt_settings/retrain_no_backreaction/seed_23509/eval/dev_long/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_backreaction/seed_23509/eval/dev_short/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/ergt_settings/retrain_no_backreaction/seed_24733/eval/dev_long/full/metrics.json
+retrain_no_backreaction,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_backreaction/seed_24733/eval/dev_short/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_long,full,single_path,21101,256,157,83,16,128,6,128,29,revision/results/ergt_settings/retrain_no_closure/seed_21101/eval/dev_long/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_closure/seed_21101/eval/dev_short/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_long,full,single_path,22307,256,60,175,21,128,9,128,4,revision/results/ergt_settings/retrain_no_closure/seed_22307/eval/dev_long/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_short,full,single_path,22307,128,126,1,1,64,2,0,0,revision/results/ergt_settings/retrain_no_closure/seed_22307/eval/dev_short/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_long,full,single_path,23509,256,90,145,21,128,8,128,3,revision/results/ergt_settings/retrain_no_closure/seed_23509/eval/dev_long/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_closure/seed_23509/eval/dev_short/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_long,full,single_path,24733,256,226,15,15,128,6,128,102,revision/results/ergt_settings/retrain_no_closure/seed_24733/eval/dev_long/full/metrics.json
+retrain_no_closure,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_closure/seed_24733/eval/dev_short/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_long,full,single_path,21101,256,246,8,2,128,6,128,128,revision/results/ergt_settings/retrain_no_memory/seed_21101/eval/dev_long/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_memory/seed_21101/eval/dev_short/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/ergt_settings/retrain_no_memory/seed_22307/eval/dev_long/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_memory/seed_22307/eval/dev_short/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/ergt_settings/retrain_no_memory/seed_23509/eval/dev_long/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_memory/seed_23509/eval/dev_short/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/ergt_settings/retrain_no_memory/seed_24733/eval/dev_long/full/metrics.json
+retrain_no_memory,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/ergt_settings/retrain_no_memory/seed_24733/eval/dev_short/full/metrics.json
+topk32,retrained setting (development only),dev_long,full,single_path,21101,256,256,0,0,128,2,128,128,revision/results/ergt_settings/topk32/seed_21101/eval/dev_long/full/metrics.json
+topk32,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk32/seed_21101/eval/dev_short/full/metrics.json
+topk32,retrained setting (development only),dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/ergt_settings/topk32/seed_22307/eval/dev_long/full/metrics.json
+topk32,retrained setting (development only),dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk32/seed_22307/eval/dev_short/full/metrics.json
+topk32,retrained setting (development only),dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/ergt_settings/topk32/seed_23509/eval/dev_long/full/metrics.json
+topk32,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk32/seed_23509/eval/dev_short/full/metrics.json
+topk32,retrained setting (development only),dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/ergt_settings/topk32/seed_24733/eval/dev_long/full/metrics.json
+topk32,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk32/seed_24733/eval/dev_short/full/metrics.json
+topk8,retrained setting (development only),dev_long,full,single_path,21101,256,256,0,0,128,6,128,128,revision/results/ergt_settings/topk8/seed_21101/eval/dev_long/full/metrics.json
+topk8,retrained setting (development only),dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk8/seed_21101/eval/dev_short/full/metrics.json
+topk8,retrained setting (development only),dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/ergt_settings/topk8/seed_22307/eval/dev_long/full/metrics.json
+topk8,retrained setting (development only),dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk8/seed_22307/eval/dev_short/full/metrics.json
+topk8,retrained setting (development only),dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/ergt_settings/topk8/seed_23509/eval/dev_long/full/metrics.json
+topk8,retrained setting (development only),dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk8/seed_23509/eval/dev_short/full/metrics.json
+topk8,retrained setting (development only),dev_long,full,single_path,24733,256,240,7,9,128,7,128,128,revision/results/ergt_settings/topk8/seed_24733/eval/dev_long/full/metrics.json
+topk8,retrained setting (development only),dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/ergt_settings/topk8/seed_24733/eval/dev_short/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,full,single_path,21101,256,252,4,0,128,4,128,124,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_long/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_multiscale_backbone,single_path,21101,256,31,209,16,128,3,128,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_transport,single_path,21101,256,220,36,0,128,4,128,108,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_long/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_long,random_geometry,single_path,21101,256,87,156,13,128,22,128,60,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_long/random_geometry/metrics.json
+r1_cosine_tail,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_short/full/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_multiscale_backbone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_transport,single_path,21101,128,112,16,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_short/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_short,random_geometry,single_path,21101,128,45,75,8,64,5,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/dev_short/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id,full,single_path,21101,512,509,1,2,256,4,128,125,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_id/full/metrics.json
+r1_cosine_tail,evaluation,test_id,no_multiscale_backbone,single_path,21101,512,297,182,33,256,9,128,2,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_id/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_id,no_transport,single_path,21101,512,447,62,3,256,4,128,111,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_id/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_id,random_geometry,single_path,21101,512,163,316,33,256,42,128,42,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_id/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id_fresh,full,single_path,21101,512,505,3,4,256,8,128,124,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_id_fresh/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,full,single_path,21101,512,428,16,68,256,9,128,107,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_multiscale_backbone,single_path,21101,512,240,217,55,256,7,128,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_transport,single_path,21101,512,343,27,142,256,9,128,95,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_ood,random_geometry,single_path,21101,512,233,198,81,256,83,128,53,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_ood_fresh,full,single_path,21101,512,430,10,72,256,13,128,110,revision/results/p1_action_recipe/r1_cosine_tail/seed_21101/eval/test_ood_fresh/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,full,single_path,22307,256,240,7,9,128,5,128,118,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_long/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_multiscale_backbone,single_path,22307,256,69,161,26,128,13,128,5,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_transport,single_path,22307,256,208,39,9,128,5,128,102,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_long/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_long,random_geometry,single_path,22307,256,96,140,20,128,15,128,54,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_long/random_geometry/metrics.json
+r1_cosine_tail,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_short/full/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_multiscale_backbone,single_path,22307,128,126,0,2,64,2,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_transport,single_path,22307,128,112,16,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_short/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_short,random_geometry,single_path,22307,128,38,84,6,64,6,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/dev_short/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id,full,single_path,22307,512,490,16,6,256,3,128,113,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_id/full/metrics.json
+r1_cosine_tail,evaluation,test_id,no_multiscale_backbone,single_path,22307,512,320,163,29,256,16,128,5,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_id/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_id,no_transport,single_path,22307,512,428,77,7,256,3,128,99,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_id/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_id,random_geometry,single_path,22307,512,166,324,22,256,22,128,48,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_id/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id_fresh,full,single_path,22307,512,508,1,3,256,2,128,124,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_id_fresh/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,full,single_path,22307,512,445,14,53,256,3,128,119,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_multiscale_backbone,single_path,22307,512,258,186,68,256,13,128,4,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_transport,single_path,22307,512,340,25,147,256,3,128,99,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_ood,random_geometry,single_path,22307,512,206,193,113,256,76,128,46,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_ood_fresh,full,single_path,22307,512,443,6,63,256,4,128,121,revision/results/p1_action_recipe/r1_cosine_tail/seed_22307/eval/test_ood_fresh/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,6,128,128,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_long/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_multiscale_backbone,single_path,23509,256,120,120,16,128,8,128,12,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_transport,single_path,23509,256,224,32,0,128,6,128,112,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_long/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_long,random_geometry,single_path,23509,256,96,150,10,128,8,128,52,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_long/random_geometry/metrics.json
+r1_cosine_tail,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_short/full/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_transport,single_path,23509,128,112,16,0,64,2,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_short/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_short,random_geometry,single_path,23509,128,34,84,10,64,7,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/dev_short/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id,full,single_path,23509,512,512,0,0,256,6,128,128,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_id/full/metrics.json
+r1_cosine_tail,evaluation,test_id,no_multiscale_backbone,single_path,23509,512,365,127,20,256,4,128,7,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_id/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_id,no_transport,single_path,23509,512,448,64,0,256,6,128,112,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_id/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_id,random_geometry,single_path,23509,512,229,259,24,256,29,128,63,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_id/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id_fresh,full,single_path,23509,512,512,0,0,256,13,128,128,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_id_fresh/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,full,single_path,23509,512,450,13,49,256,16,128,109,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_multiscale_backbone,single_path,23509,512,341,123,48,256,13,128,13,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_transport,single_path,23509,512,347,18,147,256,16,128,101,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_ood,random_geometry,single_path,23509,512,160,315,37,256,63,128,38,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_ood_fresh,full,single_path,23509,512,443,15,54,256,17,128,108,revision/results/p1_action_recipe/r1_cosine_tail/seed_23509/eval/test_ood_fresh/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,full,single_path,24733,256,216,33,7,128,12,128,90,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_long/full/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_multiscale_backbone,single_path,24733,256,85,146,25,128,8,128,1,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_long,no_transport,single_path,24733,256,190,58,8,128,12,128,80,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_long/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_long,random_geometry,single_path,24733,256,76,172,8,128,8,128,36,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_long/random_geometry/metrics.json
+r1_cosine_tail,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_short/full/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,dev_short,no_transport,single_path,24733,128,112,16,0,64,0,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_short/no_transport/metrics.json
+r1_cosine_tail,evaluation,dev_short,random_geometry,single_path,24733,128,34,88,6,64,4,0,0,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/dev_short/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id,full,single_path,24733,512,456,50,6,256,11,128,76,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_id/full/metrics.json
+r1_cosine_tail,evaluation,test_id,no_multiscale_backbone,single_path,24733,512,326,162,24,256,11,128,4,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_id/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_id,no_transport,single_path,24733,512,398,108,6,256,11,128,66,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_id/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_id,random_geometry,single_path,24733,512,196,296,20,256,20,128,44,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_id/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_id_fresh,full,single_path,24733,512,463,37,12,256,13,128,84,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_id_fresh/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,full,single_path,24733,512,477,21,14,256,22,128,96,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood/full/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_multiscale_backbone,single_path,24733,512,342,150,20,256,12,128,2,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood/no_multiscale_backbone/metrics.json
+r1_cosine_tail,evaluation,test_ood,no_transport,single_path,24733,512,324,32,156,256,22,128,90,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood/no_transport/metrics.json
+r1_cosine_tail,evaluation,test_ood,random_geometry,single_path,24733,512,184,308,20,256,74,128,66,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood/random_geometry/metrics.json
+r1_cosine_tail,evaluation,test_ood_fresh,full,single_path,24733,512,456,49,7,256,20,128,75,revision/results/p1_action_recipe/r1_cosine_tail/seed_24733/eval/test_ood_fresh/full/metrics.json
+kernel_identity,evaluation,dev_long,full,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/dev_long/full/metrics.json
+kernel_identity,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/dev_short/full/metrics.json
+kernel_identity,evaluation,test_id,full,single_path,21101,512,510,0,2,256,2,128,126,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/test_id/full/metrics.json
+kernel_identity,evaluation,test_id_fresh,full,single_path,21101,512,510,1,1,256,2,128,126,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/test_id_fresh/full/metrics.json
+kernel_identity,evaluation,test_ood,full,single_path,21101,512,391,9,112,256,8,128,112,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/test_ood/full/metrics.json
+kernel_identity,evaluation,test_ood_fresh,full,single_path,21101,512,399,7,106,256,7,128,119,revision/results/p2_kernel_swap/kernel_identity/seed_21101/eval/test_ood_fresh/full/metrics.json
+kernel_identity,evaluation,dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/dev_long/full/metrics.json
+kernel_identity,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/dev_short/full/metrics.json
+kernel_identity,evaluation,test_id,full,single_path,22307,512,512,0,0,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/test_id/full/metrics.json
+kernel_identity,evaluation,test_id_fresh,full,single_path,22307,512,512,0,0,256,2,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/test_id_fresh/full/metrics.json
+kernel_identity,evaluation,test_ood,full,single_path,22307,512,511,0,1,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/test_ood/full/metrics.json
+kernel_identity,evaluation,test_ood_fresh,full,single_path,22307,512,510,0,2,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_22307/eval/test_ood_fresh/full/metrics.json
+kernel_identity,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/dev_long/full/metrics.json
+kernel_identity,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/dev_short/full/metrics.json
+kernel_identity,evaluation,test_id,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/test_id/full/metrics.json
+kernel_identity,evaluation,test_id_fresh,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/test_id_fresh/full/metrics.json
+kernel_identity,evaluation,test_ood,full,single_path,23509,512,463,7,42,256,0,128,116,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/test_ood/full/metrics.json
+kernel_identity,evaluation,test_ood_fresh,full,single_path,23509,512,462,5,45,256,0,128,117,revision/results/p2_kernel_swap/kernel_identity/seed_23509/eval/test_ood_fresh/full/metrics.json
+kernel_identity,evaluation,dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/dev_long/full/metrics.json
+kernel_identity,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/dev_short/full/metrics.json
+kernel_identity,evaluation,test_id,full,single_path,24733,512,511,0,1,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/test_id/full/metrics.json
+kernel_identity,evaluation,test_id_fresh,full,single_path,24733,512,512,0,0,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/test_id_fresh/full/metrics.json
+kernel_identity,evaluation,test_ood,full,single_path,24733,512,510,0,2,256,0,128,127,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/test_ood/full/metrics.json
+kernel_identity,evaluation,test_ood_fresh,full,single_path,24733,512,512,0,0,256,0,128,128,revision/results/p2_kernel_swap/kernel_identity/seed_24733/eval/test_ood_fresh/full/metrics.json
+kernel_qk,evaluation,dev_long,full,single_path,21101,256,254,1,1,128,4,128,126,revision/results/p2_kernel_swap/kernel_qk/seed_21101/eval/dev_long/full/metrics.json
+kernel_qk,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_qk/seed_21101/eval/dev_short/full/metrics.json
+kernel_qk,evaluation,test_id,full,single_path,21101,512,511,1,0,256,8,128,127,revision/results/p2_kernel_swap/kernel_qk/seed_21101/eval/test_id/full/metrics.json
+kernel_qk,evaluation,test_ood,full,single_path,21101,512,370,13,129,256,0,128,109,revision/results/p2_kernel_swap/kernel_qk/seed_21101/eval/test_ood/full/metrics.json
+kernel_qk,evaluation,dev_long,full,single_path,22307,256,238,8,10,128,1,128,110,revision/results/p2_kernel_swap/kernel_qk/seed_22307/eval/dev_long/full/metrics.json
+kernel_qk,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_qk/seed_22307/eval/dev_short/full/metrics.json
+kernel_qk,evaluation,test_id,full,single_path,22307,512,495,8,9,256,1,128,112,revision/results/p2_kernel_swap/kernel_qk/seed_22307/eval/test_id/full/metrics.json
+kernel_qk,evaluation,test_ood,full,single_path,22307,512,487,10,15,256,0,128,108,revision/results/p2_kernel_swap/kernel_qk/seed_22307/eval/test_ood/full/metrics.json
+kernel_qk,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p2_kernel_swap/kernel_qk/seed_23509/eval/dev_long/full/metrics.json
+kernel_qk,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_qk/seed_23509/eval/dev_short/full/metrics.json
+kernel_qk,evaluation,test_id,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p2_kernel_swap/kernel_qk/seed_23509/eval/test_id/full/metrics.json
+kernel_qk,evaluation,test_ood,full,single_path,23509,512,475,4,33,256,0,128,116,revision/results/p2_kernel_swap/kernel_qk/seed_23509/eval/test_ood/full/metrics.json
+kernel_qk,evaluation,dev_long,full,single_path,24733,256,245,9,2,128,6,128,117,revision/results/p2_kernel_swap/kernel_qk/seed_24733/eval/dev_long/full/metrics.json
+kernel_qk,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p2_kernel_swap/kernel_qk/seed_24733/eval/dev_short/full/metrics.json
+kernel_qk,evaluation,test_id,full,single_path,24733,512,510,1,1,256,11,128,126,revision/results/p2_kernel_swap/kernel_qk/seed_24733/eval/test_id/full/metrics.json
+kernel_qk,evaluation,test_ood,full,single_path,24733,512,470,17,25,256,26,128,103,revision/results/p2_kernel_swap/kernel_qk/seed_24733/eval/test_ood/full/metrics.json
+kernel_random,evaluation,dev_long,full,single_path,21101,256,102,141,13,128,20,128,40,revision/results/p2_kernel_swap/kernel_random/seed_21101/eval/dev_long/full/metrics.json
+kernel_random,evaluation,dev_short,full,single_path,21101,128,87,35,6,64,9,0,0,revision/results/p2_kernel_swap/kernel_random/seed_21101/eval/dev_short/full/metrics.json
+kernel_random,evaluation,test_id,full,single_path,21101,512,277,202,33,256,32,128,52,revision/results/p2_kernel_swap/kernel_random/seed_21101/eval/test_id/full/metrics.json
+kernel_random,evaluation,test_ood,full,single_path,21101,512,266,214,32,256,70,128,73,revision/results/p2_kernel_swap/kernel_random/seed_21101/eval/test_ood/full/metrics.json
+kernel_random,evaluation,dev_long,full,single_path,22307,256,128,111,17,128,13,128,67,revision/results/p2_kernel_swap/kernel_random/seed_22307/eval/dev_long/full/metrics.json
+kernel_random,evaluation,dev_short,full,single_path,22307,128,74,40,14,64,11,0,0,revision/results/p2_kernel_swap/kernel_random/seed_22307/eval/dev_short/full/metrics.json
+kernel_random,evaluation,test_id,full,single_path,22307,512,264,208,40,256,31,128,61,revision/results/p2_kernel_swap/kernel_random/seed_22307/eval/test_id/full/metrics.json
+kernel_random,evaluation,test_ood,full,single_path,22307,512,254,203,55,256,52,128,63,revision/results/p2_kernel_swap/kernel_random/seed_22307/eval/test_ood/full/metrics.json
+kernel_random,evaluation,dev_long,full,single_path,23509,256,110,131,15,128,17,128,56,revision/results/p2_kernel_swap/kernel_random/seed_23509/eval/dev_long/full/metrics.json
+kernel_random,evaluation,dev_short,full,single_path,23509,128,92,29,7,64,9,0,0,revision/results/p2_kernel_swap/kernel_random/seed_23509/eval/dev_short/full/metrics.json
+kernel_random,evaluation,test_id,full,single_path,23509,512,262,229,21,256,24,128,42,revision/results/p2_kernel_swap/kernel_random/seed_23509/eval/test_id/full/metrics.json
+kernel_random,evaluation,test_ood,full,single_path,23509,512,285,184,43,256,50,128,74,revision/results/p2_kernel_swap/kernel_random/seed_23509/eval/test_ood/full/metrics.json
+kernel_random,evaluation,dev_long,full,single_path,24733,256,119,114,23,128,19,128,66,revision/results/p2_kernel_swap/kernel_random/seed_24733/eval/dev_long/full/metrics.json
+kernel_random,evaluation,dev_short,full,single_path,24733,128,76,37,15,64,9,0,0,revision/results/p2_kernel_swap/kernel_random/seed_24733/eval/dev_short/full/metrics.json
+kernel_random,evaluation,test_id,full,single_path,24733,512,253,224,35,256,27,128,56,revision/results/p2_kernel_swap/kernel_random/seed_24733/eval/test_id/full/metrics.json
+kernel_random,evaluation,test_ood,full,single_path,24733,512,207,260,45,256,80,128,37,revision/results/p2_kernel_swap/kernel_random/seed_24733/eval/test_ood/full/metrics.json
+kernel_identity,graph interventions,dev_long,direct_world_gate,single_path,21101,256,53,185,18,128,10,128,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_0,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_1,single_path,21101,256,254,0,2,128,4,128,126,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_2,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_3,single_path,21101,256,255,0,1,128,5,128,127,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_4,single_path,21101,256,252,0,4,128,4,128,124,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_5,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_6,single_path,21101,256,135,100,21,128,14,128,50,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_7,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_long,full,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/full/metrics.json
+kernel_identity,graph interventions,dev_long,no_cone,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_cone/metrics.json
+kernel_identity,graph interventions,dev_long,no_event_backreaction,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_long,no_memory_geometry,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,no_multiscale_backbone,single_path,21101,256,126,118,12,128,1,128,5,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_long,no_phi,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_phi/metrics.json
+kernel_identity,graph interventions,dev_long,no_world_transitions,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_long,random_geometry,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,shuffled_geometry,single_path,21101,256,253,0,3,128,4,128,125,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_long/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,direct_world_gate,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_0,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_1,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_2,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_3,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_4,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_5,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_6,single_path,21101,128,92,32,4,64,2,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_7,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_short,full,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/full/metrics.json
+kernel_identity,graph interventions,dev_short,no_cone,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/no_cone/metrics.json
+kernel_identity,graph interventions,dev_short,no_event_backreaction,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_short,no_memory_geometry,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,no_multiscale_backbone,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_short,no_phi,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/no_phi/metrics.json
+kernel_identity,graph interventions,dev_short,no_world_transitions,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_short,random_geometry,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,shuffled_geometry,single_path,21101,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_21101/dev_short/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,direct_world_gate,single_path,22307,256,1,255,0,128,2,128,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_0,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_1,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_2,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_3,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_4,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_5,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_6,single_path,22307,256,196,51,9,128,11,128,74,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_7,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/full/metrics.json
+kernel_identity,graph interventions,dev_long,no_cone,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_cone/metrics.json
+kernel_identity,graph interventions,dev_long,no_event_backreaction,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_long,no_memory_geometry,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,no_multiscale_backbone,single_path,22307,256,80,154,22,128,5,128,2,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_long,no_phi,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_phi/metrics.json
+kernel_identity,graph interventions,dev_long,no_world_transitions,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_long,random_geometry,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,shuffled_geometry,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_long/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,direct_world_gate,single_path,22307,128,126,0,2,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_0,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_1,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_2,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_3,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_4,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_5,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_6,single_path,22307,128,86,38,4,64,4,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_7,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/full/metrics.json
+kernel_identity,graph interventions,dev_short,no_cone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/no_cone/metrics.json
+kernel_identity,graph interventions,dev_short,no_event_backreaction,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_short,no_memory_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,no_multiscale_backbone,single_path,22307,128,127,0,1,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_short,no_phi,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/no_phi/metrics.json
+kernel_identity,graph interventions,dev_short,no_world_transitions,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_short,random_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,shuffled_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_22307/dev_short/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,direct_world_gate,single_path,23509,256,1,255,0,128,0,128,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_0,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_1,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_2,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_3,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_4,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_5,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_6,single_path,23509,256,167,80,9,128,9,128,77,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_7,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/full/metrics.json
+kernel_identity,graph interventions,dev_long,no_cone,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_cone/metrics.json
+kernel_identity,graph interventions,dev_long,no_event_backreaction,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_long,no_memory_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,no_multiscale_backbone,single_path,23509,256,52,179,25,128,13,128,1,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_long,no_phi,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_phi/metrics.json
+kernel_identity,graph interventions,dev_long,no_world_transitions,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_long,random_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,shuffled_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_long/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,direct_world_gate,single_path,23509,128,124,2,2,64,2,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_0,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_1,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_2,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_3,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_4,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_5,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_6,single_path,23509,128,105,23,0,64,4,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_7,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/full/metrics.json
+kernel_identity,graph interventions,dev_short,no_cone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/no_cone/metrics.json
+kernel_identity,graph interventions,dev_short,no_event_backreaction,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_short,no_memory_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_short,no_phi,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/no_phi/metrics.json
+kernel_identity,graph interventions,dev_short,no_world_transitions,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_short,random_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,shuffled_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_23509/dev_short/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,direct_world_gate,single_path,24733,256,45,198,13,128,5,128,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_0,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_1,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_2,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_3,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_4,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_5,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_6,single_path,24733,256,76,172,8,128,8,128,36,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_long,drop_world_7,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/full/metrics.json
+kernel_identity,graph interventions,dev_long,no_cone,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_cone/metrics.json
+kernel_identity,graph interventions,dev_long,no_event_backreaction,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_long,no_memory_geometry,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,no_multiscale_backbone,single_path,24733,256,190,43,23,128,16,128,70,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_long,no_phi,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_phi/metrics.json
+kernel_identity,graph interventions,dev_long,no_world_transitions,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_long,random_geometry,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_long,shuffled_geometry,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_long/shuffled_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,direct_world_gate,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/direct_world_gate/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_0,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_0/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_1,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_1/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_2,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_2/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_3,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_3/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_4,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_4/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_5,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_5/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_6,single_path,24733,128,34,88,6,64,4,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_6/metrics.json
+kernel_identity,graph interventions,dev_short,drop_world_7,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/drop_world_7/metrics.json
+kernel_identity,graph interventions,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/full/metrics.json
+kernel_identity,graph interventions,dev_short,no_cone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/no_cone/metrics.json
+kernel_identity,graph interventions,dev_short,no_event_backreaction,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/no_event_backreaction/metrics.json
+kernel_identity,graph interventions,dev_short,no_memory_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/no_memory_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/no_multiscale_backbone/metrics.json
+kernel_identity,graph interventions,dev_short,no_phi,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/no_phi/metrics.json
+kernel_identity,graph interventions,dev_short,no_world_transitions,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/no_world_transitions/metrics.json
+kernel_identity,graph interventions,dev_short,random_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/random_geometry/metrics.json
+kernel_identity,graph interventions,dev_short,shuffled_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/kernel_identity/seed_24733/dev_short/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,direct_world_gate,single_path,21101,256,0,256,0,128,0,128,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_0,single_path,21101,256,247,4,5,128,7,128,120,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_1,single_path,21101,256,252,4,0,128,4,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_2,single_path,21101,256,251,3,2,128,5,128,123,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_3,single_path,21101,256,252,4,0,128,6,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_4,single_path,21101,256,252,3,1,128,3,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_5,single_path,21101,256,204,43,9,128,4,128,105,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_6,single_path,21101,256,251,4,1,128,5,128,123,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_7,single_path,21101,256,169,77,10,128,20,128,66,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_long,full,single_path,21101,256,252,4,0,128,4,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/full/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_cone,single_path,21101,256,252,4,0,128,4,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_event_backreaction,single_path,21101,256,252,4,0,128,4,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_memory_geometry,single_path,21101,256,246,5,5,128,8,128,125,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_multiscale_backbone,single_path,21101,256,31,209,16,128,3,128,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_phi,single_path,21101,256,250,4,2,128,2,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_world_transitions,single_path,21101,256,252,4,0,128,4,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_long,random_geometry,single_path,21101,256,89,157,10,128,18,128,60,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,shuffled_geometry,single_path,21101,256,88,157,11,128,14,128,61,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_long/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,direct_world_gate,single_path,21101,128,120,2,6,64,1,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_0,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_1,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_2,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_3,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_4,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_5,single_path,21101,128,125,1,2,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_6,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_7,single_path,21101,128,93,30,5,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/full/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_cone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_event_backreaction,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_memory_geometry,single_path,21101,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_multiscale_backbone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_phi,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_world_transitions,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_short,random_geometry,single_path,21101,128,45,75,8,64,5,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,shuffled_geometry,single_path,21101,128,48,74,6,64,9,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_21101/dev_short/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,direct_world_gate,single_path,22307,256,1,254,1,128,0,128,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_0,single_path,22307,256,239,6,11,128,5,128,118,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_1,single_path,22307,256,240,8,8,128,5,128,119,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_2,single_path,22307,256,241,5,10,128,5,128,121,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_3,single_path,22307,256,241,7,8,128,5,128,121,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_4,single_path,22307,256,243,6,7,128,6,128,120,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_5,single_path,22307,256,249,5,2,128,4,128,125,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_6,single_path,22307,256,245,5,6,128,5,128,122,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_7,single_path,22307,256,96,140,20,128,14,128,54,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_long,full,single_path,22307,256,240,7,9,128,5,128,118,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/full/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_cone,single_path,22307,256,240,7,9,128,5,128,118,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_event_backreaction,single_path,22307,256,240,7,9,128,5,128,118,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_memory_geometry,single_path,22307,256,251,3,2,128,4,128,124,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_multiscale_backbone,single_path,22307,256,69,161,26,128,13,128,5,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_phi,single_path,22307,256,246,4,6,128,3,128,122,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_world_transitions,single_path,22307,256,240,7,9,128,5,128,118,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_long,random_geometry,single_path,22307,256,96,140,20,128,16,128,54,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,shuffled_geometry,single_path,22307,256,96,140,20,128,15,128,54,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_long/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,direct_world_gate,single_path,22307,128,123,4,1,64,1,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_0,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_1,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_2,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_3,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_4,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_5,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_6,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_7,single_path,22307,128,38,84,6,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/full/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_cone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_event_backreaction,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_memory_geometry,single_path,22307,128,121,3,4,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_multiscale_backbone,single_path,22307,128,126,0,2,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_phi,single_path,22307,128,127,0,1,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_world_transitions,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_short,random_geometry,single_path,22307,128,38,84,6,64,6,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,shuffled_geometry,single_path,22307,128,39,83,6,64,4,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_22307/dev_short/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,direct_world_gate,single_path,23509,256,11,242,3,128,2,128,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_0,single_path,23509,256,239,10,7,128,3,128,114,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_1,single_path,23509,256,253,1,2,128,5,128,126,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_2,single_path,23509,256,256,0,0,128,5,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_3,single_path,23509,256,255,1,0,128,4,128,127,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_4,single_path,23509,256,256,0,0,128,5,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_5,single_path,23509,256,256,0,0,128,10,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_6,single_path,23509,256,148,90,18,128,10,128,65,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_7,single_path,23509,256,255,0,1,128,7,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_long,full,single_path,23509,256,256,0,0,128,6,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/full/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_cone,single_path,23509,256,256,0,0,128,6,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_event_backreaction,single_path,23509,256,256,0,0,128,6,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_memory_geometry,single_path,23509,256,237,12,7,128,15,128,123,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_multiscale_backbone,single_path,23509,256,120,120,16,128,8,128,12,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_phi,single_path,23509,256,205,41,10,128,12,128,112,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_world_transitions,single_path,23509,256,256,0,0,128,6,128,128,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_long,random_geometry,single_path,23509,256,99,148,9,128,8,128,55,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,shuffled_geometry,single_path,23509,256,100,146,10,128,7,128,56,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_long/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,direct_world_gate,single_path,23509,128,125,1,2,64,3,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_0,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_1,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_2,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_3,single_path,23509,128,128,0,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_4,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_5,single_path,23509,128,114,10,4,64,3,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_6,single_path,23509,128,114,10,4,64,3,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_7,single_path,23509,128,111,12,5,64,7,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_short,full,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/full/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_cone,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_event_backreaction,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_memory_geometry,single_path,23509,128,121,7,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_phi,single_path,23509,128,126,2,0,64,1,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_world_transitions,single_path,23509,128,128,0,0,64,2,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_short,random_geometry,single_path,23509,128,34,84,10,64,7,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,shuffled_geometry,single_path,23509,128,34,84,10,64,4,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_23509/dev_short/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,direct_world_gate,single_path,24733,256,7,246,3,128,1,128,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_0,single_path,24733,256,210,38,8,128,8,128,87,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_1,single_path,24733,256,214,34,8,128,11,128,88,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_2,single_path,24733,256,216,32,8,128,11,128,90,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_3,single_path,24733,256,214,35,7,128,12,128,88,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_4,single_path,24733,256,215,33,8,128,12,128,89,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_5,single_path,24733,256,199,45,12,128,11,128,78,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_6,single_path,24733,256,216,33,7,128,11,128,90,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_long,drop_world_7,single_path,24733,256,76,172,8,128,8,128,36,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_long,full,single_path,24733,256,216,33,7,128,12,128,90,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/full/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_cone,single_path,24733,256,216,33,7,128,12,128,90,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_event_backreaction,single_path,24733,256,216,33,7,128,12,128,90,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_memory_geometry,single_path,24733,256,204,44,8,128,12,128,80,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_multiscale_backbone,single_path,24733,256,85,146,25,128,8,128,1,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_phi,single_path,24733,256,223,27,6,128,10,128,96,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_long,no_world_transitions,single_path,24733,256,216,33,7,128,12,128,90,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_long,random_geometry,single_path,24733,256,76,172,8,128,8,128,36,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_long,shuffled_geometry,single_path,24733,256,76,172,8,128,8,128,36,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_long/shuffled_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,direct_world_gate,single_path,24733,128,125,0,3,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/direct_world_gate/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_0,single_path,24733,128,127,0,1,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_0/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_1,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_1/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_2,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_2/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_3,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_3/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_4,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_4/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_5,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_5/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_6,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_6/metrics.json
+r1_cosine_tail,graph interventions,dev_short,drop_world_7,single_path,24733,128,34,88,6,64,4,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/drop_world_7/metrics.json
+r1_cosine_tail,graph interventions,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/full/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_cone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/no_cone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_event_backreaction,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/no_event_backreaction/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_memory_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/no_memory_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/no_multiscale_backbone/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_phi,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/no_phi/metrics.json
+r1_cosine_tail,graph interventions,dev_short,no_world_transitions,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/no_world_transitions/metrics.json
+r1_cosine_tail,graph interventions,dev_short,random_geometry,single_path,24733,128,34,88,6,64,4,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/random_geometry/metrics.json
+r1_cosine_tail,graph interventions,dev_short,shuffled_geometry,single_path,24733,128,34,88,6,64,4,0,0,revision/results/p5_supplementary/graph_interventions/r1_cosine_tail/seed_24733/dev_short/shuffled_geometry/metrics.json
+kernel_mix25,evaluation,dev_long,full,single_path,21101,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_21101/eval/dev_long/full/metrics.json
+kernel_mix25,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_21101/eval/dev_short/full/metrics.json
+kernel_mix25,evaluation,test_id,full,single_path,21101,512,512,0,0,256,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_21101/eval/test_id/full/metrics.json
+kernel_mix25,evaluation,test_ood,full,single_path,21101,512,452,14,46,256,0,128,116,revision/results/p5_supplementary/kernel_mix25/seed_21101/eval/test_ood/full/metrics.json
+kernel_mix25,evaluation,dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_22307/eval/dev_long/full/metrics.json
+kernel_mix25,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_22307/eval/dev_short/full/metrics.json
+kernel_mix25,evaluation,test_id,full,single_path,22307,512,512,0,0,256,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_22307/eval/test_id/full/metrics.json
+kernel_mix25,evaluation,test_ood,full,single_path,22307,512,504,2,6,256,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_22307/eval/test_ood/full/metrics.json
+kernel_mix25,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_23509/eval/dev_long/full/metrics.json
+kernel_mix25,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_23509/eval/dev_short/full/metrics.json
+kernel_mix25,evaluation,test_id,full,single_path,23509,512,511,1,0,256,0,128,127,revision/results/p5_supplementary/kernel_mix25/seed_23509/eval/test_id/full/metrics.json
+kernel_mix25,evaluation,test_ood,full,single_path,23509,512,472,8,32,256,0,128,118,revision/results/p5_supplementary/kernel_mix25/seed_23509/eval/test_ood/full/metrics.json
+kernel_mix25,evaluation,dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_24733/eval/dev_long/full/metrics.json
+kernel_mix25,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix25/seed_24733/eval/dev_short/full/metrics.json
+kernel_mix25,evaluation,test_id,full,single_path,24733,512,512,0,0,256,0,128,128,revision/results/p5_supplementary/kernel_mix25/seed_24733/eval/test_id/full/metrics.json
+kernel_mix25,evaluation,test_ood,full,single_path,24733,512,485,4,23,256,0,128,120,revision/results/p5_supplementary/kernel_mix25/seed_24733/eval/test_ood/full/metrics.json
+kernel_mix50,evaluation,dev_long,full,single_path,21101,256,252,4,0,128,0,128,125,revision/results/p5_supplementary/kernel_mix50/seed_21101/eval/dev_long/full/metrics.json
+kernel_mix50,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_21101/eval/dev_short/full/metrics.json
+kernel_mix50,evaluation,test_id,full,single_path,21101,512,504,6,2,256,0,128,122,revision/results/p5_supplementary/kernel_mix50/seed_21101/eval/test_id/full/metrics.json
+kernel_mix50,evaluation,test_ood,full,single_path,21101,512,486,4,22,256,0,128,122,revision/results/p5_supplementary/kernel_mix50/seed_21101/eval/test_ood/full/metrics.json
+kernel_mix50,evaluation,dev_long,full,single_path,22307,256,256,0,0,128,2,128,128,revision/results/p5_supplementary/kernel_mix50/seed_22307/eval/dev_long/full/metrics.json
+kernel_mix50,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_22307/eval/dev_short/full/metrics.json
+kernel_mix50,evaluation,test_id,full,single_path,22307,512,512,0,0,256,0,128,128,revision/results/p5_supplementary/kernel_mix50/seed_22307/eval/test_id/full/metrics.json
+kernel_mix50,evaluation,test_ood,full,single_path,22307,512,402,11,99,256,0,128,127,revision/results/p5_supplementary/kernel_mix50/seed_22307/eval/test_ood/full/metrics.json
+kernel_mix50,evaluation,dev_long,full,single_path,23509,256,255,1,0,128,1,128,127,revision/results/p5_supplementary/kernel_mix50/seed_23509/eval/dev_long/full/metrics.json
+kernel_mix50,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_23509/eval/dev_short/full/metrics.json
+kernel_mix50,evaluation,test_id,full,single_path,23509,512,509,3,0,256,0,128,125,revision/results/p5_supplementary/kernel_mix50/seed_23509/eval/test_id/full/metrics.json
+kernel_mix50,evaluation,test_ood,full,single_path,23509,512,367,11,134,256,1,128,107,revision/results/p5_supplementary/kernel_mix50/seed_23509/eval/test_ood/full/metrics.json
+kernel_mix50,evaluation,dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p5_supplementary/kernel_mix50/seed_24733/eval/dev_long/full/metrics.json
+kernel_mix50,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p5_supplementary/kernel_mix50/seed_24733/eval/dev_short/full/metrics.json
+kernel_mix50,evaluation,test_id,full,single_path,24733,512,512,0,0,256,0,128,128,revision/results/p5_supplementary/kernel_mix50/seed_24733/eval/test_id/full/metrics.json
+kernel_mix50,evaluation,test_ood,full,single_path,24733,512,510,2,0,256,0,128,128,revision/results/p5_supplementary/kernel_mix50/seed_24733/eval/test_ood/full/metrics.json
+world_learned1,evaluation,dev_long,direct_world_gate,single_path,21101,256,1,254,1,128,0,128,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_long,full,single_path,21101,256,205,42,9,128,2,128,86,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/full/metrics.json
+world_learned1,evaluation,dev_long,no_cone,single_path,21101,256,205,42,9,128,2,128,86,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/no_cone/metrics.json
+world_learned1,evaluation,dev_long,no_memory_geometry,single_path,21101,256,205,42,9,128,2,128,86,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_long,no_multiscale_backbone,single_path,21101,256,132,96,28,128,15,128,31,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_long,no_phi,single_path,21101,256,205,42,9,128,2,128,86,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/no_phi/metrics.json
+world_learned1,evaluation,dev_long,random_geometry,single_path,21101,256,205,42,9,128,2,128,86,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/random_geometry/metrics.json
+world_learned1,evaluation,dev_long,shuffled_geometry,single_path,21101,256,205,42,9,128,2,128,86,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_long/shuffled_geometry/metrics.json
+world_learned1,evaluation,dev_short,direct_world_gate,single_path,21101,128,116,9,3,64,3,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/full/metrics.json
+world_learned1,evaluation,dev_short,no_cone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/no_cone/metrics.json
+world_learned1,evaluation,dev_short,no_memory_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_short,no_multiscale_backbone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_short,no_phi,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/no_phi/metrics.json
+world_learned1,evaluation,dev_short,random_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/random_geometry/metrics.json
+world_learned1,evaluation,dev_short,shuffled_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_21101/eval/dev_short/shuffled_geometry/metrics.json
+world_learned1,evaluation,test_id_fresh,full,single_path,21101,512,470,26,16,256,0,128,93,revision/results/p6_world_design/world_learned1/seed_21101/eval/test_id_fresh/full/metrics.json
+world_learned1,evaluation,test_ood_fresh,full,single_path,21101,512,458,29,25,256,0,128,96,revision/results/p6_world_design/world_learned1/seed_21101/eval/test_ood_fresh/full/metrics.json
+world_learned1,evaluation,dev_long,direct_world_gate,single_path,22307,256,3,251,2,128,1,128,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_long,full,single_path,22307,256,253,0,3,128,0,128,125,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/full/metrics.json
+world_learned1,evaluation,dev_long,no_cone,single_path,22307,256,253,0,3,128,0,128,125,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/no_cone/metrics.json
+world_learned1,evaluation,dev_long,no_memory_geometry,single_path,22307,256,253,0,3,128,0,128,125,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_long,no_multiscale_backbone,single_path,22307,256,111,129,16,128,3,128,9,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_long,no_phi,single_path,22307,256,253,0,3,128,0,128,125,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/no_phi/metrics.json
+world_learned1,evaluation,dev_long,random_geometry,single_path,22307,256,253,0,3,128,0,128,125,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/random_geometry/metrics.json
+world_learned1,evaluation,dev_long,shuffled_geometry,single_path,22307,256,253,0,3,128,0,128,125,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_long/shuffled_geometry/metrics.json
+world_learned1,evaluation,dev_short,direct_world_gate,single_path,22307,128,116,4,8,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/full/metrics.json
+world_learned1,evaluation,dev_short,no_cone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/no_cone/metrics.json
+world_learned1,evaluation,dev_short,no_memory_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_short,no_multiscale_backbone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_short,no_phi,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/no_phi/metrics.json
+world_learned1,evaluation,dev_short,random_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/random_geometry/metrics.json
+world_learned1,evaluation,dev_short,shuffled_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_22307/eval/dev_short/shuffled_geometry/metrics.json
+world_learned1,evaluation,test_id_fresh,full,single_path,22307,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_learned1/seed_22307/eval/test_id_fresh/full/metrics.json
+world_learned1,evaluation,test_ood_fresh,full,single_path,22307,512,490,3,19,256,0,128,120,revision/results/p6_world_design/world_learned1/seed_22307/eval/test_ood_fresh/full/metrics.json
+world_learned1,evaluation,dev_long,direct_world_gate,single_path,23509,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/full/metrics.json
+world_learned1,evaluation,dev_long,no_cone,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/no_cone/metrics.json
+world_learned1,evaluation,dev_long,no_memory_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_long,no_multiscale_backbone,single_path,23509,256,142,98,16,128,0,128,30,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_long,no_phi,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/no_phi/metrics.json
+world_learned1,evaluation,dev_long,random_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/random_geometry/metrics.json
+world_learned1,evaluation,dev_long,shuffled_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_long/shuffled_geometry/metrics.json
+world_learned1,evaluation,dev_short,direct_world_gate,single_path,23509,128,91,23,14,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/full/metrics.json
+world_learned1,evaluation,dev_short,no_cone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/no_cone/metrics.json
+world_learned1,evaluation,dev_short,no_memory_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,5,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_short,no_phi,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/no_phi/metrics.json
+world_learned1,evaluation,dev_short,random_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/random_geometry/metrics.json
+world_learned1,evaluation,dev_short,shuffled_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_23509/eval/dev_short/shuffled_geometry/metrics.json
+world_learned1,evaluation,test_id_fresh,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/test_id_fresh/full/metrics.json
+world_learned1,evaluation,test_ood_fresh,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_learned1/seed_23509/eval/test_ood_fresh/full/metrics.json
+world_learned1,evaluation,dev_long,direct_world_gate,single_path,24733,256,6,248,2,128,1,128,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_long,full,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/full/metrics.json
+world_learned1,evaluation,dev_long,no_cone,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/no_cone/metrics.json
+world_learned1,evaluation,dev_long,no_memory_geometry,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_long,no_multiscale_backbone,single_path,24733,256,95,133,28,128,10,128,5,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_long,no_phi,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/no_phi/metrics.json
+world_learned1,evaluation,dev_long,random_geometry,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/random_geometry/metrics.json
+world_learned1,evaluation,dev_long,shuffled_geometry,single_path,24733,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_long/shuffled_geometry/metrics.json
+world_learned1,evaluation,dev_short,direct_world_gate,single_path,24733,128,125,1,2,64,2,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/direct_world_gate/metrics.json
+world_learned1,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/full/metrics.json
+world_learned1,evaluation,dev_short,no_cone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/no_cone/metrics.json
+world_learned1,evaluation,dev_short,no_memory_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/no_memory_geometry/metrics.json
+world_learned1,evaluation,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/no_multiscale_backbone/metrics.json
+world_learned1,evaluation,dev_short,no_phi,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/no_phi/metrics.json
+world_learned1,evaluation,dev_short,random_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/random_geometry/metrics.json
+world_learned1,evaluation,dev_short,shuffled_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_learned1/seed_24733/eval/dev_short/shuffled_geometry/metrics.json
+world_learned1,evaluation,test_id_fresh,full,single_path,24733,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_learned1/seed_24733/eval/test_id_fresh/full/metrics.json
+world_learned1,evaluation,test_ood_fresh,full,single_path,24733,512,477,7,28,256,1,128,114,revision/results/p6_world_design/world_learned1/seed_24733/eval/test_ood_fresh/full/metrics.json
+world_local1,evaluation,dev_long,direct_world_gate,single_path,21101,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/direct_world_gate/metrics.json
+world_local1,evaluation,dev_long,full,single_path,21101,256,256,0,0,128,4,128,128,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/full/metrics.json
+world_local1,evaluation,dev_long,no_cone,single_path,21101,256,256,0,0,128,4,128,128,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/no_cone/metrics.json
+world_local1,evaluation,dev_long,no_memory_geometry,single_path,21101,256,256,0,0,128,4,128,128,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_long,no_multiscale_backbone,single_path,21101,256,222,11,23,128,8,128,108,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_long,no_phi,single_path,21101,256,256,0,0,128,4,128,128,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/no_phi/metrics.json
+world_local1,evaluation,dev_long,random_geometry,single_path,21101,256,256,0,0,128,4,128,128,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/random_geometry/metrics.json
+world_local1,evaluation,dev_long,shuffled_geometry,single_path,21101,256,256,0,0,128,4,128,128,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_long/shuffled_geometry/metrics.json
+world_local1,evaluation,dev_short,direct_world_gate,single_path,21101,128,26,94,8,64,2,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/direct_world_gate/metrics.json
+world_local1,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/full/metrics.json
+world_local1,evaluation,dev_short,no_cone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/no_cone/metrics.json
+world_local1,evaluation,dev_short,no_memory_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_short,no_multiscale_backbone,single_path,21101,128,124,1,3,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_short,no_phi,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/no_phi/metrics.json
+world_local1,evaluation,dev_short,random_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/random_geometry/metrics.json
+world_local1,evaluation,dev_short,shuffled_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_21101/eval/dev_short/shuffled_geometry/metrics.json
+world_local1,evaluation,test_id_fresh,full,single_path,21101,512,506,4,2,256,0,128,124,revision/results/p6_world_design/world_local1/seed_21101/eval/test_id_fresh/full/metrics.json
+world_local1,evaluation,test_ood_fresh,full,single_path,21101,512,490,5,17,256,1,128,123,revision/results/p6_world_design/world_local1/seed_21101/eval/test_ood_fresh/full/metrics.json
+world_local1,evaluation,dev_long,direct_world_gate,single_path,22307,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/direct_world_gate/metrics.json
+world_local1,evaluation,dev_long,full,single_path,22307,256,216,36,4,128,4,128,89,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/full/metrics.json
+world_local1,evaluation,dev_long,no_cone,single_path,22307,256,216,36,4,128,4,128,89,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/no_cone/metrics.json
+world_local1,evaluation,dev_long,no_memory_geometry,single_path,22307,256,216,36,4,128,4,128,89,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_long,no_multiscale_backbone,single_path,22307,256,194,46,16,128,4,128,80,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_long,no_phi,single_path,22307,256,216,36,4,128,4,128,89,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/no_phi/metrics.json
+world_local1,evaluation,dev_long,random_geometry,single_path,22307,256,216,36,4,128,4,128,89,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/random_geometry/metrics.json
+world_local1,evaluation,dev_long,shuffled_geometry,single_path,22307,256,216,36,4,128,4,128,89,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_long/shuffled_geometry/metrics.json
+world_local1,evaluation,dev_short,direct_world_gate,single_path,22307,128,21,98,9,64,4,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/direct_world_gate/metrics.json
+world_local1,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/full/metrics.json
+world_local1,evaluation,dev_short,no_cone,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/no_cone/metrics.json
+world_local1,evaluation,dev_short,no_memory_geometry,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_short,no_multiscale_backbone,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_short,no_phi,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/no_phi/metrics.json
+world_local1,evaluation,dev_short,random_geometry,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/random_geometry/metrics.json
+world_local1,evaluation,dev_short,shuffled_geometry,single_path,22307,128,128,0,0,64,2,0,0,revision/results/p6_world_design/world_local1/seed_22307/eval/dev_short/shuffled_geometry/metrics.json
+world_local1,evaluation,test_id_fresh,full,single_path,22307,512,467,38,7,256,8,128,85,revision/results/p6_world_design/world_local1/seed_22307/eval/test_id_fresh/full/metrics.json
+world_local1,evaluation,test_ood_fresh,full,single_path,22307,512,428,51,33,256,4,128,67,revision/results/p6_world_design/world_local1/seed_22307/eval/test_ood_fresh/full/metrics.json
+world_local1,evaluation,dev_long,direct_world_gate,single_path,23509,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/direct_world_gate/metrics.json
+world_local1,evaluation,dev_long,full,single_path,23509,256,228,23,5,128,1,128,100,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/full/metrics.json
+world_local1,evaluation,dev_long,no_cone,single_path,23509,256,228,23,5,128,1,128,100,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/no_cone/metrics.json
+world_local1,evaluation,dev_long,no_memory_geometry,single_path,23509,256,228,23,5,128,1,128,100,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_long,no_multiscale_backbone,single_path,23509,256,136,96,24,128,8,128,35,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_long,no_phi,single_path,23509,256,228,23,5,128,1,128,100,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/no_phi/metrics.json
+world_local1,evaluation,dev_long,random_geometry,single_path,23509,256,228,23,5,128,1,128,100,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/random_geometry/metrics.json
+world_local1,evaluation,dev_long,shuffled_geometry,single_path,23509,256,228,23,5,128,1,128,100,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_long/shuffled_geometry/metrics.json
+world_local1,evaluation,dev_short,direct_world_gate,single_path,23509,128,16,102,10,64,2,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/direct_world_gate/metrics.json
+world_local1,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/full/metrics.json
+world_local1,evaluation,dev_short,no_cone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/no_cone/metrics.json
+world_local1,evaluation,dev_short,no_memory_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_short,no_phi,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/no_phi/metrics.json
+world_local1,evaluation,dev_short,random_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/random_geometry/metrics.json
+world_local1,evaluation,dev_short,shuffled_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_23509/eval/dev_short/shuffled_geometry/metrics.json
+world_local1,evaluation,test_id_fresh,full,single_path,23509,512,492,14,6,256,1,128,110,revision/results/p6_world_design/world_local1/seed_23509/eval/test_id_fresh/full/metrics.json
+world_local1,evaluation,test_ood_fresh,full,single_path,23509,512,467,25,20,256,1,128,94,revision/results/p6_world_design/world_local1/seed_23509/eval/test_ood_fresh/full/metrics.json
+world_local1,evaluation,dev_long,direct_world_gate,single_path,24733,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/direct_world_gate/metrics.json
+world_local1,evaluation,dev_long,full,single_path,24733,256,222,29,5,128,11,128,98,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/full/metrics.json
+world_local1,evaluation,dev_long,no_cone,single_path,24733,256,222,29,5,128,11,128,98,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/no_cone/metrics.json
+world_local1,evaluation,dev_long,no_memory_geometry,single_path,24733,256,222,29,5,128,11,128,98,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_long,no_multiscale_backbone,single_path,24733,256,87,134,35,128,18,128,26,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_long,no_phi,single_path,24733,256,222,29,5,128,11,128,98,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/no_phi/metrics.json
+world_local1,evaluation,dev_long,random_geometry,single_path,24733,256,222,29,5,128,11,128,98,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/random_geometry/metrics.json
+world_local1,evaluation,dev_long,shuffled_geometry,single_path,24733,256,222,29,5,128,11,128,98,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_long/shuffled_geometry/metrics.json
+world_local1,evaluation,dev_short,direct_world_gate,single_path,24733,128,17,102,9,64,2,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/direct_world_gate/metrics.json
+world_local1,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/full/metrics.json
+world_local1,evaluation,dev_short,no_cone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/no_cone/metrics.json
+world_local1,evaluation,dev_short,no_memory_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/no_memory_geometry/metrics.json
+world_local1,evaluation,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/no_multiscale_backbone/metrics.json
+world_local1,evaluation,dev_short,no_phi,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/no_phi/metrics.json
+world_local1,evaluation,dev_short,random_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/random_geometry/metrics.json
+world_local1,evaluation,dev_short,shuffled_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_local1/seed_24733/eval/dev_short/shuffled_geometry/metrics.json
+world_local1,evaluation,test_id_fresh,full,single_path,24733,512,477,26,9,256,10,128,107,revision/results/p6_world_design/world_local1/seed_24733/eval/test_id_fresh/full/metrics.json
+world_local1,evaluation,test_ood_fresh,full,single_path,24733,512,432,45,35,256,8,128,80,revision/results/p6_world_design/world_local1/seed_24733/eval/test_ood_fresh/full/metrics.json
+world_mix1,evaluation,dev_long,direct_world_gate,single_path,21101,256,4,249,3,128,0,128,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_long,full,single_path,21101,256,252,1,3,128,1,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/full/metrics.json
+world_mix1,evaluation,dev_long,no_cone,single_path,21101,256,252,1,3,128,1,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/no_cone/metrics.json
+world_mix1,evaluation,dev_long,no_memory_geometry,single_path,21101,256,252,1,3,128,1,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_long,no_multiscale_backbone,single_path,21101,256,199,31,26,128,10,128,78,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_long,no_phi,single_path,21101,256,252,1,3,128,1,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/no_phi/metrics.json
+world_mix1,evaluation,dev_long,random_geometry,single_path,21101,256,252,1,3,128,1,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/random_geometry/metrics.json
+world_mix1,evaluation,dev_long,shuffled_geometry,single_path,21101,256,252,1,3,128,1,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_long/shuffled_geometry/metrics.json
+world_mix1,evaluation,dev_short,direct_world_gate,single_path,21101,128,118,7,3,64,2,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/full/metrics.json
+world_mix1,evaluation,dev_short,no_cone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/no_cone/metrics.json
+world_mix1,evaluation,dev_short,no_memory_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_short,no_multiscale_backbone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_short,no_phi,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/no_phi/metrics.json
+world_mix1,evaluation,dev_short,random_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/random_geometry/metrics.json
+world_mix1,evaluation,dev_short,shuffled_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_21101/eval/dev_short/shuffled_geometry/metrics.json
+world_mix1,evaluation,test_id_fresh,full,single_path,21101,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_mix1/seed_21101/eval/test_id_fresh/full/metrics.json
+world_mix1,evaluation,test_ood_fresh,full,single_path,21101,512,492,2,18,256,2,128,126,revision/results/p6_world_design/world_mix1/seed_21101/eval/test_ood_fresh/full/metrics.json
+world_mix1,evaluation,dev_long,direct_world_gate,single_path,22307,256,2,253,1,128,0,128,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_long,full,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/full/metrics.json
+world_mix1,evaluation,dev_long,no_cone,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/no_cone/metrics.json
+world_mix1,evaluation,dev_long,no_memory_geometry,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_long,no_multiscale_backbone,single_path,22307,256,151,81,24,128,8,128,31,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_long,no_phi,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/no_phi/metrics.json
+world_mix1,evaluation,dev_long,random_geometry,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/random_geometry/metrics.json
+world_mix1,evaluation,dev_long,shuffled_geometry,single_path,22307,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_long/shuffled_geometry/metrics.json
+world_mix1,evaluation,dev_short,direct_world_gate,single_path,22307,128,124,1,3,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/full/metrics.json
+world_mix1,evaluation,dev_short,no_cone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/no_cone/metrics.json
+world_mix1,evaluation,dev_short,no_memory_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_short,no_multiscale_backbone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_short,no_phi,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/no_phi/metrics.json
+world_mix1,evaluation,dev_short,random_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/random_geometry/metrics.json
+world_mix1,evaluation,dev_short,shuffled_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_22307/eval/dev_short/shuffled_geometry/metrics.json
+world_mix1,evaluation,test_id_fresh,full,single_path,22307,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_mix1/seed_22307/eval/test_id_fresh/full/metrics.json
+world_mix1,evaluation,test_ood_fresh,full,single_path,22307,512,492,1,19,256,0,128,122,revision/results/p6_world_design/world_mix1/seed_22307/eval/test_ood_fresh/full/metrics.json
+world_mix1,evaluation,dev_long,direct_world_gate,single_path,23509,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/full/metrics.json
+world_mix1,evaluation,dev_long,no_cone,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/no_cone/metrics.json
+world_mix1,evaluation,dev_long,no_memory_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_long,no_multiscale_backbone,single_path,23509,256,142,90,24,128,11,128,36,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_long,no_phi,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/no_phi/metrics.json
+world_mix1,evaluation,dev_long,random_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/random_geometry/metrics.json
+world_mix1,evaluation,dev_long,shuffled_geometry,single_path,23509,256,256,0,0,128,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_long/shuffled_geometry/metrics.json
+world_mix1,evaluation,dev_short,direct_world_gate,single_path,23509,128,116,3,9,64,1,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/full/metrics.json
+world_mix1,evaluation,dev_short,no_cone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/no_cone/metrics.json
+world_mix1,evaluation,dev_short,no_memory_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_short,no_phi,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/no_phi/metrics.json
+world_mix1,evaluation,dev_short,random_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/random_geometry/metrics.json
+world_mix1,evaluation,dev_short,shuffled_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_23509/eval/dev_short/shuffled_geometry/metrics.json
+world_mix1,evaluation,test_id_fresh,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_mix1/seed_23509/eval/test_id_fresh/full/metrics.json
+world_mix1,evaluation,test_ood_fresh,full,single_path,23509,512,361,9,142,256,0,128,108,revision/results/p6_world_design/world_mix1/seed_23509/eval/test_ood_fresh/full/metrics.json
+world_mix1,evaluation,dev_long,direct_world_gate,single_path,24733,256,1,255,0,128,0,128,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_long,full,single_path,24733,256,249,7,0,128,0,128,121,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/full/metrics.json
+world_mix1,evaluation,dev_long,no_cone,single_path,24733,256,249,7,0,128,0,128,121,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/no_cone/metrics.json
+world_mix1,evaluation,dev_long,no_memory_geometry,single_path,24733,256,249,7,0,128,0,128,121,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_long,no_multiscale_backbone,single_path,24733,256,200,33,23,128,10,128,83,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_long,no_phi,single_path,24733,256,249,7,0,128,0,128,121,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/no_phi/metrics.json
+world_mix1,evaluation,dev_long,random_geometry,single_path,24733,256,249,7,0,128,0,128,121,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/random_geometry/metrics.json
+world_mix1,evaluation,dev_long,shuffled_geometry,single_path,24733,256,249,7,0,128,0,128,121,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_long/shuffled_geometry/metrics.json
+world_mix1,evaluation,dev_short,direct_world_gate,single_path,24733,128,123,1,4,64,4,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/direct_world_gate/metrics.json
+world_mix1,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/full/metrics.json
+world_mix1,evaluation,dev_short,no_cone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/no_cone/metrics.json
+world_mix1,evaluation,dev_short,no_memory_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/no_memory_geometry/metrics.json
+world_mix1,evaluation,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix1,evaluation,dev_short,no_phi,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/no_phi/metrics.json
+world_mix1,evaluation,dev_short,random_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/random_geometry/metrics.json
+world_mix1,evaluation,dev_short,shuffled_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix1/seed_24733/eval/dev_short/shuffled_geometry/metrics.json
+world_mix1,evaluation,test_id_fresh,full,single_path,24733,512,507,5,0,256,0,128,123,revision/results/p6_world_design/world_mix1/seed_24733/eval/test_id_fresh/full/metrics.json
+world_mix1,evaluation,test_ood_fresh,full,single_path,24733,512,479,8,25,256,0,128,116,revision/results/p6_world_design/world_mix1/seed_24733/eval/test_ood_fresh/full/metrics.json
+world_mix2,evaluation,dev_long,direct_world_gate,single_path,21101,256,6,248,2,128,3,128,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_long,full,single_path,21101,256,256,0,0,128,1,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/full/metrics.json
+world_mix2,evaluation,dev_long,no_cone,single_path,21101,256,256,0,0,128,1,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/no_cone/metrics.json
+world_mix2,evaluation,dev_long,no_memory_geometry,single_path,21101,256,256,0,0,128,1,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_long,no_multiscale_backbone,single_path,21101,256,172,57,27,128,12,128,57,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_long,no_phi,single_path,21101,256,256,0,0,128,1,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/no_phi/metrics.json
+world_mix2,evaluation,dev_long,random_geometry,single_path,21101,256,256,0,0,128,1,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/random_geometry/metrics.json
+world_mix2,evaluation,dev_long,shuffled_geometry,single_path,21101,256,256,0,0,128,1,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_long/shuffled_geometry/metrics.json
+world_mix2,evaluation,dev_short,direct_world_gate,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_short,full,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/full/metrics.json
+world_mix2,evaluation,dev_short,no_cone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/no_cone/metrics.json
+world_mix2,evaluation,dev_short,no_memory_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_short,no_multiscale_backbone,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_short,no_phi,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/no_phi/metrics.json
+world_mix2,evaluation,dev_short,random_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/random_geometry/metrics.json
+world_mix2,evaluation,dev_short,shuffled_geometry,single_path,21101,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_21101/eval/dev_short/shuffled_geometry/metrics.json
+world_mix2,evaluation,test_id_fresh,full,single_path,21101,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_mix2/seed_21101/eval/test_id_fresh/full/metrics.json
+world_mix2,evaluation,test_ood_fresh,full,single_path,21101,512,403,2,107,256,0,128,120,revision/results/p6_world_design/world_mix2/seed_21101/eval/test_ood_fresh/full/metrics.json
+world_mix2,evaluation,dev_long,direct_world_gate,single_path,22307,256,1,255,0,128,0,128,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_long,full,single_path,22307,256,181,56,19,128,0,128,65,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/full/metrics.json
+world_mix2,evaluation,dev_long,no_cone,single_path,22307,256,181,56,19,128,0,128,65,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/no_cone/metrics.json
+world_mix2,evaluation,dev_long,no_memory_geometry,single_path,22307,256,181,56,19,128,0,128,65,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_long,no_multiscale_backbone,single_path,22307,256,169,64,23,128,7,128,59,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_long,no_phi,single_path,22307,256,181,56,19,128,0,128,65,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/no_phi/metrics.json
+world_mix2,evaluation,dev_long,random_geometry,single_path,22307,256,181,56,19,128,0,128,65,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/random_geometry/metrics.json
+world_mix2,evaluation,dev_long,shuffled_geometry,single_path,22307,256,181,56,19,128,0,128,65,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_long/shuffled_geometry/metrics.json
+world_mix2,evaluation,dev_short,direct_world_gate,single_path,22307,128,123,2,3,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_short,full,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/full/metrics.json
+world_mix2,evaluation,dev_short,no_cone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/no_cone/metrics.json
+world_mix2,evaluation,dev_short,no_memory_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_short,no_multiscale_backbone,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_short,no_phi,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/no_phi/metrics.json
+world_mix2,evaluation,dev_short,random_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/random_geometry/metrics.json
+world_mix2,evaluation,dev_short,shuffled_geometry,single_path,22307,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_22307/eval/dev_short/shuffled_geometry/metrics.json
+world_mix2,evaluation,test_id_fresh,full,single_path,22307,512,437,62,13,256,6,128,70,revision/results/p6_world_design/world_mix2/seed_22307/eval/test_id_fresh/full/metrics.json
+world_mix2,evaluation,test_ood_fresh,full,single_path,22307,512,420,67,25,256,1,128,81,revision/results/p6_world_design/world_mix2/seed_22307/eval/test_ood_fresh/full/metrics.json
+world_mix2,evaluation,dev_long,direct_world_gate,single_path,23509,256,0,256,0,128,0,128,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_long,full,single_path,23509,256,256,0,0,128,2,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/full/metrics.json
+world_mix2,evaluation,dev_long,no_cone,single_path,23509,256,256,0,0,128,2,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/no_cone/metrics.json
+world_mix2,evaluation,dev_long,no_memory_geometry,single_path,23509,256,256,0,0,128,2,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_long,no_multiscale_backbone,single_path,23509,256,192,46,18,128,5,128,78,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_long,no_phi,single_path,23509,256,256,0,0,128,2,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/no_phi/metrics.json
+world_mix2,evaluation,dev_long,random_geometry,single_path,23509,256,256,0,0,128,2,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/random_geometry/metrics.json
+world_mix2,evaluation,dev_long,shuffled_geometry,single_path,23509,256,256,0,0,128,2,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_long/shuffled_geometry/metrics.json
+world_mix2,evaluation,dev_short,direct_world_gate,single_path,23509,128,118,3,7,64,4,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_short,full,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/full/metrics.json
+world_mix2,evaluation,dev_short,no_cone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/no_cone/metrics.json
+world_mix2,evaluation,dev_short,no_memory_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_short,no_multiscale_backbone,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_short,no_phi,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/no_phi/metrics.json
+world_mix2,evaluation,dev_short,random_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/random_geometry/metrics.json
+world_mix2,evaluation,dev_short,shuffled_geometry,single_path,23509,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_23509/eval/dev_short/shuffled_geometry/metrics.json
+world_mix2,evaluation,test_id_fresh,full,single_path,23509,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_mix2/seed_23509/eval/test_id_fresh/full/metrics.json
+world_mix2,evaluation,test_ood_fresh,full,single_path,23509,512,378,7,127,256,2,128,113,revision/results/p6_world_design/world_mix2/seed_23509/eval/test_ood_fresh/full/metrics.json
+world_mix2,evaluation,dev_long,direct_world_gate,single_path,24733,256,1,255,0,128,0,128,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_long,full,single_path,24733,256,255,0,1,128,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/full/metrics.json
+world_mix2,evaluation,dev_long,no_cone,single_path,24733,256,255,0,1,128,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/no_cone/metrics.json
+world_mix2,evaluation,dev_long,no_memory_geometry,single_path,24733,256,255,0,1,128,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_long,no_multiscale_backbone,single_path,24733,256,51,182,23,128,11,128,4,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_long,no_phi,single_path,24733,256,255,0,1,128,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/no_phi/metrics.json
+world_mix2,evaluation,dev_long,random_geometry,single_path,24733,256,255,0,1,128,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/random_geometry/metrics.json
+world_mix2,evaluation,dev_long,shuffled_geometry,single_path,24733,256,255,0,1,128,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_long/shuffled_geometry/metrics.json
+world_mix2,evaluation,dev_short,direct_world_gate,single_path,24733,128,124,2,2,64,4,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/direct_world_gate/metrics.json
+world_mix2,evaluation,dev_short,full,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/full/metrics.json
+world_mix2,evaluation,dev_short,no_cone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/no_cone/metrics.json
+world_mix2,evaluation,dev_short,no_memory_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/no_memory_geometry/metrics.json
+world_mix2,evaluation,dev_short,no_multiscale_backbone,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/no_multiscale_backbone/metrics.json
+world_mix2,evaluation,dev_short,no_phi,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/no_phi/metrics.json
+world_mix2,evaluation,dev_short,random_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/random_geometry/metrics.json
+world_mix2,evaluation,dev_short,shuffled_geometry,single_path,24733,128,128,0,0,64,0,0,0,revision/results/p6_world_design/world_mix2/seed_24733/eval/dev_short/shuffled_geometry/metrics.json
+world_mix2,evaluation,test_id_fresh,full,single_path,24733,512,512,0,0,256,0,128,128,revision/results/p6_world_design/world_mix2/seed_24733/eval/test_id_fresh/full/metrics.json
+world_mix2,evaluation,test_ood_fresh,full,single_path,24733,512,459,3,50,256,0,128,120,revision/results/p6_world_design/world_mix2/seed_24733/eval/test_ood_fresh/full/metrics.json

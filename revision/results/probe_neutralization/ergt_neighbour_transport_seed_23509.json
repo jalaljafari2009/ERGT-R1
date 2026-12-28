@@ -1,0 +1,34 @@
+{
+  "config": "ergt_neighbour_transport",
+  "variant": "ergt",
+  "seed": 23509,
+  "run_dir": "revision/results/p1_action_recipe/r1_cosine_tail/seed_23509",
+  "checkpoint_sha256": "d6aae7880d103fb014636922cd95b260e5426d97e530318aac15355505015b30",
+  "split": "dev_short",
+  "n_rows": 192,
+  "neutralized_layers": [
+    "source_stencil_probe",
+    "target_stencil_probe",
+    "endpoint_signature",
+    "anchor_signature",
+    "question_anchor_probe"
+  ],
+  "compared_fields": [
+    "pred_single_path",
+    "pred_original",
+    "n_endpoint_errors",
+    "n_missing_edges",
+    "n_extra_edges"
+  ],
+  "rows_with_any_difference": 0,
+  "differing_example_ids": [],
+  "single_path_correct_full": 190,
+  "single_path_correct_neutralized": 190,
+  "logit_outputs_with_changed_argmax": {
+    "question_anchor_logits": 192,
+    "relation_logits": 49
+  },
+  "created_utc": "2026-12-03T20:34:08Z",
+  "code_commit": null,
+  "smoke": false
+}

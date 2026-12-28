@@ -1,0 +1,40 @@
+{
+  "checkpoint_sha256": "f0f1480a04ea410f99e1c92360b1513faf164a2288296979cfc2f08f9c6aef93",
+  "code_commit": null,
+  "device": "cuda",
+  "device_name": "NVIDIA A100-SXM4-40GB",
+  "eligible": true,
+  "experiment": "graded_transport",
+  "final_train_probe": {
+    "supported_bypass_0": {
+      "abstain_rate": 0.0,
+      "accuracy": 1.0
+    },
+    "supported_bypass_1": {
+      "abstain_rate": 0.0,
+      "accuracy": 0.453125
+    },
+    "unsupported_mixed": {
+      "abstain_rate": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "finished_utc": "2026-12-05T10:16:51Z",
+  "kind": "ergt_train",
+  "lr_schedule": "cosine_tail",
+  "parameters": 171760,
+  "phase": "P5",
+  "python": "3.13.16",
+  "recipe": "r1_cosine_tail",
+  "run_dir": "revision/results/p5_supplementary/kernel_mix50/seed_22307",
+  "seed": 22307,
+  "smoke": false,
+  "splits_read": [
+    "train"
+  ],
+  "started_utc": "2026-12-05T09:19:00Z",
+  "status": "complete",
+  "steps": 1800,
+  "torch": "2.14.1+cu130",
+  "variant": "kernel_mix50"
+}

@@ -1,0 +1,8 @@
+{
+  "seed": 21101,
+  "steps": 1800,
+  "parameters": 63011,
+  "training_seconds": 201.47490845900302,
+  "checkpoint_sha256": "cec512ef862854b9d430412a061ebaaff4f4f3d272bb60e8e6fd747c56856f1a",
+  "device_name": "NVIDIA L4"
+}

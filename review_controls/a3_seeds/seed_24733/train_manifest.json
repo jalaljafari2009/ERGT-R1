@@ -1,0 +1,73 @@
+{
+  "composition": {
+    "bypass_share": 0.5,
+    "family": {
+      "two_corridors": 384
+    },
+    "groups_per_cell": {
+      "two_corridors/action/h2": 4,
+      "two_corridors/action/h4": 4,
+      "two_corridors/action/h6": 4,
+      "two_corridors/action/h8": 4,
+      "two_corridors/deficit/h2": 4,
+      "two_corridors/deficit/h4": 4,
+      "two_corridors/deficit/h6": 4,
+      "two_corridors/deficit/h8": 4,
+      "two_corridors/payload/h2": 4,
+      "two_corridors/payload/h4": 4,
+      "two_corridors/payload/h6": 4,
+      "two_corridors/payload/h8": 4,
+      "two_corridors/typed/h2": 4,
+      "two_corridors/typed/h4": 4,
+      "two_corridors/typed/h6": 4,
+      "two_corridors/typed/h8": 4
+    },
+    "hops_histogram": {
+      "2": 96,
+      "4": 96,
+      "6": 96,
+      "8": 96
+    },
+    "label_balance": {
+      "0": 128,
+      "1": 128,
+      "2": 128
+    },
+    "n": 384,
+    "n_groups": 64,
+    "scenario_shares": {
+      "action": 0.16666666666666666,
+      "deficit": 0.16666666666666666,
+      "payload": 0.16666666666666666,
+      "typed": 0.16666666666666666,
+      "unsupported_cost_tie": 0.08333333333333333,
+      "unsupported_deficit_overflow": 0.08333333333333333,
+      "unsupported_disconnected": 0.08333333333333333,
+      "unsupported_register_mismatch": 0.08333333333333333
+    },
+    "token_lengths": {
+      "max_tokens": 768,
+      "safe_limit": 760,
+      "with_16_paper_distractors": {
+        "max": 255,
+        "p99": 255
+      },
+      "without_paper_distractors": {
+        "max": 239,
+        "p99": 239
+      }
+    }
+  },
+  "controls_file": "train_controls.json",
+  "controls_sha256": "2112a8a10cdee5db151dce9ea0adec2ee3b223709c53fbe177e9bb41c4c53e65",
+  "data_file": "train.jsonl",
+  "data_sha256": "dc087211ac3e79de933202a69f56e4f3259274f84bb2611d40066cf173fda862",
+  "kind": "A3 prototype split; frozen benchmark v1",
+  "n_groups": 64,
+  "n_rows": 384,
+  "purpose": "training",
+  "seed_manifest_sha256": "0a5bc9702e4c1d2da0970997fc1cb04549b7c0e0b2bc98457553b068f907d429",
+  "split": "train",
+  "split_seed": 24733,
+  "study_seed": 24733
+}

@@ -1,0 +1,167 @@
+{
+  "chance_kinship_word": 0.08665218440743423,
+  "all": {
+    "read_relations": 17942,
+    "on_kinship_word": 0.023297291271876044,
+    "word_is_relation": 0.014602608404860105,
+    "word_same_type": 0.01738936573403188,
+    "window_has_kinship_word": 0.9289934232527032,
+    "window_same_type": 0.9150039014602609,
+    "same_sentence": 0.8905361721101327,
+    "between_names": 0.7054397503065433
+  },
+  "correctly_read": {
+    "read_relations": 17107,
+    "on_kinship_word": 0.02285614076109195,
+    "word_is_relation": 0.014672356345355702,
+    "word_same_type": 0.01730285847898521,
+    "window_has_kinship_word": 0.9323668673642369,
+    "window_same_type": 0.9203250131525107,
+    "same_sentence": 0.9153562869000994,
+    "between_names": 0.7012918688256269
+  },
+  "wrongly_read": {
+    "read_relations": 835,
+    "on_kinship_word": 0.032335329341317366,
+    "word_is_relation": 0.013173652694610778,
+    "word_same_type": 0.019161676646706587,
+    "window_has_kinship_word": 0.859880239520958,
+    "window_same_type": 0.8059880239520958,
+    "same_sentence": 0.38203592814371257,
+    "between_names": 0.7904191616766467
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      4725
+    ],
+    [
+      "her",
+      3119
+    ],
+    [
+      "his",
+      3092
+    ],
+    [
+      "s",
+      1588
+    ],
+    [
+      "to",
+      443
+    ],
+    [
+      "a",
+      233
+    ],
+    [
+      ",",
+      178
+    ],
+    [
+      "is",
+      177
+    ],
+    [
+      "and",
+      167
+    ],
+    [
+      "proud",
+      135
+    ],
+    [
+      "sister",
+      123
+    ],
+    [
+      "'",
+      90
+    ],
+    [
+      "daughter",
+      87
+    ],
+    [
+      "son",
+      84
+    ],
+    [
+      "their",
+      64
+    ],
+    [
+      "gift",
+      61
+    ],
+    [
+      "up",
+      54
+    ],
+    [
+      "went",
+      53
+    ],
+    [
+      "the",
+      53
+    ],
+    [
+      "he",
+      53
+    ],
+    [
+      "dinner",
+      46
+    ],
+    [
+      "park",
+      43
+    ],
+    [
+      "with",
+      40
+    ],
+    [
+      "day",
+      39
+    ],
+    [
+      "father",
+      39
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 4046,
+    "on_kinship_word": 0.02199703410776075,
+    "word_is_relation": 0.015570934256055362,
+    "word_same_type": 0.01754819574888779,
+    "window_has_kinship_word": 0.9394463667820069,
+    "window_same_type": 0.9285714285714286,
+    "same_sentence": 0.9003954522985664,
+    "between_names": 0.7095897182402373
+  },
+  "hop_3": {
+    "read_relations": 5996,
+    "on_kinship_word": 0.025016677785190126,
+    "word_is_relation": 0.015176784523015343,
+    "word_same_type": 0.018679119412941963,
+    "window_has_kinship_word": 0.9321214142761841,
+    "window_same_type": 0.9181120747164776,
+    "same_sentence": 0.8987658438959306,
+    "between_names": 0.7059706470980653
+  },
+  "hop_4": {
+    "read_relations": 7900,
+    "on_kinship_word": 0.022658227848101266,
+    "word_is_relation": 0.013670886075949367,
+    "word_same_type": 0.016329113924050634,
+    "window_has_kinship_word": 0.9212658227848102,
+    "window_same_type": 0.9056962025316456,
+    "same_sentence": 0.8792405063291139,
+    "between_names": 0.7029113924050633
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4523996298978196
+}

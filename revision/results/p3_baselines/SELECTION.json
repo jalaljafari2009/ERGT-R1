@@ -1,0 +1,263 @@
+{
+  "selected": {
+    "alibi": {
+      "arm_a": "t1",
+      "arm_b": "t5"
+    },
+    "lru": {
+      "arm_a": "t1",
+      "arm_b": "t2"
+    }
+  },
+  "tuning_seed": 21101,
+  "trials": {
+    "t1": {
+      "lr": 0.0003,
+      "width": 64,
+      "layers": 2,
+      "steps": 1800
+    },
+    "t2": {
+      "lr": 0.001,
+      "width": 64,
+      "layers": 2,
+      "steps": 1800
+    },
+    "t3": {
+      "lr": 0.0003,
+      "width": 96,
+      "layers": 3,
+      "steps": 1800
+    },
+    "t4": {
+      "lr": 0.001,
+      "width": 96,
+      "layers": 3,
+      "steps": 1800
+    },
+    "t5": {
+      "lr": 0.0003,
+      "width": 64,
+      "layers": 2,
+      "steps": 7200
+    },
+    "t6": {
+      "lr": 0.001,
+      "width": 64,
+      "layers": 2,
+      "steps": 7200
+    },
+    "t7": {
+      "lr": 0.0003,
+      "width": 96,
+      "layers": 3,
+      "steps": 7200
+    },
+    "t8": {
+      "lr": 0.001,
+      "width": 96,
+      "layers": 4,
+      "steps": 7200
+    }
+  },
+  "rule": "highest dev_short accuracy over all rows (supported correct + unsupported abstained), then supported accuracy, then the earlier trial; separately for each model and arm",
+  "scores": {
+    "alibi": {
+      "t1": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.359375,
+          "supported_accuracy": 0.1640625,
+          "false_accept_rate": 0.25
+        }
+      },
+      "t2": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3697916666666667,
+          "supported_accuracy": 0.1015625,
+          "false_accept_rate": 0.09375
+        }
+      },
+      "t3": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3489583333333333,
+          "supported_accuracy": 0.078125,
+          "false_accept_rate": 0.109375
+        }
+      },
+      "t4": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3229166666666667,
+          "supported_accuracy": 0.03125,
+          "false_accept_rate": 0.09375
+        }
+      },
+      "t5": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3802083333333333,
+          "supported_accuracy": 0.109375,
+          "false_accept_rate": 0.078125
+        }
+      },
+      "t6": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3385416666666667,
+          "supported_accuracy": 0.0625,
+          "false_accept_rate": 0.109375
+        }
+      },
+      "t7": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.328125,
+          "supported_accuracy": 0.0703125,
+          "false_accept_rate": 0.15625
+        }
+      },
+      "t8": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3489583333333333,
+          "supported_accuracy": 0.09375,
+          "false_accept_rate": 0.140625
+        }
+      }
+    },
+    "lru": {
+      "t1": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3177083333333333,
+          "supported_accuracy": 0.0390625,
+          "false_accept_rate": 0.125
+        }
+      },
+      "t2": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.359375,
+          "supported_accuracy": 0.1171875,
+          "false_accept_rate": 0.15625
+        }
+      },
+      "t3": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3177083333333333,
+          "supported_accuracy": 0.109375,
+          "false_accept_rate": 0.265625
+        }
+      },
+      "t4": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3125,
+          "supported_accuracy": 0.078125,
+          "false_accept_rate": 0.21875
+        }
+      },
+      "t5": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.2916666666666667,
+          "supported_accuracy": 0.078125,
+          "false_accept_rate": 0.28125
+        }
+      },
+      "t6": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3229166666666667,
+          "supported_accuracy": 0.0859375,
+          "false_accept_rate": 0.203125
+        }
+      },
+      "t7": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3229166666666667,
+          "supported_accuracy": 0.0703125,
+          "false_accept_rate": 0.171875
+        }
+      },
+      "t8": {
+        "arm_a": {
+          "overall_accuracy": 0.6666666666666666,
+          "supported_accuracy": 0.5,
+          "false_accept_rate": 0.0
+        },
+        "arm_b": {
+          "overall_accuracy": 0.3385416666666667,
+          "supported_accuracy": 0.0625,
+          "false_accept_rate": 0.109375
+        }
+      }
+    }
+  },
+  "selected_utc": "2026-11-29T12:48:57Z"
+}

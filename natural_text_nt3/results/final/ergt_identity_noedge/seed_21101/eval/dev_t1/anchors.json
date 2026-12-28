@@ -1,0 +1,187 @@
+{
+  "chance_kinship_word": 0.09469853991064438,
+  "all": {
+    "read_relations": 4082,
+    "on_kinship_word": 0.00514453699167075,
+    "word_is_relation": 0.004164625183733464,
+    "word_same_type": 0.00514453699167075,
+    "window_has_kinship_word": 0.9985301322880941,
+    "window_same_type": 0.9980401763841255,
+    "same_sentence": 0.9318961293483586,
+    "between_names": 0.6763841254287114
+  },
+  "correctly_read": {
+    "read_relations": 3968,
+    "on_kinship_word": 0.005040322580645161,
+    "word_is_relation": 0.004284274193548387,
+    "word_same_type": 0.005040322580645161,
+    "window_has_kinship_word": 1.0,
+    "window_same_type": 1.0,
+    "same_sentence": 0.9574092741935484,
+    "between_names": 0.671875
+  },
+  "wrongly_read": {
+    "read_relations": 114,
+    "on_kinship_word": 0.008771929824561403,
+    "word_is_relation": 0.0,
+    "word_same_type": 0.008771929824561403,
+    "window_has_kinship_word": 0.9473684210526315,
+    "window_same_type": 0.9298245614035088,
+    "same_sentence": 0.043859649122807015,
+    "between_names": 0.8333333333333334
+  },
+  "top_anchor_tokens": [
+    [
+      "<name>",
+      1219
+    ],
+    [
+      "her",
+      762
+    ],
+    [
+      "his",
+      733
+    ],
+    [
+      "s",
+      482
+    ],
+    [
+      "to",
+      124
+    ],
+    [
+      "is",
+      27
+    ],
+    [
+      ",",
+      21
+    ],
+    [
+      "sister",
+      17
+    ],
+    [
+      "relationship",
+      16
+    ],
+    [
+      "shopping",
+      13
+    ],
+    [
+      "dinner",
+      12
+    ],
+    [
+      "time",
+      12
+    ],
+    [
+      "gift",
+      12
+    ],
+    [
+      "arcade",
+      10
+    ],
+    [
+      "phone",
+      9
+    ],
+    [
+      "cake",
+      9
+    ],
+    [
+      "for",
+      9
+    ],
+    [
+      "happy",
+      9
+    ],
+    [
+      "day",
+      9
+    ],
+    [
+      "talking",
+      9
+    ],
+    [
+      "close",
+      8
+    ],
+    [
+      "present",
+      8
+    ],
+    [
+      "picked",
+      8
+    ],
+    [
+      "pick",
+      8
+    ],
+    [
+      "as",
+      8
+    ]
+  ],
+  "hop_2": {
+    "read_relations": 402,
+    "on_kinship_word": 0.009950248756218905,
+    "word_is_relation": 0.007462686567164179,
+    "word_same_type": 0.009950248756218905,
+    "window_has_kinship_word": 0.9975124378109452,
+    "window_same_type": 0.9975124378109452,
+    "same_sentence": 0.9626865671641791,
+    "between_names": 0.681592039800995
+  },
+  "hop_3": {
+    "read_relations": 615,
+    "on_kinship_word": 0.004878048780487805,
+    "word_is_relation": 0.0016260162601626016,
+    "word_same_type": 0.004878048780487805,
+    "window_has_kinship_word": 0.9983739837398374,
+    "window_same_type": 0.9967479674796748,
+    "same_sentence": 0.9252032520325203,
+    "between_names": 0.7024390243902439
+  },
+  "hop_4": {
+    "read_relations": 812,
+    "on_kinship_word": 0.007389162561576354,
+    "word_is_relation": 0.006157635467980296,
+    "word_same_type": 0.007389162561576354,
+    "window_has_kinship_word": 0.9987684729064039,
+    "window_same_type": 0.9987684729064039,
+    "same_sentence": 0.937192118226601,
+    "between_names": 0.6650246305418719
+  },
+  "hop_5": {
+    "read_relations": 1022,
+    "on_kinship_word": 0.00684931506849315,
+    "word_is_relation": 0.00684931506849315,
+    "word_same_type": 0.00684931506849315,
+    "window_has_kinship_word": 0.9980430528375733,
+    "window_same_type": 0.99706457925636,
+    "same_sentence": 0.9334637964774951,
+    "between_names": 0.6722113502935421
+  },
+  "hop_6": {
+    "read_relations": 1231,
+    "on_kinship_word": 0.0008123476848090983,
+    "word_is_relation": 0.0008123476848090983,
+    "word_same_type": 0.0008123476848090983,
+    "window_has_kinship_word": 0.9991876523151909,
+    "window_same_type": 0.9991876523151909,
+    "same_sentence": 0.9203899268887084,
+    "between_names": 0.6726238830219334
+  },
+  "stencil": 3,
+  "chance_window_has_kinship_word": 0.4950025332780618
+}
